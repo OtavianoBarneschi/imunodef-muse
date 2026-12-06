@@ -1,0 +1,480 @@
+{
+  "pacote": "IMUnoDEF V1.31 - codigo, balanceamento e artes",
+  "base_observada": "V1.30",
+  "total_artes": 20,
+  "status": "Materiais e assets preparados para implementação; não modifica o jogo/repo",
+  "observacao": "PNG original como fonte de verdade; WebP é derivado com perda, qualidade 92 e alpha preservado. Comparar visualmente antes de integrar. Bloco 2 substituído pelas dez imagens corretas do novo envio em 2026-11-05; PNGs originais com 1254×1254 px, WebPs derivados a 640×640 px para o mobile.",
+  "artes": [
+    {
+      "id": "red_reacao_em_cadeia",
+      "nome": "Reação em Cadeia",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "10% de chance de explosão ao eliminar; 20 dano em área",
+      "origem_enviada": "IMUnoDEF-01-Reacao-em-Cadeia.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-01-Reacao-em-Cadeia.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_reacao_em_cadeia.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_reacao_em_cadeia.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 267436,
+      "bytes_webp": 97908,
+      "sha256_png": "63d1f68e3f654f7e3ee6ed3dc67edecc32e2ec210dbcb389669c3a53580b79dd",
+      "sha256_webp": "f0e41f0f0a022e1245a4c88e01846b1bb24665ffac72da08f40bcf7835615936",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_anticorpos_ricocheteantes",
+      "nome": "Anticorpos Ricocheteantes",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "15% de chance de ricochetear em outro alvo",
+      "origem_enviada": "IMUnoDEF-02-Anticorpos-Ricocheteantes.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-02-Anticorpos-Ricocheteantes.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_anticorpos_ricocheteantes.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_anticorpos_ricocheteantes.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 235812,
+      "bytes_webp": 82208,
+      "sha256_png": "dbe0f537c253498987eddf161a8a9fc6ef22f64dbba0626ab8f637976d7eb522",
+      "sha256_webp": "24f85fbdc7c56bcb4c8ebcfe8f2f306ff4f0d0f9b12836e70b8e4020d3b822df",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_choque_molecular",
+      "nome": "Choque Molecular",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "Crítico: +20 px repulsão",
+      "origem_enviada": "IMUnoDEF-03-Choque-Molecular.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-03-Choque-Molecular.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_choque_molecular.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_choque_molecular.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 283113,
+      "bytes_webp": 90868,
+      "sha256_png": "25f7deb2af250c520fa6a460ea44e0e5dc482389392b22029ad77581112c6fae",
+      "sha256_webp": "93d06a896beba9adf97a6678806c0aa6e5a0bcfc6173f72d6d3bcdc7c76117ab",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_imunidade_emergencia",
+      "nome": "Imunidade de Emergência",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "A cada 60 s: 2 s invulnerável",
+      "origem_enviada": "IMUnoDEF-04-Imunidade-de-Emergencia.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-04-Imunidade-de-Emergencia.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_imunidade_emergencia.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_imunidade_emergencia.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 323509,
+      "bytes_webp": 77234,
+      "sha256_png": "9a034d3fbc003de15355eec1037dcda7e588937cd014d9a8f63e5c1d535a67d8",
+      "sha256_webp": "c430eac1e76b41d54c4194b060746079ee288e121c584063bd24333beaa29082",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_febre_persistente",
+      "nome": "Febre Persistente",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "Febre: 5 dano/s por 3 s",
+      "origem_enviada": "IMUnoDEF-05-Febre-Persistente.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-05-Febre-Persistente.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_febre_persistente.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_febre_persistente.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 295813,
+      "bytes_webp": 95338,
+      "sha256_png": "393bf7a053871232100c9f255e588065bbd8b2985acd932708c5e75319dc87df",
+      "sha256_webp": "14d6358840d7f974de9f6afd5100310b86b7f7ed73537d08210a5839047491cd",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_congelamento_profundo",
+      "nome": "Congelamento Profundo",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "Congelado: +25% dano de anticorpos",
+      "origem_enviada": "IMUnoDEF-06-Congelamento-Profundo.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-06-Congelamento-Profundo.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_congelamento_profundo.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_congelamento_profundo.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 303861,
+      "bytes_webp": 83396,
+      "sha256_png": "4e6fa34af7fa0b45bf9d40878747bb648783f398bb55114a3c41b20288df7726",
+      "sha256_webp": "d89aeb2f822e6e5771fbcba8bd878098510ea3eeea4178e99283e5575339bf75",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_oxidacao_contagiosa",
+      "nome": "Oxidação Contagiosa",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "Morte por Oxidação: 20% de pequena explosão",
+      "origem_enviada": "IMUnoDEF-07-Oxidacao-Contagiosa.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-07-Oxidacao-Contagiosa.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_oxidacao_contagiosa.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_oxidacao_contagiosa.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 233064,
+      "bytes_webp": 76618,
+      "sha256_png": "7a770e6308c467f7a3abf8fff8fd9ae2a5041f2ffed1d1ee4b1ce2914394e98e",
+      "sha256_webp": "abf9d5e2041907a4a63a037af670ab82a0a76efc56461834bba4cb0f0779238b",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "red_defesa_reativa",
+      "nome": "Defesa Reativa",
+      "categoria": "adaptacoes",
+      "uso": "Estrela vermelha",
+      "mecanica": "A cada 10% HP perdido: onda de repulsão",
+      "origem_enviada": "IMUnoDEF-08-Defesa-Reativa.png",
+      "png_original": "artes/png-originais/adaptacoes/IMUnoDEF-08-Defesa-Reativa.png",
+      "webp_otimizado": "artes/webp-para-integrar/adaptacoes/red_defesa_reativa.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/adaptacoes/red_defesa_reativa.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 354071,
+      "bytes_webp": 107052,
+      "sha256_png": "826c7f8e3b659a61be3f91fc9538a7e482195c1ea51ea2e724eb55ada39ecc82",
+      "sha256_webp": "d011cbb98dbfe81efa7f6ee4a2a53ea4e18ecc8ca9d7afd65a46f1dc17830acd",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "igm_auxiliar_a",
+      "nome": "Emissor Auxiliar IgM A",
+      "categoria": "emissores",
+      "uso": "Equipamento/combate",
+      "mecanica": "1 de 2 emissores auxiliares; mirar alvo mais próximo",
+      "origem_enviada": "IMUnoDEF-09-Emissor-Auxiliar-IgM-A.png",
+      "png_original": "artes/png-originais/emissores/IMUnoDEF-09-Emissor-Auxiliar-IgM-A.png",
+      "webp_otimizado": "artes/webp-para-integrar/emissores/igm_auxiliar_a.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/emissores/igm_auxiliar_a.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 225461,
+      "bytes_webp": 57610,
+      "sha256_png": "a9395d1a2bc16f30fdebb77991352ed3bf5293c13ea409d3c149577a1f5ac4b7",
+      "sha256_webp": "8f6762963b818de7e2e79bd5843b7d4951addee7fff6cbb31a1e58566b19fa08",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "igm_auxiliar_b",
+      "nome": "Emissor Auxiliar IgM B",
+      "categoria": "emissores",
+      "uso": "Equipamento/combate",
+      "mecanica": "2 de 2 emissores auxiliares; mirar alvo mais próximo",
+      "origem_enviada": "IMUnoDEF-10-Emissor-Auxiliar-IgM-B.png",
+      "png_original": "artes/png-originais/emissores/IMUnoDEF-10-Emissor-Auxiliar-IgM-B.png",
+      "webp_otimizado": "artes/webp-para-integrar/emissores/igm_auxiliar_b.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/emissores/igm_auxiliar_b.webp",
+      "dimensoes_px": [
+        512,
+        512
+      ],
+      "bytes_png": 304950,
+      "bytes_webp": 89564,
+      "sha256_png": "96dbad398346c185576c2aedf9c0c5f41a944e3225101697cd205c5120e93d16",
+      "sha256_webp": "98eef860bfc5907e72d3b6c504fb4873bf35a252d96885a11abaa85ba802ed17",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true
+    },
+    {
+      "id": "fx_explosao_secrecao_acelerada",
+      "nome": "Explosão da Secreção Acelerada",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Arma: abate com proc 5% causa 25 dano em área",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_10-1.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-01-Explosao-Secrecao-Acelerada.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_explosao_secrecao_acelerada.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_explosao_secrecao_acelerada.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2256216,
+      "bytes_webp": 207908,
+      "sha256_png": "3ff5fd2422b4b01ace70bba81beee16045b7dfdcc21c50418063a8b287a2004f",
+      "sha256_webp": "9ad381b15abd2daad9a3b23f4d7577f4af0eeb69a824320955918af442d7b13e",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_explosao_reacao_cadeia",
+      "nome": "Explosão da Reação em Cadeia",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Estrela: abate com proc 10% causa 20 dano em área",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_10-2.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-02-Explosao-Reacao-em-Cadeia.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_explosao_reacao_cadeia.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_explosao_reacao_cadeia.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2149786,
+      "bytes_webp": 174874,
+      "sha256_png": "59a8862d87bb84b7ce8aba23ed25370ec67f1cef8934e959113a1a12ba6bb556",
+      "sha256_webp": "627e10fd6a83a6ac705fec39b5b6b58f13e09a46859a99b41ef5a80aa19b2af5",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_ricochete_anticorpos",
+      "nome": "Ricochete de Anticorpos",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Linha visual entre dois alvos de ricochete",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_11-3.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-03-Ricochete-de-Anticorpos.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_ricochete_anticorpos.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_ricochete_anticorpos.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 937406,
+      "bytes_webp": 92982,
+      "sha256_png": "56cadf38b590468923acb353bff4dd57c03908e2348b7fc9c4267346f5c64697",
+      "sha256_webp": "9a9040afa3b79459a50cdaa31318bd7e80dd48dfd7133284b060685a29f48810",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_impacto_choque_molecular",
+      "nome": "Impacto Choque Molecular",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Crítico: impacto com repulsão adicional",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_12-4.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-04-Impacto-Choque-Molecular.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_impacto_choque_molecular.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_impacto_choque_molecular.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2158773,
+      "bytes_webp": 138488,
+      "sha256_png": "c45cec928473069d16af455919ef4e28c60ec16de17ad8d6638f4fb74cd0f541",
+      "sha256_webp": "767021fe41406bc0d9beabb4e724e7af62e49351164f6b609f7c3bd3cf01b521",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_barreira_imunidade_emergencia",
+      "nome": "Barreira de Imunidade de Emergência",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Invulnerabilidade temporária da barreira",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_12-5.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-05-Barreira-Imunidade-de-Emergencia.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_barreira_imunidade_emergencia.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_barreira_imunidade_emergencia.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2223066,
+      "bytes_webp": 121410,
+      "sha256_png": "f94c00434bff83843ed9ff310884746b7f8c95cfe0e4bac7dbe5c2a59e7279d4",
+      "sha256_webp": "b8531100bf5a64b05bafb4e10452377e3cd5c88d37803ffa2a001a890e904b55",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_febre_persistente",
+      "nome": "Febre Persistente",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "DoT de febre nos alvos afetados",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_13-6.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-06-Febre-Persistente.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_febre_persistente.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_febre_persistente.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2028409,
+      "bytes_webp": 198866,
+      "sha256_png": "61f8b33271b4667302dde9e47a4be772790318ca2e42b8dfff317195d046ce63",
+      "sha256_webp": "cf794a4d9a0b8c16ec029b8ed18296b9369ec99dd5c823b92a650cfbabb8b893",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_congelamento_profundo",
+      "nome": "Congelamento Profundo",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Congelamento ativo com dano aumentado",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_14-7.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-07-Congelamento-Profundo.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_congelamento_profundo.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_congelamento_profundo.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2681265,
+      "bytes_webp": 254584,
+      "sha256_png": "d614ebe7870e9a71d1a9d1b1dc0a4e8f4aa4be268c54fcb306c8ad03123f4876",
+      "sha256_webp": "8dc79aba74e74b8149c6c4df2e90440e3afe20b8507b1fbebcac24a1da2d16ca",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_oxidacao_contagiosa",
+      "nome": "Oxidação Contagiosa",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Explosão secundária após morte por Oxidação",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_14-8.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-08-Oxidacao-Contagiosa.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_oxidacao_contagiosa.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_oxidacao_contagiosa.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 1736336,
+      "bytes_webp": 155532,
+      "sha256_png": "dad1ebe9bc66227e1789faebdd921696a5561f57336d43be1b19482681198b0a",
+      "sha256_webp": "e6a018d21f9a228cd7ae8fcfd85a711aad12609e6c5a6bdcb6cc9c80f01550a0",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_onda_defesa_reativa",
+      "nome": "Onda Defesa Reativa",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Onda de repulsão emitida pela barreira",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_15-9.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-09-Onda-Defesa-Reativa.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_onda_defesa_reativa.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_onda_defesa_reativa.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2408380,
+      "bytes_webp": 195650,
+      "sha256_png": "60cb6885527f41a0f72bdb12d66bb06ff75d2286ac6039d31ae7ecc6a3169a7f",
+      "sha256_webp": "f2d1313f18d6e6df866a0a374c64602abedf1ab69929bbea8e2a6ab381306841",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    },
+    {
+      "id": "fx_imunidade_congelamento",
+      "nome": "Imunidade ao Congelamento",
+      "categoria": "efeitos",
+      "uso": "VFX combate",
+      "mecanica": "Imunidade após quarta aplicação bem-sucedida de congelamento",
+      "origem_enviada": "Imagem do ChatGPT 5 de nov. de 2026, 01_05_16-10.png",
+      "png_original": "artes/png-originais/efeitos/IMUnoDEF-Bloco02-10-Imunidade-ao-Congelamento.png",
+      "webp_otimizado": "artes/webp-para-integrar/efeitos/fx_imunidade_congelamento.webp",
+      "arquivo_sugerido_no_jogo": "jogo/assets/v131/efeitos/fx_imunidade_congelamento.webp",
+      "dimensoes_px": [
+        1254,
+        1254
+      ],
+      "bytes_png": 2313710,
+      "bytes_webp": 146846,
+      "sha256_png": "e8c603b96bec45f0e330f079d4731c952c64a7ea0bd453a44acf5a8022193ec3",
+      "sha256_webp": "988041f0454a2d767f803b8d3e22f0536b867bce9b4b59d597f692469df535dd",
+      "alpha_original": true,
+      "nova_arte_de_usuario": true,
+      "dimensoes_webp_px": [
+        640,
+        640
+      ],
+      "revisao": "Bloco 2 corrigido por novo envio do usuario em 2026-11-05"
+    }
+  ],
+  "revisao_bloco2": "Corrigido: 10 efeitos substituídos, Bloco 1 intacto, toda a lógica/prompt/regras mantidos."
+}

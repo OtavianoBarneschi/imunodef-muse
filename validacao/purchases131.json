@@ -1,0 +1,25 @@
+{
+  "rows": [
+    {
+      "width": 568,
+      "height": 320,
+      "allEighteenPurchased": true
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "allEighteenPurchased": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "allEighteenPurchased": true
+    },
+    {
+      "width": 932,
+      "height": 430,
+      "allEighteenPurchased": true
+    }
+  ],
+  "errors": []
+}

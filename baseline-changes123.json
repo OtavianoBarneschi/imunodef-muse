@@ -1,0 +1,19 @@
+[
+  "jogo/src/assets.js",
+  "jogo/src/interface116.js",
+  "jogo/src/interface117.js",
+  "jogo/src/interface118.js",
+  "jogo/src/redesign.js",
+  "jogo/src/renderer.js",
+  "jogo/src/sprites.js",
+  "jogo/assets/emissores/emissor_igg.webp",
+  "jogo/assets/personagens/bacilo_invasor.webp",
+  "jogo/assets/personagens/bacteria_encapsulada.webp",
+  "jogo/assets/personagens/boss_biofilme_mae.webp",
+  "jogo/assets/personagens/boss_celula_fabrica.webp",
+  "jogo/assets/personagens/boss_colonia_alfa.webp",
+  "jogo/assets/personagens/boss_colosso_fungico.webp",
+  "jogo/assets/personagens/fungo_toxigenico.webp",
+  "jogo/assets/personagens/patogeno_refratario.webp",
+  "jogo/assets/personagens/virus_espinhoso.webp"
+]

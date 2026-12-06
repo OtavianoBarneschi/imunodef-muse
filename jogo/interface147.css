@@ -1,0 +1,532 @@
+/* Brass rims, translucent cell tissue and the plum of the talent tree. */
+:root {
+  --ui-gold: #f3d29a;
+  --ui-ivory: #fff1d4;
+  --ui-panel: radial-gradient(ellipse at 12% 0%, #91607769, transparent 65%),
+    linear-gradient(147deg, #422d47, #242237 55%, #122536);
+  --ui-inlay: linear-gradient(155deg, #453147, #241f36 66%, #192839);
+  --ui-edge: #a57e79;
+  --ui-shade: #11101ecf;
+  --ui-shell: inset 0 1px #fff0c340, inset 0 0 0 3px #100f222f, 0 12px 36px #05091491;
+}
+#arena {
+  --ui-button: radial-gradient(ellipse at 25% 0%, #b682913d, transparent 75%),
+    linear-gradient(160deg, #624356, #3c2a43 62%, #262338);
+  --ui-selected: radial-gradient(ellipse at 35% 0%, #ffcc9549, transparent 75%),
+    linear-gradient(156deg, #975d63, #62394e 66%, #472b43);
+  --ui-primary: linear-gradient(170deg, #fff0bc, #eab55f 54%, #c4813b);
+}
+#arena :is(.game-button132, .refund139 summary, .families121 button, .regions121 button, :where(#pause)) {
+  background: var(--ui-button) !important;
+  border: 1px solid var(--ui-edge) !important;
+  border-radius: 11px 5px 11px 5px;
+  box-shadow: inset 0 1px #fff1d649, inset 0 -2px #170e2a75, 0 3px 0 #160f21ba !important;
+  color: var(--ui-ivory) !important;
+  font-weight: 650;
+  text-shadow: 0 1px 2px #160c26;
+  transition: box-shadow 130ms, filter 130ms;
+}
+#arena :is(.game-button132, .refund139 summary, .families121 button, .regions121 button):is(.active, .selected, [aria-current="page"], [aria-pressed="true"]),
+#arena .refund139[open] summary {
+  background: var(--ui-selected) !important;
+  border-color: var(--ui-gold) !important;
+  box-shadow: inset 0 0 0 1px #ffde9c6b, inset 0 -3px #1b0f285c, 0 3px 0 #211423 !important;
+}
+#arena :is(.game-button132, .refund139 summary, .families121 button, .regions121 button, :where(#pause)):is(.action-primary132, .action-buy132) {
+  background: var(--ui-primary) !important;
+  border-color: #ffe8b2 !important;
+  color: #391f1c !important;
+  text-shadow: 0 1px #fff2c867;
+  box-shadow: inset 0 2px #fff5d0ba, inset 0 -2px #884a39a0, 0 3px 0 #4d2830 !important;
+}
+#arena :is(.game-button132, .refund139 summary, .families121 button, .regions121 button).action-danger132 {
+  background: linear-gradient(145deg, #884a55, #512736) !important;
+  border-color: #ce9181 !important;
+}
+#arena :is(.game-button132, .refund139 summary, .families121 button, .regions121 button):active:not(:disabled,[aria-disabled="true"]) {
+  box-shadow: inset 0 2px 5px #140a20aa !important;
+  filter: brightness(.93);
+}
+#arena :is(.game-button132, .families121 button, .regions121 button):is(:disabled,[aria-disabled="true"]) {
+  filter: saturate(.48);
+  opacity: .7;
+}
+#arena :is(button,summary,input):focus-visible {
+  outline: 2px solid #ffe7aa !important;
+  outline-offset: 2px;
+}
+#arena .topbar h1::after { content: none; }
+#arena .topbar,
+#arena .campaign-header,
+#arena .evolution-nav,
+#arena .regions121 {
+  background: linear-gradient(106deg, #231e36ee, #122638eb 82%) !important;
+  border-color: #b5917952 !important;
+}
+#arena .topbar :is(.back,[data-menu]),
+#arena .campaign-header [data-menu] {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+#arena .campaign-header > :has(.brand-art) { order: -1; }
+#arena :is(.evolution-nav button,.emitter-option)[aria-current="page"],
+#arena .emitter-option.selected { border-block-end-color: var(--ui-gold) !important; }
+#arena .evolution-nav button {
+  border-block-end-width: 2px !important;
+}
+#arena .regions121 button[aria-pressed="true"] .region-nutrients143,
+#arena .region-nutrients143 { color: var(--ui-ivory); }
+#arena .shop-wallet.resources132,
+#arena .topbar .resources132,
+#hud .battle-resources132 {
+  background: linear-gradient(150deg, #101d30, #151627);
+  border-color: #ba9a7e79;
+  color: var(--ui-ivory);
+}
+#screen .refund139 .refund-actions133 {
+  background: var(--ui-inlay);
+  border: 1px solid var(--ui-edge);
+  box-shadow: var(--ui-shell);
+}
+
+/* Menus and inspectors share the same frame; the controls carry the contrast. */
+#arena :is(.settings-modal,.stage-popup,.pause129,.help-preview141,.modal,.endless-modal,.endless-menu118,.ranking118,.result-sheet127),
+#arena .heroic-talents121 .workspace .inspector,
+#arena .lab-arsenal122 .forge-evolution {
+  background: var(--ui-panel) !important;
+  border: 1px solid #d9ad8b !important;
+  border-radius: 18px 7px 18px 7px !important;
+  box-shadow: var(--ui-shell) !important;
+  color: var(--ui-ivory);
+}
+#arena :is(.settings-modal,.help-preview141,.credits120-panel,.pause129) h2,
+#arena .stage-popup h2 { color: var(--ui-ivory); }
+#arena .settings-modal {
+  width: min(670px, calc(100% - 24px)) !important;
+  max-height: calc(100% - 16px) !important;
+  margin: auto;
+  padding: clamp(12px, 3vw, 28px) !important;
+  overflow: auto;
+  text-align: left;
+  scrollbar-color: #ac8278 #211d34;
+}
+#overlay.settings-screen {
+  background: radial-gradient(ellipse at 42% 34%, #17233e58, #060d1bbd 78%),
+    url('assets/redesign121/B.webp') center/cover !important;
+}
+.settings-heading {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #edc49163;
+}
+#arena .settings-heading h2 {
+  margin: 0;
+  font: 700 clamp(21px, 4vw, 38px)/1.05 Georgia, serif;
+}
+.settings-emblem {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  background: radial-gradient(ellipse at 33% 22%, #c88a78, #654059 71%);
+  border-radius: 50%;
+  border: 1px solid var(--ui-gold);
+  color: #fff0ca;
+  box-shadow: inset 0 0 0 2px #38233a80, 0 3px 8px #130f25ab;
+}
+#arena .settings-modal .settings-close {
+  position: static;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+}
+#arena .settings-modal svg.ui { width: 22px; height: 22px; color: var(--ui-gold); flex: none; }
+.settings-layout { display: grid; grid-template-columns: 1.05fr 1fr; gap: 14px; align-items: stretch; }
+.settings-audio {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px;
+  background: var(--ui-inlay);
+  border: 1px solid #ab868050;
+  border-radius: 13px 5px;
+}
+.settings-audio h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--ui-gold);
+  font: 700 19px/1.2 Georgia, serif;
+}
+#arena .settings-audio .audio-controls {
+  display: grid;
+  gap: 4px;
+  justify-content: stretch;
+  padding: 0;
+  margin: 0;
+}
+#arena .settings-audio .audio-controls label {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: center;
+  min-height: 34px;
+  color: #eee1d8;
+  font-size: 13px;
+}
+#arena .settings-audio input { width: 100%; min-width: 0; margin: 0; accent-color: var(--ui-gold); }
+#arena .settings-audio [data-audio-toggle] { justify-self: start; min-height: 44px; padding: 7px 12px; }
+#arena .settings-actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: center;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+}
+#arena .settings-actions button {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 10px;
+  padding: 7px 12px;
+  text-align: left;
+  font-size: 14px;
+  min-height: 44px;
+}
+#arena .settings-actions button.credits120 { font-size: 13px; }
+
+#arena .stage-popup {
+  position: relative;
+  width: min(370px, calc(100% - 16px)) !important;
+  padding: clamp(13px, 3vh, 26px) clamp(14px, 3vw, 26px) !important;
+}
+#arena .stage-close { width: 44px; height: 44px; padding: 0; }
+#arena .stage-popup .mode-switch { margin: 8px 0 12px; }
+#arena .stage-popup [data-popup-mode] {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px;
+  text-align: center;
+  white-space: normal;
+  min-width: 0;
+  min-height: 44px;
+  font-size: clamp(11px, 3.3vw, 14px);
+  line-height: 1.15;
+}
+#arena .stage-popup [data-popup-mode] img { flex: none; width: 18px; height: 18px; }
+#arena .stage-popup [data-popup-play] {
+  min-height: 48px;
+  width: 100%;
+  padding: 8px 10px;
+  white-space: normal;
+  text-align: center;
+  justify-content: center;
+  overflow-wrap: anywhere;
+  font: 800 clamp(17px, 4.7vw, 23px)/1.16 Georgia, serif !important;
+  border-radius: 13px 6px 13px 6px !important;
+}
+#arena .stage-popup.hard117 [data-popup-play] {
+  color: #fff2d9 !important;
+  background: linear-gradient(160deg, #aa5148, #732f40 72%, #53243d) !important;
+  border-color: #ffd299 !important;
+  text-shadow: 0 1px 2px #3a1c25;
+}
+
+/* Equipment and Adaptations retain their own content geometry. */
+#arena .lab-arsenal122 .forge-content119 {
+  background: radial-gradient(ellipse at 25% 35%, #46547945, transparent 68%), #101c30aa;
+  border: 1px solid #b8967b59;
+  border-radius: 18px 7px;
+}
+#arena .lab-arsenal122 .forge-hero {
+  min-width: 0;
+  justify-content: safe center;
+}
+#arena .lab-arsenal122 .forge-art {
+  height: clamp(110px, 20vh, 224px) !important;
+}
+#arena .lab-arsenal122 :is(.shot-demo141, .forge-compare141, .forge-attribute, .special-options button) {
+  background: var(--ui-inlay);
+  border-color: #b9988759;
+}
+#arena .lab-arsenal122 .forge-attribute { border: 1px solid #b9988759; border-radius: 9px 3px; }
+#arena .lab-arsenal122 .forge-attribute b { color: var(--ui-ivory); }
+#arena .lab-arsenal122 .forge-evolution { overflow: auto !important; }
+#arena .lab-red122 .red-summary,
+#arena :is(.outcome-rewards,.endless-rewards118) {
+  background: var(--ui-inlay);
+  border: 1px solid #c3977e70;
+  border-radius: 12px 5px;
+  box-shadow: inset 0 1px #ffe7ae20;
+}
+#arena .lab-red122 .red-card {
+  background: var(--ui-panel) !important;
+  border: 1px solid #b88b7c !important;
+  border-radius: 16px 6px !important;
+  box-shadow: var(--ui-shell);
+}
+#arena .lab-red122 .red-card.acquired { border-color: var(--ui-gold) !important; }
+#arena .lab-red122 .red-summary { padding-inline: 14px; }
+#arena .pause129 .pause-options129 button { white-space: normal; }
+#arena .pause129 .pause-emblem129 { border-color: var(--ui-gold); color: var(--ui-gold); background: var(--ui-button); }
+#arena .lesson141 { background: var(--ui-inlay); border-color: #bc91786e; }
+#arena .premium120.outcome.lost .outcome-content > h2 { color: #ffd3bd; }
+#arena .heroic-victory121 .outcome-content > h2 { color: var(--ui-ivory); }
+#hud :is(.wave-meter,.vitals) { background: var(--ui-inlay); border-color: #c39e7c9c; }
+#hud .spell {
+  background: radial-gradient(ellipse at 50% 4%, #97687f59, transparent 75%), var(--ui-inlay) !important;
+  border-radius: 13px 6px 13px 6px !important;
+}
+#hud .spell:not(.unavailable) { border-color: #e1b893b3; }
+.mobile126 #hud .hud-top { background: linear-gradient(110deg, #231e34, #132636); }
+.mobile126 #hud .hud-bottom { background: linear-gradient(95deg, #30223abb, #172735f5); }
+#hud .vitals #hp-fill { background: linear-gradient(90deg, #5bb3a4, #d2eed0); }
+#hud .vitals #hp-fill.critical { background: linear-gradient(90deg, #bf5261, #ffc09b); }
+
+/* A full row of upgrades with the purchase controls beside it on short screens. */
+#arena .heroic-talents121 .talent-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 7px;
+}
+#arena .heroic-talents121 .talent-actions .batch { margin: 0; }
+#arena .heroic-talents121 .panel-status:empty { display: none; }
+#arena .heroic-talents121 .node.insufficient .state-mark { border-color: #c0907b !important; color: #ffe7c9; }
+#arena .heroic-talents121 .node[aria-label*="Bloqueado"] { border-style: dashed !important; filter: saturate(.55); }
+#arena .heroic-talents121 .families121 button { border-radius: 14px 7px 14px 7px; }
+#arena .heroic-talents121 .families121 button[aria-pressed="true"] { outline: 1px solid #f8d499; outline-offset: 2px; }
+#arena .heroic-talents121 .node.selected { outline-width: 2px !important; outline-offset: 3px; }
+@media (max-height: 540px) {
+  #arena .settings-heading { margin-bottom: 8px; padding-bottom: 8px; }
+  #arena .stage-popup .popup-boss { margin-block: 2px; }
+}
+@media (max-width: 520px) {
+  #arena .settings-layout { grid-template-columns: 1fr; gap: 9px; }
+}
+@media (min-width: 700px) and (min-height: 541px) {
+  #arena .lab-arsenal122 .forge-layout { gap: 16px !important; margin-block: 10px !important; padding-block: 10px !important; }
+}
+.mobile126 #arena .topbar, .mobile126 #arena .evolution-nav {
+  height: 46px !important;
+  min-height: 46px !important;
+}
+.mobile126 #arena .topbar .logo { display: none !important; }
+.mobile126 #arena .topbar h1 { display: none !important; }
+.mobile126 #arena .topbar .meta { flex: 1; justify-content: flex-end; gap: 5px; }
+.mobile126 #arena .evolution-nav { gap: 5px !important; padding-block: 0 !important; overflow: visible; }
+.mobile126 #arena .evolution-nav button { flex: 1 1 0; padding: 4px 6px !important; }
+.mobile126 #arena .topbar .refund-label139 { display: none; }
+.mobile126 #arena .topbar .refund139 summary { padding: 0; }
+.mobile126 #arena .topbar .resources132 { gap: 3px; padding: 3px; margin-inline: 0; }
+.mobile126 #arena .heroic-talents121 .workspace {
+  gap: 7px !important;
+  padding: 7px !important;
+  grid-template-columns: minmax(0, 1fr) minmax(185px, 32%) !important;
+}
+.mobile126 #arena .heroic-talents121 .tree-viewport {
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 4px !important;
+  min-height: 0 !important;
+  padding: 1px !important;
+  overflow: visible !important;
+}
+.mobile126 #arena .families121 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 5px !important;
+  align-content: start;
+}
+.mobile126 #arena .families121 button {
+  min-width: 0;
+  font-size: clamp(10px, 1.62vw, 13px) !important;
+  padding: 4px 3px !important;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.1;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.mobile126 #arena .families121 img { width: 22px !important; height: 22px !important; flex: none; }
+.mobile126 #arena .talent-focus121 { align-self: center; padding: 0 !important; }
+.mobile126 #arena .talent-focus121 h1 { font-size: clamp(17px, 3.1vw, 24px) !important; margin: 0 !important; line-height: 1.1; }
+.mobile126 #arena .talent-medal121,
+.mobile126 #arena .heroic-talents121 .inspector .section-label { display: none; }
+.mobile126 #arena .family-wallet121 { min-height: 17px; }
+.mobile126 #arena .family-wallet121 img { width: 15px !important; height: 15px !important; }
+.mobile126 #arena .family-nodes121 {
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 68px);
+  grid-template-columns: none;
+  align-items: start;
+  gap: clamp(5px, 1.5vw, 14px) !important;
+  padding: 4px 4px 18px !important;
+}
+.mobile126 #arena .family-nodes121 .node {
+  justify-self: center;
+  border-width: 1px !important;
+  width: clamp(44px, 8vw, 64px) !important;
+  height: clamp(44px, 8vw, 64px) !important;
+}
+.mobile126 #arena .family-nodes121 .node-caption { line-height: 1; font-size: 10px !important; }
+.mobile126 #arena .heroic-talents121 .workspace .inspector {
+  padding: 6px 8px !important;
+  gap: 3px;
+  height: auto !important;
+  max-height: 100%;
+  align-self: stretch;
+  justify-content: safe center !important;
+}
+.mobile126 #arena .heroic-talents121 .inspector h2,
+.mobile126 #arena .heroic-talents121 .inspector :is(.gain,.current,.next,.talent-progress141) {
+  margin: 0 !important;
+}
+.mobile126 #arena .heroic-talents121 .inspector .gain { font-size: 24px !important; line-height: 1.06; }
+.mobile126 #arena .heroic-talents121 .inspector .gain small { font-size: 11px; }
+.mobile126 #arena .heroic-talents121 .talent-actions { margin-top: 4px; flex-wrap: nowrap; gap: 4px; }
+.mobile126 #arena .heroic-talents121 .talent-actions .buy {
+  flex: 1;
+  min-width: 0;
+  gap: 4px;
+  padding: 4px !important;
+  font-size: clamp(11px, 1.8vw, 15px) !important;
+  text-wrap: balance;
+}
+.mobile126 #arena .heroic-talents121 .talent-actions .batch { display: flex; }
+.mobile126 #arena .heroic-talents121 .talent-actions .batch button {
+  min-width: 44px;
+  padding: 0 3px;
+}
+.mobile126 #arena .heroic-talents121 .inspector .panel-status { min-height: 0; padding-top: 2px; }
+.mobile126 #arena .lab-arsenal122 .forge-list .emitter-option { min-height: 44px !important; }
+.mobile126 #arena .lab-arsenal122 .forge-art .asset-wrap,
+.mobile126 #arena .lab-arsenal122 .forge-hero .forge-art { min-height: 0 !important; height: 72px !important; }
+.mobile126 #arena .lab-arsenal122 .forge-hero { justify-content: flex-start; }
+.mobile126 #arena .adventure121 .regions121 button { padding-inline: 3px 24px !important; }
+.mobile126 #arena .region-nutrients143 { top: 3px; right: 4px; }
+.mobile126 #arena .stage-popup { max-height: calc(100% - 12px) !important; }
+@media (orientation: landscape) and (min-width: 540px) {
+  .mobile126 #arena #screen.live-screen {
+    display: grid !important;
+    grid-template: 48px minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  .mobile126 #arena #screen.live-screen :is(.topbar,.evolution-nav) { grid-area: 1 / 1; }
+  .mobile126 #arena #screen.live-screen .topbar { height: 48px !important; }
+  .mobile126 #arena #screen.live-screen .evolution-nav {
+    justify-self: start;
+    align-self: center;
+    width: min(44%, 390px);
+    margin-inline-start: 61px;
+    background: none !important;
+    border: 0;
+    z-index: 3;
+  }
+  .mobile126 #arena #screen.live-screen .evolution-nav button { min-height: 44px !important; min-width: 0; }
+  .mobile126 #arena .lab-arsenal122 .forge-list { justify-content: center; }
+  .mobile126 #arena .lab-arsenal122 .forge-list .emitter-option {
+    flex-direction: row !important;
+    padding: 3px !important;
+    gap: 3px;
+  }
+  .mobile126 #arena .lab-arsenal122 .forge-list .emitter-option .asset {
+    width: 24px !important;
+    height: 24px !important;
+    flex: none;
+  }
+  .mobile126 #arena .lab-arsenal122 .forge-hero { align-self: stretch; }
+  .mobile126 #arena .lab-arsenal122 .forge-overview { flex: 1 1 auto; min-height: 0; overflow: auto; }
+  .mobile126 #arena .lab-arsenal122 .forge-hero > [data-equip] { flex: none; margin-block: 4px 2px; }
+  .mobile126 #arena .lab-arsenal122 .forge-attributes { gap: 3px; }
+  .mobile126 #arena .lab-arsenal122 .forge-attribute { padding: 3px; }
+  .mobile126 #arena .lab-arsenal122 .forge-attribute b { font-size: clamp(14px, 2.5vw, 18px); }
+  .mobile126 #arena .lab-arsenal122 .forge-attribute small { font-size: 9px; }
+  .mobile126 #arena #screen.lab-red122 { grid-template-rows: 48px auto minmax(0, 1fr); }
+}
+@media (orientation: landscape) and (540px <= width < 665px) {
+  .mobile126 #arena #screen.live-screen .evolution-nav { width: 230px; margin-inline-start: 54px; }
+  .mobile126 #arena .evolution-nav button { font-size: 10px !important; gap: 2px; }
+  .mobile126 #arena .heroic-talents121 .talent-actions { flex-wrap: wrap; }
+  .mobile126 #arena .heroic-talents121 .talent-actions .buy { flex-basis: 100%; }
+  .mobile126 #arena .evolution-nav button:first-child > .asset-wrap:first-child { display: none !important; }
+  .mobile126 #arena .evolution-nav button .resource129,
+  .mobile126 #arena .evolution-nav button .resource129 img { width: 15px !important; height: 15px !important; min-width: 15px; }
+}
+@media (orientation: portrait) {
+  .mobile126 #arena .heroic-talents121 .workspace {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto;
+    align-content: start;
+    overflow: auto !important;
+    padding: 9px !important;
+    gap: 10px !important;
+  }
+  .mobile126 #arena .heroic-talents121 .tree-viewport { height: auto !important; min-height: 0 !important; margin: 0 !important; gap: 12px !important; }
+  .mobile126 #arena .families121 button { font-size: 11px !important; }
+  .mobile126 #arena .family-nodes121 { padding-bottom: 25px !important; }
+  .mobile126 #arena .heroic-talents121 .inspector { padding: 12px !important; max-height: none; }
+  .mobile126 #arena .lab-arsenal122 .forge-layout {
+    grid-template: auto minmax(0,1fr) / minmax(0,1fr) !important;
+  }
+  .mobile126 #arena .lab-arsenal122 .forge-list {
+    grid-area: 1 / 1 !important;
+    display: grid !important;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    height: auto !important;
+  }
+  .mobile126 #arena .lab-arsenal122 .forge-content119 {
+    grid-area: 2 / 1 !important;
+    display: flex !important;
+    flex-direction: column;
+    overflow: auto !important;
+  }
+  .mobile126 #arena .lab-arsenal122 :is(.forge-hero,.forge-evolution) { flex: none; overflow: visible !important; height: auto !important; }
+  .mobile126 #arena .lab-red122 .red-grid { grid-template-columns: 1fr !important; }
+}
+@media (orientation: portrait) and (min-height: 720px) {
+  .mobile126 #arena .talent-medal121 { display: grid; width: 112px; height: 112px; margin: 6px auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #arena :is(.game-button132,.families121 button,.regions121 button,.refund139 summary) { transition: none !important; }
+}
+
+/* Keep the region art continuous beneath the map controls. */
+#arena .campaign-screen.adventure121 {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(180deg, #0e1822ed 0%, #111e2ac2 9%, #1a263696 19%, #202d3960 33%, #101c2b00 58%),
+    var(--campaign-tissue, none) center / cover no-repeat #142339 !important;
+}
+#arena .campaign-screen :is(.campaign-header, .regions121, .campaign-body, .map-viewport, .map-board, .tissue-map) {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+#arena .campaign-header .shop-wallet {
+  border: 1px solid #bda57e60;
+  border-radius: 36px;
+  background: radial-gradient(ellipse at top, #49636a8a, #142a34bc 85%) !important;
+  box-shadow: 0 9px 25px #10152080, inset 0 1px 1px #e6b27750;
+}
+#arena .regions121 button:not(:disabled) {
+  border-radius: 40% 27% 38% 26% / 60% 48% 52% 48% !important;
+  box-shadow: 0 4px 12px #0a131a72 !important;
+}
+#arena .regions121 button[aria-pressed="true"] {
+  box-shadow: 0 2px 13px #e3b5773c, inset 0 0 6px #fff0ca67 !important;
+}

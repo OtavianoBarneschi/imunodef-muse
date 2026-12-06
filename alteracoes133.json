@@ -1,0 +1,66 @@
+{
+  "jogo/index.html": {
+    "before": "055c8d491ffb1d624bd359418f69921369a21deccca8f3b4ac76d76d8fd727b2",
+    "after": "cb1d5d97662a0b2e16a70b9a7988dd6c98d5d4cd5fa52e8418da543618fec79d"
+  },
+  "jogo/src/combat.js": {
+    "before": "779bbeb6ac9f54bf3ffc232dd0df4dbaa36c9b3eedf450790eec8efe4bd789d9",
+    "after": "cd50afa080ebd620507006e894e3222a637ced84c5694125b989068c5bf53a4d"
+  },
+  "jogo/src/data133.js": {
+    "before": null,
+    "after": "0afcce721b5fa9ec354e57fc53052f550d6c113d9d5bf8286d58e02de13fa591"
+  },
+  "jogo/src/interface117.js": {
+    "before": "7a597ce5d09cd3fad3907b8c7b5fbfa3cb0f0d0f6389089697a80d9bb70d4242",
+    "after": "e015d0640d369b26cf94c1c87a932c1d22021bb784fdc05fd396b2fb8e009350"
+  },
+  "jogo/src/interface121.js": {
+    "before": "8ace93f07de489cb2f3600e4b5f41b1e1f19bec25acbb0ec974194dadb955611",
+    "after": "f74b0f36b24d55ada243936e121fbafd7d4f55e3f392cbad1c0ee385c979fa03"
+  },
+  "jogo/src/interface131.js": {
+    "before": "1c2cc4077ac91c04694da30bec1cbbd69977b91bd20fdf47721e89187452294c",
+    "after": "92dfdcb1d233a3de52a4ec08d5020e40e8d7bed6066e2ebbed8591ea8738c9bb"
+  },
+  "jogo/src/interface133.js": {
+    "before": null,
+    "after": "9ee6bdfeb16885c4a4d3b882eec7bd77cb8fe1056bedefbffdf8754d6aa52274"
+  },
+  "jogo/src/main.js": {
+    "before": "d72a61997f83f275c44c7421889ed6f844421c2e523f0002802ab8d6a54054e0",
+    "after": "74e6783e6224dce457ce3268800096bda11129fb2d45d8d9594b8cced47f93dc"
+  },
+  "jogo/src/redesign.js": {
+    "before": "966578b17298e52ff06173f665dfb0ee45d955fe2f0c1db640126e4b5b2a0f7d",
+    "after": "a9c2103f07dd6141953baf460ad2c918ee93fd6ad6c12c88bc93bfe452050ca6"
+  },
+  "jogo/src/rules133.js": {
+    "before": null,
+    "after": "d045042b8d31e008a4d379d24786d9922d773fa20e80056c006aa38f18a66a45"
+  },
+  "jogo/src/save.js": {
+    "before": "8df5f4ae4379be3bac69e23d00caca97d44f77c8b956c070f825ac7c3558e461",
+    "after": "26e97979d5d24f6b5042ffa522322f383a3a3d4d3ca3cbd501e4592f40c47fc7"
+  },
+  "jogo/src/talents-ui.js": {
+    "before": "a97a529510a75a59d32040716c52ce923ff284a8cd3113bf964123198920f14d",
+    "after": "be5cf5fef72d226f2ea82ae0c6c4e383ce39e042dc5ee0782dddeab2a3faafbc"
+  },
+  "jogo/src/ui.js": {
+    "before": "fbaa6e1d1161d1d1ead30a9c9267a93fa7b443717dd5dc0f0757e94c498593ab",
+    "after": "98b4fb15b164d06cb077cd439709c7f26b21602ac3e6a2a3a643c5fc404fd731"
+  },
+  "jogo/src/upgrades.js": {
+    "before": "a87b344ae9212e0d791dba100ea9d3e66ab050d4e3eae65c2cae54922f5dc24b",
+    "after": "7e02aa53e5199d1e204dc2dabf2a7df75a5d820149771abd5c65e60023a5f393"
+  },
+  "jogo/src/validation131.js": {
+    "before": "7e77e3cb6faab2cf8a04cc5e667730047b6cce4be8358ab3270845663a666db1",
+    "after": "0467c133e3cd2f885f210d8a64725ee8e55ce8de5cc8d86bf09d5ae4b4bc6578"
+  },
+  "jogo/v133.css": {
+    "before": null,
+    "after": "60d82eb10e6f758072960107d88fc85821f96955529a3fe917cf427806306b03"
+  }
+}

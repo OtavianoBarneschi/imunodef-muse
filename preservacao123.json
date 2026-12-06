@@ -1,0 +1,29 @@
+{
+  "modifiedPresentationSources": [
+    "assets.js",
+    "interface116.js",
+    "interface117.js",
+    "interface118.js",
+    "interface119.js",
+    "interface121.js",
+    "redesign.js",
+    "renderer.js",
+    "sprites.js"
+  ],
+  "mechanicsByteIdentical": [
+    "config.js",
+    "campaign.js",
+    "combat.js",
+    "red-combat.js",
+    "economy.js",
+    "upgrades.js",
+    "enemies.js",
+    "waves.js",
+    "save.js",
+    "codec118.js",
+    "progression116.js",
+    "progression118.js",
+    "progression119.js",
+    "interface122.js"
+  ]
+}

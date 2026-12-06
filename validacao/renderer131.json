@@ -1,0 +1,70 @@
+{
+  "method": "Chromium headless on this Windows PC; mobile viewport 844x390, requested DPR 3 capped at 2. Timed synthetic frozen renderer fixtures, every enemy retained. Not a physical-phone FPS claim. Run without other browser QA.",
+  "rows": [
+    {
+      "count": 24,
+      "seconds": 6.004499999999814,
+      "frames": 357,
+      "fps": 59.45540844366909,
+      "p50FrameMs": 16.699999999999818,
+      "p95FrameMs": 16.700000000000728,
+      "living": 24,
+      "heapMB": 9.5367431640625,
+      "sprites": 15,
+      "buffer": [
+        1536,
+        684
+      ],
+      "canvases": 1
+    },
+    {
+      "count": 500,
+      "seconds": 6.007899999999814,
+      "frames": 281,
+      "fps": 46.771750528472296,
+      "p50FrameMs": 16.700000000000728,
+      "p95FrameMs": 33.399999999999636,
+      "living": 500,
+      "heapMB": 9.5367431640625,
+      "sprites": 16,
+      "buffer": [
+        1536,
+        684
+      ],
+      "canvases": 1
+    },
+    {
+      "count": 3000,
+      "seconds": 6.014,
+      "frames": 150,
+      "fps": 24.94180246092451,
+      "p50FrameMs": 33.400000000001455,
+      "p95FrameMs": 50.099999999998545,
+      "living": 3000,
+      "heapMB": 9.5367431640625,
+      "sprites": 16,
+      "buffer": [
+        768,
+        342
+      ],
+      "canvases": 1
+    },
+    {
+      "count": 11000,
+      "seconds": 6.010600000000373,
+      "frames": 50,
+      "fps": 8.318637074501197,
+      "p50FrameMs": 133.29999999999927,
+      "p95FrameMs": 149.89999999999782,
+      "living": 11000,
+      "heapMB": 9.5367431640625,
+      "sprites": 16,
+      "buffer": [
+        768,
+        342
+      ],
+      "canvases": 1
+    }
+  ],
+  "suitableDesktopRenderer": true
+}

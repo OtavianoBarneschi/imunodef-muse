@@ -1,0 +1,67 @@
+{
+  "method": "600 simulated seconds / 12,000 real engine steps; no rendering, wall invulnerable and shooting disabled only in harness; every live enemy retained, full exact save validation/reload at each minute. Not 600 seconds wall time.",
+  "wallSeconds": 424.7392532,
+  "rows": [
+    {
+      "simulatedSeconds": 59.99999999999873,
+      "living": 4681,
+      "heapMB": 33.720802307128906,
+      "saveBytes": 152828
+    },
+    {
+      "simulatedSeconds": 119.99999999999532,
+      "living": 10021,
+      "heapMB": 58.77222442626953,
+      "saveBytes": 319275
+    },
+    {
+      "simulatedSeconds": 180.00000000000668,
+      "living": 15361,
+      "heapMB": 31.95343017578125,
+      "saveBytes": 492514
+    },
+    {
+      "simulatedSeconds": 240.00000000002032,
+      "living": 20701,
+      "heapMB": 67.68938446044922,
+      "saveBytes": 667381
+    },
+    {
+      "simulatedSeconds": 300.00000000003394,
+      "living": 26041,
+      "heapMB": 92.38235473632812,
+      "saveBytes": 842097
+    },
+    {
+      "simulatedSeconds": 360.0000000000476,
+      "living": 31381,
+      "heapMB": 153.2581558227539,
+      "saveBytes": 1017799
+    },
+    {
+      "simulatedSeconds": 420.0000000000612,
+      "living": 36721,
+      "heapMB": 167.0592498779297,
+      "saveBytes": 1192987
+    },
+    {
+      "simulatedSeconds": 480.00000000007486,
+      "living": 42061,
+      "heapMB": 160.75918579101562,
+      "saveBytes": 1369328
+    },
+    {
+      "simulatedSeconds": 540.0000000000566,
+      "living": 47401,
+      "heapMB": 228.54390716552734,
+      "saveBytes": 1545778
+    },
+    {
+      "simulatedSeconds": 600.000000000002,
+      "living": 52741,
+      "heapMB": 127.22664642333984,
+      "saveBytes": 1721225
+    }
+  ],
+  "passed": true
+}

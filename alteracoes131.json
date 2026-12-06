@@ -1,0 +1,150 @@
+{
+  "jogo/index.html": {
+    "before": "3f50a15b9fc4493c4c256977f04d61316dbd81eb1aeb76396b4eae30b49d3f7c",
+    "after": "f3a12cd44365478c173e77192cdf2d7588f381d0578c64f33d298058531288d9"
+  },
+  "jogo/src/assets.js": {
+    "before": "360ea8211b314ea40f69d902b960c863aba6f977cf44fc6c304fedc81623ab31",
+    "after": "d32d7753b86c95c86e2aef80e2cfdc107318d86a619542b3ada669f1f5486711"
+  },
+  "jogo/src/combat.js": {
+    "before": "8746c611425deda1a9594a054927f5cbaaa678e1282119b8c1b4004fe57166ac",
+    "after": "779bbeb6ac9f54bf3ffc232dd0df4dbaa36c9b3eedf450790eec8efe4bd789d9"
+  },
+  "jogo/src/data131.js": {
+    "before": null,
+    "after": "3f0d3e36e364acb6d98bc6f55a7e2355bbd1603af7f02aa48e7a42799d396e55"
+  },
+  "jogo/src/enemies.js": {
+    "before": "b4efaf7da187a5f7bab03b3388a572b62089df6aa56b869577409a6e297168b0",
+    "after": "95a18bb45c476d80eede4deecd179ebadf7835a7264afeed8883225c133f9af2"
+  },
+  "jogo/src/interface118.js": {
+    "before": "7e04264d69d2af22ebb3b3505d3647a22819d06500e7e1dfbfeba56d361a77ab",
+    "after": "c78ec7850be9460ff58574f1f5485e25b60a0f7b2333babcb6e0c1fdcb33e9e0"
+  },
+  "jogo/src/interface119.js": {
+    "before": "468132d08fa47586f5da5ffecebaa97f09ac2eebb8bf40664fa761e49fe2ce36",
+    "after": "26d8833ba694fa3ce0d7f81bdcd97aaf31aae18b24471fe3a342daa7138045a0"
+  },
+  "jogo/src/interface131.js": {
+    "before": null,
+    "after": "1c2cc4077ac91c04694da30bec1cbbd69977b91bd20fdf47721e89187452294c"
+  },
+  "jogo/src/main.js": {
+    "before": "2790b90cc25605dec073fbaff70e87e2047a6bc1650ae3ab9ba865e897aacac3",
+    "after": "d72a61997f83f275c44c7421889ed6f844421c2e523f0002802ab8d6a54054e0"
+  },
+  "jogo/src/progression119.js": {
+    "before": "e1b66fd76e4f3af3c0a6e94a98327e064190a9bd8574bdea82765ffb8b3cbfd8",
+    "after": "44a14736dd0d990c180059833b5b2f0eef1df0f60ccee3579c540b2c925d4962"
+  },
+  "jogo/src/red-combat.js": {
+    "before": "03acc7646b0637e001073e52302babc7bbf1b22568dca76b838409ce01457d7c",
+    "after": "4786a58cbc46c697efbcb65eb9783460c0c37888a11ef240f77c882ca4fd5318"
+  },
+  "jogo/src/renderer.js": {
+    "before": "da593d2ae2cb02477336502256169fb149f07a89e98f50e2a4a45d8d28b6fad1",
+    "after": "660001b0895e05b43cb01f69e998dc05082a62ea59910bebd937ab84e89a00f0"
+  },
+  "jogo/src/rules131.js": {
+    "before": null,
+    "after": "e3c9aabfafd17a0ab11666969c1f429350982ae8f999893e171f8b978a42a517"
+  },
+  "jogo/src/save.js": {
+    "before": "25b53c856328f9b6c8fdd3e90e4f1aed4cb2c9cceb83aed4b2b9e0e1f0672d9c",
+    "after": "8df5f4ae4379be3bac69e23d00caca97d44f77c8b956c070f825ac7c3558e461"
+  },
+  "jogo/src/sprites.js": {
+    "before": "8bf80e40bc6ae38d854d698666e83be6b99db3708bb3d15cdc91d47fa4784f47",
+    "after": "94b819eece8f5bad7d831d20fee1c707e1b6582299b4f2b616aa7c6182ff8dca"
+  },
+  "jogo/src/validation131.js": {
+    "before": null,
+    "after": "7e77e3cb6faab2cf8a04cc5e667730047b6cce4be8358ab3270845663a666db1"
+  },
+  "jogo/assets/v131/adaptacoes/red_anticorpos_ricocheteantes.webp": {
+    "before": null,
+    "after": "24f85fbdc7c56bcb4c8ebcfe8f2f306ff4f0d0f9b12836e70b8e4020d3b822df"
+  },
+  "jogo/assets/v131/adaptacoes/red_choque_molecular.webp": {
+    "before": null,
+    "after": "93d06a896beba9adf97a6678806c0aa6e5a0bcfc6173f72d6d3bcdc7c76117ab"
+  },
+  "jogo/assets/v131/adaptacoes/red_congelamento_profundo.webp": {
+    "before": null,
+    "after": "d89aeb2f822e6e5771fbcba8bd878098510ea3eeea4178e99283e5575339bf75"
+  },
+  "jogo/assets/v131/adaptacoes/red_defesa_reativa.webp": {
+    "before": null,
+    "after": "d011cbb98dbfe81efa7f6ee4a2a53ea4e18ecc8ca9d7afd65a46f1dc17830acd"
+  },
+  "jogo/assets/v131/adaptacoes/red_febre_persistente.webp": {
+    "before": null,
+    "after": "14d6358840d7f974de9f6afd5100310b86b7f7ed73537d08210a5839047491cd"
+  },
+  "jogo/assets/v131/adaptacoes/red_imunidade_emergencia.webp": {
+    "before": null,
+    "after": "c430eac1e76b41d54c4194b060746079ee288e121c584063bd24333beaa29082"
+  },
+  "jogo/assets/v131/adaptacoes/red_oxidacao_contagiosa.webp": {
+    "before": null,
+    "after": "abf9d5e2041907a4a63a037af670ab82a0a76efc56461834bba4cb0f0779238b"
+  },
+  "jogo/assets/v131/adaptacoes/red_reacao_em_cadeia.webp": {
+    "before": null,
+    "after": "f0e41f0f0a022e1245a4c88e01846b1bb24665ffac72da08f40bcf7835615936"
+  },
+  "jogo/assets/v131/efeitos/fx_barreira_imunidade_emergencia.webp": {
+    "before": null,
+    "after": "b8531100bf5a64b05bafb4e10452377e3cd5c88d37803ffa2a001a890e904b55"
+  },
+  "jogo/assets/v131/efeitos/fx_congelamento_profundo.webp": {
+    "before": null,
+    "after": "8dc79aba74e74b8149c6c4df2e90440e3afe20b8507b1fbebcac24a1da2d16ca"
+  },
+  "jogo/assets/v131/efeitos/fx_explosao_reacao_cadeia.webp": {
+    "before": null,
+    "after": "627e10fd6a83a6ac705fec39b5b6b58f13e09a46859a99b41ef5a80aa19b2af5"
+  },
+  "jogo/assets/v131/efeitos/fx_explosao_secrecao_acelerada.webp": {
+    "before": null,
+    "after": "9ad381b15abd2daad9a3b23f4d7577f4af0eeb69a824320955918af442d7b13e"
+  },
+  "jogo/assets/v131/efeitos/fx_febre_persistente.webp": {
+    "before": null,
+    "after": "cf794a4d9a0b8c16ec029b8ed18296b9369ec99dd5c823b92a650cfbabb8b893"
+  },
+  "jogo/assets/v131/efeitos/fx_impacto_choque_molecular.webp": {
+    "before": null,
+    "after": "767021fe41406bc0d9beabb4e724e7af62e49351164f6b609f7c3bd3cf01b521"
+  },
+  "jogo/assets/v131/efeitos/fx_imunidade_congelamento.webp": {
+    "before": null,
+    "after": "988041f0454a2d767f803b8d3e22f0536b867bce9b4b59d597f692469df535dd"
+  },
+  "jogo/assets/v131/efeitos/fx_onda_defesa_reativa.webp": {
+    "before": null,
+    "after": "f2d1313f18d6e6df866a0a374c64602abedf1ab69929bbea8e2a6ab381306841"
+  },
+  "jogo/assets/v131/efeitos/fx_oxidacao_contagiosa.webp": {
+    "before": null,
+    "after": "e6a018d21f9a228cd7ae8fcfd85a711aad12609e6c5a6bdcb6cc9c80f01550a0"
+  },
+  "jogo/assets/v131/efeitos/fx_ricochete_anticorpos.webp": {
+    "before": null,
+    "after": "9a9040afa3b79459a50cdaa31318bd7e80dd48dfd7133284b060685a29f48810"
+  },
+  "jogo/assets/v131/emissores/igm_auxiliar_a.webp": {
+    "before": null,
+    "after": "8f6762963b818de7e2e79bd5843b7d4951addee7fff6cbb31a1e58566b19fa08"
+  },
+  "jogo/assets/v131/emissores/igm_auxiliar_b.webp": {
+    "before": null,
+    "after": "98eef860bfc5907e72d3b6c504fb4873bf35a252d96885a11abaa85ba802ed17"
+  },
+  "functions/api/endless/[[path]].js": {
+    "before": "6a1a7b816d648df429d20693824be2703717c12fff8ed063dce0071779fca2a9",
+    "after": "8f68f9017fd1525ab49c44fadea2742d60fe6887aef0500e29723590c0e24bcc"
+  }
+}

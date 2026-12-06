@@ -1,0 +1,27 @@
+{
+  "url": "https://imunodef.pages.dev/",
+  "commit": "f4131e0",
+  "errors": [],
+  "checks": [
+    {
+      "mobile": false,
+      "version": "V1.29",
+      "map": true,
+      "popup": true,
+      "automaticFire": true,
+      "touchAndRotation": false,
+      "preservedBattleReload": false,
+      "manifest": true
+    },
+    {
+      "mobile": true,
+      "version": "V1.29",
+      "map": true,
+      "popup": true,
+      "automaticFire": true,
+      "touchAndRotation": true,
+      "preservedBattleReload": true,
+      "manifest": true
+    }
+  ]
+}

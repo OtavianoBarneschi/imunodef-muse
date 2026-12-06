@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS players(id TEXT PRIMARY KEY,token_hash TEXT NOT NULL UNIQUE,created INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS runs(id TEXT PRIMARY KEY,player_id TEXT NOT NULL REFERENCES players(id),balance TEXT NOT NULL,started INTEGER NOT NULL,expires INTEGER NOT NULL,consumed INTEGER NOT NULL DEFAULT 0,kills INTEGER,time REAL);
+CREATE INDEX IF NOT EXISTS runs_player ON runs(player_id,started DESC);
+CREATE INDEX IF NOT EXISTS runs_expiry ON runs(expires);
+CREATE TABLE IF NOT EXISTS records(player_id TEXT NOT NULL REFERENCES players(id),balance TEXT NOT NULL,name TEXT NOT NULL,kills INTEGER NOT NULL CHECK(kills>=0),time REAL NOT NULL CHECK(time>=0),achieved INTEGER NOT NULL,PRIMARY KEY(player_id,balance));
+CREATE INDEX IF NOT EXISTS ranking ON records(balance,kills DESC,achieved ASC,player_id ASC);
+CREATE TABLE IF NOT EXISTS limits(key TEXT PRIMARY KEY,count INTEGER NOT NULL,expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS limits_expiry ON limits(expires);

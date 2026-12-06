@@ -1,0 +1,651 @@
+{
+  "engine": "chromium",
+  "viewport": [
+    568,
+    320
+  ],
+  "dpr": 2,
+  "latencyMs": 150,
+  "downloadBytesPerSecond": 250000,
+  "uploadBytesPerSecond": 100000,
+  "wallSeconds": 37.718,
+  "decode": {
+    "ms": 33843.60000000009,
+    "count": 20,
+    "failed": []
+  },
+  "resources": [
+    {
+      "url": "127.0.0.1:4173/style.css",
+      "duration": 457.39999999990687,
+      "transfer": 28491
+    },
+    {
+      "url": "127.0.0.1:4173/campaign.css",
+      "duration": 298.5,
+      "transfer": 4923
+    },
+    {
+      "url": "127.0.0.1:4173/theme.css",
+      "duration": 299.39999999990687,
+      "transfer": 5344
+    },
+    {
+      "url": "127.0.0.1:4173/talents.css",
+      "duration": 393.20000000018626,
+      "transfer": 13669
+    },
+    {
+      "url": "127.0.0.1:4173/progression.css",
+      "duration": 282.20000000018626,
+      "transfer": 4519
+    },
+    {
+      "url": "127.0.0.1:4173/v110.css",
+      "duration": 361.1999999997206,
+      "transfer": 9069
+    },
+    {
+      "url": "127.0.0.1:4173/redesign.css",
+      "duration": 679.5999999996275,
+      "transfer": 21915
+    },
+    {
+      "url": "127.0.0.1:4173/v112.css",
+      "duration": 535.8999999999069,
+      "transfer": 5128
+    },
+    {
+      "url": "127.0.0.1:4173/integration.css",
+      "duration": 632.5,
+      "transfer": 13233
+    },
+    {
+      "url": "127.0.0.1:4173/v113.css",
+      "duration": 600,
+      "transfer": 5839
+    },
+    {
+      "url": "127.0.0.1:4173/v115.css",
+      "duration": 615.7999999998137,
+      "transfer": 3463
+    },
+    {
+      "url": "127.0.0.1:4173/v116.css",
+      "duration": 695.2999999998137,
+      "transfer": 7731
+    },
+    {
+      "url": "127.0.0.1:4173/v117.css",
+      "duration": 758.5,
+      "transfer": 13155
+    },
+    {
+      "url": "127.0.0.1:4173/v118.css",
+      "duration": 821.6000000000931,
+      "transfer": 7859
+    },
+    {
+      "url": "127.0.0.1:4173/v119.css",
+      "duration": 869,
+      "transfer": 7909
+    },
+    {
+      "url": "127.0.0.1:4173/v122.css",
+      "duration": 884.6000000000931,
+      "transfer": 2526
+    },
+    {
+      "url": "127.0.0.1:4173/v120.css",
+      "duration": 900.1000000000931,
+      "transfer": 8610
+    },
+    {
+      "url": "127.0.0.1:4173/v121.css",
+      "duration": 979.3999999999069,
+      "transfer": 22108
+    },
+    {
+      "url": "127.0.0.1:4173/v123.css",
+      "duration": 932,
+      "transfer": 1311
+    },
+    {
+      "url": "127.0.0.1:4173/mobile126.css",
+      "duration": 1201.3999999999069,
+      "transfer": 29021
+    },
+    {
+      "url": "127.0.0.1:4173/mobile127.css",
+      "duration": 1137.5,
+      "transfer": 8111
+    },
+    {
+      "url": "127.0.0.1:4173/v128.css",
+      "duration": 1074,
+      "transfer": 2086
+    },
+    {
+      "url": "127.0.0.1:4173/v129.css",
+      "duration": 1089.7999999998137,
+      "transfer": 3063
+    },
+    {
+      "url": "127.0.0.1:4173/v130.css",
+      "duration": 1121.6000000000931,
+      "transfer": 1967
+    },
+    {
+      "url": "src/config.js",
+      "duration": 1178.3999999999069,
+      "transfer": 5140
+    },
+    {
+      "url": "src/campaign.js",
+      "duration": 1268.4000000003725,
+      "transfer": 5270
+    },
+    {
+      "url": "src/red-stars.js",
+      "duration": 1268.8000000002794,
+      "transfer": 3764
+    },
+    {
+      "url": "src/economy.js",
+      "duration": 1283.5,
+      "transfer": 2499
+    },
+    {
+      "url": "src/save.js",
+      "duration": 1411.6000000000931,
+      "transfer": 18826
+    },
+    {
+      "url": "src/upgrades.js",
+      "duration": 1411.2999999998137,
+      "transfer": 6470
+    },
+    {
+      "url": "src/waves.js",
+      "duration": 1426.5999999996275,
+      "transfer": 6488
+    },
+    {
+      "url": "src/enemies.js",
+      "duration": 1464.5999999996275,
+      "transfer": 2812
+    },
+    {
+      "url": "src/red-combat.js",
+      "duration": 1464.3000000002794,
+      "transfer": 1779
+    },
+    {
+      "url": "src/combat.js",
+      "duration": 1562.2000000001863,
+      "transfer": 25341
+    },
+    {
+      "url": "src/progression116.js",
+      "duration": 1726.2000000001863,
+      "transfer": 11733
+    },
+    {
+      "url": "src/progression118.js",
+      "duration": 1707.1000000000931,
+      "transfer": 10971
+    },
+    {
+      "url": "src/endless-validator118.js",
+      "duration": 1627.1000000000931,
+      "transfer": 4375
+    },
+    {
+      "url": "src/codec118.js",
+      "duration": 1658.8999999999069,
+      "transfer": 2434
+    },
+    {
+      "url": "src/progression119.js",
+      "duration": 1723,
+      "transfer": 6178
+    },
+    {
+      "url": "src/data131.js",
+      "duration": 1740,
+      "transfer": 3164
+    },
+    {
+      "url": "src/validation131.js",
+      "duration": 1885.5,
+      "transfer": 9088
+    },
+    {
+      "url": "src/rules131.js",
+      "duration": 1916.6999999997206,
+      "transfer": 11848
+    },
+    {
+      "url": "src/audio120.js",
+      "duration": 1931.8000000002794,
+      "transfer": 5468
+    },
+    {
+      "url": "src/av120-assets.js",
+      "duration": 2073.899999999907,
+      "transfer": 12511
+    },
+    {
+      "url": "src/assets.js",
+      "duration": 2297,
+      "transfer": 27310
+    },
+    {
+      "url": "src/renderer.js",
+      "duration": 2169.399999999907,
+      "transfer": 18269
+    },
+    {
+      "url": "src/sprites.js",
+      "duration": 2106.100000000093,
+      "transfer": 3410
+    },
+    {
+      "url": "src/talents-ui.js",
+      "duration": 2264.899999999907,
+      "transfer": 11244
+    },
+    {
+      "url": "src/ui.js",
+      "duration": 2376.7999999998137,
+      "transfer": 20611
+    },
+    {
+      "url": "src/interface116.js",
+      "duration": 2392.399999999907,
+      "transfer": 9048
+    },
+    {
+      "url": "src/redesign.js",
+      "duration": 2459,
+      "transfer": 23995
+    },
+    {
+      "url": "src/interface117.js",
+      "duration": 2360.2000000001863,
+      "transfer": 2019
+    },
+    {
+      "url": "src/interface119.js",
+      "duration": 2544.600000000093,
+      "transfer": 8911
+    },
+    {
+      "url": "src/interface118.js",
+      "duration": 2655.3000000002794,
+      "transfer": 21600
+    },
+    {
+      "url": "src/av120.js",
+      "duration": 2560.600000000093,
+      "transfer": 4521
+    },
+    {
+      "url": "src/interface121.js",
+      "duration": 2624.2999999998137,
+      "transfer": 5900
+    },
+    {
+      "url": "src/interface120.js",
+      "duration": 2623.600000000093,
+      "transfer": 5052
+    },
+    {
+      "url": "src/interface122.js",
+      "duration": 2639.1999999997206,
+      "transfer": 2179
+    },
+    {
+      "url": "src/interface123.js",
+      "duration": 2725.399999999907,
+      "transfer": 1920
+    },
+    {
+      "url": "src/mobile126.js",
+      "duration": 2756,
+      "transfer": 6632
+    },
+    {
+      "url": "src/interface129.js",
+      "duration": 2811.3000000002794,
+      "transfer": 1938
+    },
+    {
+      "url": "src/mobile127.js",
+      "duration": 2843,
+      "transfer": 4691
+    },
+    {
+      "url": "src/interface130.js",
+      "duration": 2841.600000000093,
+      "transfer": 2290
+    },
+    {
+      "url": "src/interface131.js",
+      "duration": 2908.7000000001863,
+      "transfer": 14212
+    },
+    {
+      "url": "src/main.js",
+      "duration": 3042.899999999907,
+      "transfer": 13943
+    },
+    {
+      "url": "habilidades/explosao_oxidativa_area.webp",
+      "duration": 1647.6000000000931,
+      "transfer": 45384
+    },
+    {
+      "url": "habilidades/neutrofilos_congelamento.webp",
+      "duration": 1413.7999999998137,
+      "transfer": 32266
+    },
+    {
+      "url": "interface/icone_integridade_celular.webp",
+      "duration": 1308.2999999998137,
+      "transfer": 22838
+    },
+    {
+      "url": "interface/nutrientes.png",
+      "duration": 22165.200000000186,
+      "transfer": 962765
+    },
+    {
+      "url": "premium120/impact.webp",
+      "duration": 1801.3999999999069,
+      "transfer": 41460
+    },
+    {
+      "url": "premium120/critical.webp",
+      "duration": 10016.399999999907,
+      "transfer": 56858
+    },
+    {
+      "url": "premium120/burst.webp",
+      "duration": 12030,
+      "transfer": 135356
+    },
+    {
+      "url": "premium120/dissolve.webp",
+      "duration": 11168.799999999814,
+      "transfer": 90290
+    },
+    {
+      "url": "premium120/containment.webp",
+      "duration": 11028,
+      "transfer": 35872
+    },
+    {
+      "url": "premium120/reward-flower.webp",
+      "duration": 13741.400000000373,
+      "transfer": 101190
+    },
+    {
+      "url": "premium120/heat.webp",
+      "duration": 15226.900000000373,
+      "transfer": 171302
+    },
+    {
+      "url": "cenarios/fundo_menu.webp",
+      "duration": 1456.1000000000931,
+      "transfer": 33918
+    },
+    {
+      "url": "cenarios/pele_ferida.webp",
+      "duration": 5048.200000000186,
+      "transfer": 185352
+    },
+    {
+      "url": "update129/logo.png",
+      "duration": 29959.600000000093,
+      "transfer": 1276536
+    },
+    {
+      "url": "personagens/boss_biofilme_mae.webp",
+      "duration": 3755,
+      "transfer": 110602
+    },
+    {
+      "url": "personagens/boss_colosso_fungico.webp",
+      "duration": 14650,
+      "transfer": 138780
+    },
+    {
+      "url": "personagens/boss_celula_fabrica.webp",
+      "duration": 16162.799999999814,
+      "transfer": 129892
+    },
+    {
+      "url": "interface/estrela_vermelha.webp",
+      "duration": 2977.2000000001863,
+      "transfer": 59024
+    },
+    {
+      "url": "interface/estrela_amarela.webp",
+      "duration": 4500.4000000003725,
+      "transfer": 57778
+    },
+    {
+      "url": "personagens/boss_colonia_alfa.webp",
+      "duration": 18801.80000000028,
+      "transfer": 179588
+    },
+    {
+      "url": "interface/portal_endless.webp",
+      "duration": 5023.100000000093,
+      "transfer": 49498
+    },
+    {
+      "url": "cenarios/mapa_campanha_base.webp",
+      "duration": 21506.200000000186,
+      "transfer": 286124
+    },
+    {
+      "url": "premium120/shoot.ogg",
+      "duration": 4602.4000000003725,
+      "transfer": 7053
+    },
+    {
+      "url": "premium120/hit.ogg",
+      "duration": 4872.800000000279,
+      "transfer": 5651
+    },
+    {
+      "url": "premium120/critical.ogg",
+      "duration": 5121.899999999907,
+      "transfer": 9100
+    },
+    {
+      "url": "premium120/death.ogg",
+      "duration": 5398.699999999721,
+      "transfer": 21170
+    },
+    {
+      "url": "premium120/wall.ogg",
+      "duration": 5183.9000000003725,
+      "transfer": 6870
+    },
+    {
+      "url": "premium120/rupture.ogg",
+      "duration": 5912.300000000279,
+      "transfer": 28574
+    },
+    {
+      "url": "premium120/ice.ogg",
+      "duration": 6239.100000000093,
+      "transfer": 29247
+    },
+    {
+      "url": "premium120/fire.ogg",
+      "duration": 6428.399999999907,
+      "transfer": 48207
+    },
+    {
+      "url": "premium120/fever.ogg",
+      "duration": 6647.799999999814,
+      "transfer": 27947
+    },
+    {
+      "url": "premium120/select.ogg",
+      "duration": 6522.200000000186,
+      "transfer": 4671
+    },
+    {
+      "url": "premium120/equip.ogg",
+      "duration": 6771.899999999907,
+      "transfer": 9268
+    },
+    {
+      "url": "premium120/buy.ogg",
+      "duration": 6976.399999999907,
+      "transfer": 14469
+    },
+    {
+      "url": "premium120/unavailable.ogg",
+      "duration": 6945.100000000093,
+      "transfer": 6693
+    },
+    {
+      "url": "premium120/ready.ogg",
+      "duration": 7053.700000000186,
+      "transfer": 7209
+    },
+    {
+      "url": "premium120/reward.ogg",
+      "duration": 7335.399999999907,
+      "transfer": 10682
+    },
+    {
+      "url": "premium120/victory.ogg",
+      "duration": 7507.100000000093,
+      "transfer": 17281
+    },
+    {
+      "url": "premium120/boss.ogg",
+      "duration": 7460.9000000003725,
+      "transfer": 11125
+    },
+    {
+      "url": "premium120/defeat.ogg",
+      "duration": 7693.300000000279,
+      "transfer": 11352
+    },
+    {
+      "url": "premium120/supreme.ogg",
+      "duration": 7833.399999999907,
+      "transfer": 10501
+    },
+    {
+      "url": "adaptacoes/red_reacao_em_cadeia.webp",
+      "duration": 18150.700000000186,
+      "transfer": 98208
+    },
+    {
+      "url": "adaptacoes/red_anticorpos_ricocheteantes.webp",
+      "duration": 20243.600000000093,
+      "transfer": 82508
+    },
+    {
+      "url": "adaptacoes/red_choque_molecular.webp",
+      "duration": 20587,
+      "transfer": 91168
+    },
+    {
+      "url": "adaptacoes/red_imunidade_emergencia.webp",
+      "duration": 22162.5,
+      "transfer": 77534
+    },
+    {
+      "url": "adaptacoes/red_febre_persistente.webp",
+      "duration": 22943.5,
+      "transfer": 95638
+    },
+    {
+      "url": "adaptacoes/red_congelamento_profundo.webp",
+      "duration": 22914.900000000373,
+      "transfer": 83696
+    },
+    {
+      "url": "adaptacoes/red_oxidacao_contagiosa.webp",
+      "duration": 22961.900000000373,
+      "transfer": 76918
+    },
+    {
+      "url": "adaptacoes/red_defesa_reativa.webp",
+      "duration": 24742.30000000028,
+      "transfer": 107352
+    },
+    {
+      "url": "emissores/igm_auxiliar_a.webp",
+      "duration": 24432.200000000186,
+      "transfer": 57910
+    },
+    {
+      "url": "emissores/igm_auxiliar_b.webp",
+      "duration": 25195.399999999907,
+      "transfer": 89864
+    },
+    {
+      "url": "efeitos/fx_ricochete_anticorpos.webp",
+      "duration": 27129.299999999814,
+      "transfer": 93282
+    },
+    {
+      "url": "efeitos/fx_explosao_secrecao_acelerada.webp",
+      "duration": 27990.19999999972,
+      "transfer": 208208
+    },
+    {
+      "url": "efeitos/fx_explosao_reacao_cadeia.webp",
+      "duration": 28663.399999999907,
+      "transfer": 175174
+    },
+    {
+      "url": "efeitos/fx_impacto_choque_molecular.webp",
+      "duration": 28634.69999999972,
+      "transfer": 138788
+    },
+    {
+      "url": "efeitos/fx_barreira_imunidade_emergencia.webp",
+      "duration": 30098,
+      "transfer": 121710
+    },
+    {
+      "url": "efeitos/fx_febre_persistente.webp",
+      "duration": 32747.80000000028,
+      "transfer": 199166
+    },
+    {
+      "url": "efeitos/fx_congelamento_profundo.webp",
+      "duration": 33841.10000000009,
+      "transfer": 254884
+    },
+    {
+      "url": "efeitos/fx_oxidacao_contagiosa.webp",
+      "duration": 32497.299999999814,
+      "transfer": 155832
+    },
+    {
+      "url": "efeitos/fx_imunidade_congelamento.webp",
+      "duration": 33432.799999999814,
+      "transfer": 147146
+    },
+    {
+      "url": "efeitos/fx_onda_defesa_reativa.webp",
+      "duration": 33665.299999999814,
+      "transfer": 195950
+    }
+  ],
+  "errors": [],
+  "bad": []
+}

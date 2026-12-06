@@ -1,0 +1,56 @@
+#phase-intro142 {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 11%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 75%;
+  padding: 8px 22px 9px;
+  border-block: 1px solid #e4bd79ad;
+  border-radius: 4px 12px;
+  background: linear-gradient(130deg, #283743f7, #11232def);
+  color: #fae6c1;
+  text-align: center;
+  box-shadow: 0 5px 18px #06152066;
+  pointer-events: none;
+  animation: phase-arrival142 .24s ease-out both;
+}
+#phase-intro142[hidden] { display: none; }
+#phase-intro142 strong { display: block; font: 700 clamp(16px, 2vw, 30px)/1.1 Georgia, serif; }
+#phase-intro142 small { display: block; margin-top: 3px; color: #deede3; font-size: 11px; }
+@keyframes phase-arrival142 { from { opacity: 0; transform: translate(-50%, -5px); } to { opacity: 1; } }
+.audio-controls:has([data-music-volume142]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .45rem .85rem;
+  max-width: 100%;
+}
+.audio-controls:has([data-music-volume142]) label {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  width: auto;
+  min-width: 0;
+  white-space: nowrap;
+}
+.audio-controls input[type=range] { width: clamp(68px, 15vw, 146px); max-width: 100%; accent-color: #dfbe84; }
+.mobile126 #phase-intro142 {
+  top: calc(51px + env(safe-area-inset-top));
+  left: calc(50% - var(--battle-rail141) / 2);
+  padding: 3px 12px 4px;
+}
+.mobile126 #phase-intro142 strong { font-size: 15px; }
+.mobile126 #phase-intro142 small { font-size: 10px; }
+.mobile126 #hud:has(.boss-hud141:not([hidden])) #phase-intro142 { display: none; }
+.mobile126 .pause129 .audio-controls:has([data-music-volume142]) { flex-wrap: wrap !important; }
+.mobile126 .settings-modal .audio-controls:has([data-music-volume142]) { padding-inline: 4px; }
+.premium120.heroic-victory121 .earned-stars img {
+  filter: drop-shadow(0 0 14px #f6af547a) drop-shadow(0 5px 5px #7c451e) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #phase-intro142 { animation: none; }
+  .premium120.heroic-victory121 .earned-stars img { animation: none !important; }
+}

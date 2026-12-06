@@ -1,0 +1,18 @@
+{
+  "jogo/index.html": {
+    "before": "f3a12cd44365478c173e77192cdf2d7588f381d0578c64f33d298058531288d9",
+    "after": "055c8d491ffb1d624bd359418f69921369a21deccca8f3b4ac76d76d8fd727b2"
+  },
+  "jogo/src/mobile126.js": {
+    "before": "bb620502d2d06a0a806ca622eb354c659e0b42f4c84ba8e1fa518a283290ea19",
+    "after": "d9cb21102298e60d7b7138faba528d2229285519a2d60992c411da05baa23a4d"
+  },
+  "jogo/src/interface132.js": {
+    "before": null,
+    "after": "9daa326415b232577e561cd191066b0066ea19aff92cbbb3c79c0c6f8ef7c165"
+  },
+  "jogo/v132.css": {
+    "before": null,
+    "after": "441b772ebb3b2e699ec1394fcf809275a12cf7fd25385247a8592d877174bdee"
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "port": 4174,
+    "version": "V1.30",
+    "width": 568,
+    "height": 320,
+    "actual": "V1.30",
+    "canvas": {
+      "x": 0,
+      "y": 48,
+      "width": 492,
+      "height": 272
+    }
+  },
+  {
+    "port": 4174,
+    "version": "V1.30",
+    "width": 844,
+    "height": 390,
+    "actual": "V1.30",
+    "canvas": {
+      "x": 0,
+      "y": 48,
+      "width": 768,
+      "height": 342
+    }
+  },
+  {
+    "port": 4174,
+    "version": "V1.30",
+    "width": 1366,
+    "height": 768,
+    "actual": "V1.30",
+    "canvas": {
+      "x": 24.703125,
+      "y": 0,
+      "width": 1316.5625,
+      "height": 768
+    }
+  },
+  {
+    "port": 4173,
+    "version": "V1.31",
+    "width": 568,
+    "height": 320,
+    "actual": "V1.31",
+    "canvas": {
+      "x": 0,
+      "y": 48,
+      "width": 492,
+      "height": 272
+    }
+  },
+  {
+    "port": 4173,
+    "version": "V1.31",
+    "width": 844,
+    "height": 390,
+    "actual": "V1.31",
+    "canvas": {
+      "x": 0,
+      "y": 48,
+      "width": 768,
+      "height": 342
+    }
+  },
+  {
+    "port": 4173,
+    "version": "V1.31",
+    "width": 1366,
+    "height": 768,
+    "actual": "V1.31",
+    "canvas": {
+      "x": 24.703125,
+      "y": 0,
+      "width": 1316.5625,
+      "height": 768
+    }
+  }
+]

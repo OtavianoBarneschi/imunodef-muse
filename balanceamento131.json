@@ -1,0 +1,1276 @@
+{
+  "schema": "imunodef-composition-and-stats/v1",
+  "source_version": "V1.30",
+  "scope": "campaign_normal",
+  "created_at": "2026-11-05T02:36:21.329Z",
+  "rules": {
+    "total_percentage_per_stage": 100,
+    "percentages_include_boss": false,
+    "bosses_are_automatic": true,
+    "keep_common_count_per_stage": true,
+    "allocation": "largest remainder across all eight enemy types; interleave into existing spawn slots",
+    "special_enemies_are_editable": true,
+    "boss_attributes_are_stage_specific": true,
+    "save_compatibility": "Export is a proposal only; implement with save migration/legacy-wave care"
+  },
+  "enemy_types": [
+    {
+      "id": "imp",
+      "name": "Bacilo invasor"
+    },
+    {
+      "id": "hound",
+      "name": "Vírus"
+    },
+    {
+      "id": "brute",
+      "name": "Bactéria"
+    },
+    {
+      "id": "caster",
+      "name": "Fungo"
+    },
+    {
+      "id": "bacillus",
+      "name": "Bacilo veloz"
+    },
+    {
+      "id": "refractory",
+      "name": "Patógeno Refratário"
+    },
+    {
+      "id": "cyst",
+      "name": "Cisto microbiano blindado"
+    },
+    {
+      "id": "anchor",
+      "name": "Bacilo Âncora"
+    }
+  ],
+  "boss_types": [
+    {
+      "stage": 5,
+      "type": "boss",
+      "name": "Biofilme-Mãe"
+    },
+    {
+      "stage": 10,
+      "type": "boss",
+      "name": "Colosso Fúngico"
+    },
+    {
+      "stage": 16,
+      "type": "dragon",
+      "name": "Célula-Fábrica"
+    },
+    {
+      "stage": 22,
+      "type": "dragon",
+      "name": "Colônia Alfa"
+    }
+  ],
+  "stages": [
+    {
+      "stage": 1,
+      "common_enemy_count": 26,
+      "boss": null,
+      "percentages": {
+        "imp": 95,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 5,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 25,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 1,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 26,
+          "hound": 0,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 100,
+          "hound": 0,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "common_enemy_count": 42,
+      "boss": null,
+      "percentages": {
+        "imp": 50,
+        "hound": 40,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 10,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 21,
+        "hound": 17,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 4,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 25,
+          "hound": 17,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 59.53,
+          "hound": 40.47,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 3,
+      "common_enemy_count": 65,
+      "boss": null,
+      "percentages": {
+        "imp": 20,
+        "hound": 35,
+        "brute": 20,
+        "caster": 0,
+        "bacillus": 25,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 13,
+        "hound": 23,
+        "brute": 13,
+        "caster": 0,
+        "bacillus": 16,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 29,
+          "hound": 23,
+          "brute": 13,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 44.62,
+          "hound": 35.38,
+          "brute": 20,
+          "caster": 0,
+          "bacillus": 0,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 4,
+      "common_enemy_count": 95,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 50,
+        "brute": 25,
+        "caster": 5,
+        "bacillus": 20,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 47,
+        "brute": 24,
+        "caster": 5,
+        "bacillus": 19,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 56,
+          "brute": 28,
+          "caster": 9,
+          "bacillus": 2,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 58.95,
+          "brute": 29.47,
+          "caster": 9.47,
+          "bacillus": 2.1,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 5,
+      "common_enemy_count": 140,
+      "boss": {
+        "name": "Biofilme-Mãe",
+        "type": "boss",
+        "stage": 5,
+        "count": 1
+      },
+      "percentages": {
+        "imp": 20,
+        "hound": 30,
+        "brute": 20,
+        "caster": 10,
+        "bacillus": 20,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 28,
+        "hound": 42,
+        "brute": 28,
+        "caster": 14,
+        "bacillus": 28,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 55,
+          "hound": 41,
+          "brute": 28,
+          "caster": 14,
+          "bacillus": 2,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 39.29,
+          "hound": 29.29,
+          "brute": 20,
+          "caster": 10,
+          "bacillus": 1.42,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 6,
+      "common_enemy_count": 190,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 85,
+        "brute": 0,
+        "caster": 15,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 162,
+        "brute": 0,
+        "caster": 28,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 188,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 2,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 98.94,
+          "brute": 0,
+          "caster": 0,
+          "bacillus": 1.05,
+          "refractory": 0,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 7,
+      "common_enemy_count": 250,
+      "boss": null,
+      "percentages": {
+        "imp": 20,
+        "hound": 35,
+        "brute": 0,
+        "caster": 20,
+        "bacillus": 0,
+        "refractory": 25,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 50,
+        "hound": 88,
+        "brute": 0,
+        "caster": 50,
+        "bacillus": 0,
+        "refractory": 62,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 74,
+          "hound": 87,
+          "brute": 50,
+          "caster": 25,
+          "bacillus": 2,
+          "refractory": 12,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 29.61,
+          "hound": 34.79,
+          "brute": 20,
+          "caster": 10,
+          "bacillus": 0.8,
+          "refractory": 4.8,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 8,
+      "common_enemy_count": 325,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 100,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 325,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 81,
+          "hound": 97,
+          "brute": 65,
+          "caster": 32,
+          "bacillus": 2,
+          "refractory": 48,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 24.93,
+          "hound": 29.85,
+          "brute": 20.01,
+          "caster": 9.84,
+          "bacillus": 0.61,
+          "refractory": 14.76,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 9,
+      "common_enemy_count": 420,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 30,
+        "brute": 0,
+        "caster": 20,
+        "bacillus": 0,
+        "refractory": 50,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 126,
+        "brute": 0,
+        "caster": 84,
+        "bacillus": 0,
+        "refractory": 210,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 229,
+          "brute": 104,
+          "caster": 42,
+          "bacillus": 3,
+          "refractory": 42,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 54.52,
+          "brute": 24.76,
+          "caster": 10,
+          "bacillus": 0.71,
+          "refractory": 10,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 10,
+      "common_enemy_count": 540,
+      "boss": {
+        "name": "Colosso Fúngico",
+        "type": "boss",
+        "stage": 10,
+        "count": 1
+      },
+      "percentages": {
+        "imp": 0,
+        "hound": 25,
+        "brute": 10,
+        "caster": 10,
+        "bacillus": 30,
+        "refractory": 25,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 135,
+        "brute": 54,
+        "caster": 54,
+        "bacillus": 162,
+        "refractory": 135,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 161,
+          "hound": 188,
+          "brute": 107,
+          "caster": 54,
+          "bacillus": 3,
+          "refractory": 27,
+          "cyst": 0,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 29.82,
+          "hound": 34.82,
+          "brute": 19.81,
+          "caster": 10,
+          "bacillus": 0.55,
+          "refractory": 5,
+          "cyst": 0,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 11,
+      "common_enemy_count": 680,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 20,
+        "caster": 20,
+        "bacillus": 20,
+        "refractory": 20,
+        "cyst": 20,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 136,
+        "caster": 136,
+        "bacillus": 136,
+        "refractory": 136,
+        "cyst": 136,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 236,
+          "brute": 203,
+          "caster": 135,
+          "bacillus": 3,
+          "refractory": 101,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 34.71,
+          "brute": 29.85,
+          "caster": 19.85,
+          "bacillus": 0.44,
+          "refractory": 14.85,
+          "cyst": 0.29,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 12,
+      "common_enemy_count": 850,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 10,
+        "brute": 25,
+        "caster": 15,
+        "bacillus": 0,
+        "refractory": 20,
+        "cyst": 30,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 85,
+        "brute": 213,
+        "caster": 127,
+        "bacillus": 0,
+        "refractory": 170,
+        "cyst": 255,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 42,
+          "hound": 338,
+          "brute": 211,
+          "caster": 127,
+          "bacillus": 3,
+          "refractory": 127,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 4.95,
+          "hound": 39.77,
+          "brute": 24.82,
+          "caster": 14.94,
+          "bacillus": 0.35,
+          "refractory": 14.94,
+          "cyst": 0.23,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 13,
+      "common_enemy_count": 1050,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 20,
+        "brute": 0,
+        "caster": 25,
+        "bacillus": 0,
+        "refractory": 35,
+        "cyst": 20,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 210,
+        "brute": 0,
+        "caster": 263,
+        "bacillus": 0,
+        "refractory": 367,
+        "cyst": 210,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 418,
+          "brute": 209,
+          "caster": 261,
+          "bacillus": 3,
+          "refractory": 157,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 39.81,
+          "brute": 19.91,
+          "caster": 24.85,
+          "bacillus": 0.28,
+          "refractory": 14.95,
+          "cyst": 0.19,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 14,
+      "common_enemy_count": 1300,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 35,
+        "caster": 30,
+        "bacillus": 0,
+        "refractory": 35,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 455,
+        "caster": 390,
+        "bacillus": 0,
+        "refractory": 455,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 0,
+          "brute": 906,
+          "caster": 388,
+          "bacillus": 4,
+          "refractory": 0,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 0.01,
+          "brute": 69.69,
+          "caster": 29.84,
+          "bacillus": 0.3,
+          "refractory": 0,
+          "cyst": 0.15,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 15,
+      "common_enemy_count": 1600,
+      "boss": null,
+      "percentages": {
+        "imp": 10,
+        "hound": 15,
+        "brute": 15,
+        "caster": 15,
+        "bacillus": 0,
+        "refractory": 20,
+        "cyst": 25,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 160,
+        "hound": 240,
+        "brute": 240,
+        "caster": 240,
+        "bacillus": 0,
+        "refractory": 320,
+        "cyst": 400,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 319,
+          "hound": 478,
+          "brute": 319,
+          "caster": 239,
+          "bacillus": 4,
+          "refractory": 239,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 19.94,
+          "hound": 29.88,
+          "brute": 19.94,
+          "caster": 14.94,
+          "bacillus": 0.25,
+          "refractory": 14.93,
+          "cyst": 0.12,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 16,
+      "common_enemy_count": 1950,
+      "boss": {
+        "name": "Célula-Fábrica",
+        "type": "dragon",
+        "stage": 16,
+        "count": 1
+      },
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 25,
+        "refractory": 25,
+        "cyst": 25,
+        "anchor": 25
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 488,
+        "refractory": 488,
+        "cyst": 487,
+        "anchor": 487
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 583,
+          "hound": 583,
+          "brute": 389,
+          "caster": 292,
+          "bacillus": 4,
+          "refractory": 97,
+          "cyst": 2,
+          "anchor": 0
+        },
+        "percentages": {
+          "imp": 29.9,
+          "hound": 29.9,
+          "brute": 19.95,
+          "caster": 14.98,
+          "bacillus": 0.2,
+          "refractory": 4.97,
+          "cyst": 0.1,
+          "anchor": 0
+        }
+      }
+    },
+    {
+      "stage": 17,
+      "common_enemy_count": 2350,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 75,
+        "refractory": 25,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 1763,
+        "refractory": 587,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 1169,
+          "brute": 468,
+          "caster": 351,
+          "bacillus": 4,
+          "refractory": 351,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 49.75,
+          "brute": 19.92,
+          "caster": 14.93,
+          "bacillus": 0.17,
+          "refractory": 14.93,
+          "cyst": 0.12,
+          "anchor": 0.17
+        }
+      }
+    },
+    {
+      "stage": 18,
+      "common_enemy_count": 2800,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 15,
+        "brute": 10,
+        "caster": 15,
+        "bacillus": 15,
+        "refractory": 15,
+        "cyst": 15,
+        "anchor": 15
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 420,
+        "brute": 280,
+        "caster": 420,
+        "bacillus": 420,
+        "refractory": 420,
+        "cyst": 420,
+        "anchor": 420
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 279,
+          "hound": 1673,
+          "brute": 418,
+          "caster": 140,
+          "bacillus": 4,
+          "refractory": 279,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 9.97,
+          "hound": 59.76,
+          "brute": 14.93,
+          "caster": 5,
+          "bacillus": 0.14,
+          "refractory": 9.96,
+          "cyst": 0.1,
+          "anchor": 0.14
+        }
+      }
+    },
+    {
+      "stage": 19,
+      "common_enemy_count": 3300,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 25,
+        "caster": 30,
+        "bacillus": 0,
+        "refractory": 15,
+        "cyst": 15,
+        "anchor": 15
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 825,
+        "caster": 990,
+        "bacillus": 0,
+        "refractory": 495,
+        "cyst": 495,
+        "anchor": 495
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 987,
+          "brute": 822,
+          "caster": 986,
+          "bacillus": 5,
+          "refractory": 493,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 29.91,
+          "brute": 24.91,
+          "caster": 29.88,
+          "bacillus": 0.15,
+          "refractory": 14.93,
+          "cyst": 0.09,
+          "anchor": 0.12
+        }
+      }
+    },
+    {
+      "stage": 20,
+      "common_enemy_count": 3900,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 0,
+        "refractory": 33,
+        "cyst": 33,
+        "anchor": 34
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 0,
+        "refractory": 1287,
+        "cyst": 1287,
+        "anchor": 1326
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 778,
+          "hound": 778,
+          "brute": 777,
+          "caster": 972,
+          "bacillus": 5,
+          "refractory": 583,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 19.95,
+          "hound": 19.95,
+          "brute": 19.93,
+          "caster": 24.93,
+          "bacillus": 0.13,
+          "refractory": 14.94,
+          "cyst": 0.07,
+          "anchor": 0.1
+        }
+      }
+    },
+    {
+      "stage": 21,
+      "common_enemy_count": 4600,
+      "boss": null,
+      "percentages": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 40,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 60,
+        "anchor": 0
+      },
+      "estimated_counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 1840,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 2760,
+        "anchor": 0
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 0,
+          "hound": 2064,
+          "brute": 918,
+          "caster": 918,
+          "bacillus": 5,
+          "refractory": 688,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 0.01,
+          "hound": 44.87,
+          "brute": 19.96,
+          "caster": 19.96,
+          "bacillus": 0.11,
+          "refractory": 14.95,
+          "cyst": 0.06,
+          "anchor": 0.08
+        }
+      }
+    },
+    {
+      "stage": 22,
+      "common_enemy_count": 5400,
+      "boss": {
+        "name": "Colônia Alfa",
+        "type": "dragon",
+        "stage": 22,
+        "count": 1
+      },
+      "percentages": {
+        "imp": 10,
+        "hound": 15,
+        "brute": 15,
+        "caster": 15,
+        "bacillus": 0,
+        "refractory": 15,
+        "cyst": 15,
+        "anchor": 15
+      },
+      "estimated_counts": {
+        "imp": 540,
+        "hound": 810,
+        "brute": 810,
+        "caster": 810,
+        "bacillus": 0,
+        "refractory": 810,
+        "cyst": 810,
+        "anchor": 810
+      },
+      "reference_v130": {
+        "counts": {
+          "imp": 1347,
+          "hound": 1616,
+          "brute": 1078,
+          "caster": 808,
+          "bacillus": 5,
+          "refractory": 539,
+          "cyst": 3,
+          "anchor": 4
+        },
+        "percentages": {
+          "imp": 24.95,
+          "hound": 29.93,
+          "brute": 19.97,
+          "caster": 14.96,
+          "bacillus": 0.09,
+          "refractory": 9.98,
+          "cyst": 0.05,
+          "anchor": 0.07
+        }
+      }
+    }
+  ],
+  "stats": {
+    "enemies": {
+      "imp": {
+        "name": "Bacilo invasor",
+        "hp": 35,
+        "damage": 7,
+        "speed": 40,
+        "reference_v130": {
+          "hp": 39,
+          "damage": 7,
+          "speed": 44
+        }
+      },
+      "hound": {
+        "name": "Vírus",
+        "hp": 75,
+        "damage": 9,
+        "speed": 55,
+        "reference_v130": {
+          "hp": 73,
+          "damage": 9,
+          "speed": 56
+        }
+      },
+      "brute": {
+        "name": "Bactéria",
+        "hp": 225,
+        "damage": 20,
+        "speed": 35,
+        "reference_v130": {
+          "hp": 157,
+          "damage": 15,
+          "speed": 28
+        }
+      },
+      "caster": {
+        "name": "Fungo",
+        "hp": 75,
+        "damage": 11,
+        "speed": 34,
+        "reference_v130": {
+          "hp": 99,
+          "damage": 11,
+          "speed": 35
+        }
+      },
+      "bacillus": {
+        "name": "Bacilo veloz",
+        "hp": 35,
+        "damage": 3,
+        "speed": 150,
+        "reference_v130": {
+          "hp": 39,
+          "damage": 3,
+          "speed": 112
+        }
+      },
+      "refractory": {
+        "name": "Patógeno Refratário",
+        "hp": 115,
+        "damage": 10,
+        "speed": 50,
+        "reference_v130": {
+          "hp": 115,
+          "damage": 10,
+          "speed": 36
+        }
+      },
+      "cyst": {
+        "name": "Cisto microbiano blindado",
+        "hp": 150,
+        "damage": 11,
+        "speed": 45,
+        "reference_v130": {
+          "hp": 109,
+          "damage": 11,
+          "speed": 27
+        }
+      },
+      "anchor": {
+        "name": "Bacilo Âncora",
+        "hp": 300,
+        "damage": 5,
+        "speed": 40,
+        "reference_v130": {
+          "hp": 170,
+          "damage": 14,
+          "speed": 27
+        }
+      }
+    },
+    "bosses_by_stage": {
+      "5": {
+        "name": "Biofilme-Mãe",
+        "type": "boss",
+        "hp": 2500,
+        "damage": 30,
+        "speed": 40,
+        "reference_v130": {
+          "hp": 2214,
+          "damage": 30,
+          "speed": 25
+        }
+      },
+      "10": {
+        "name": "Colosso Fúngico",
+        "type": "boss",
+        "hp": 5000,
+        "damage": 30,
+        "speed": 45,
+        "reference_v130": {
+          "hp": 2214,
+          "damage": 30,
+          "speed": 25
+        }
+      },
+      "16": {
+        "name": "Célula-Fábrica",
+        "type": "dragon",
+        "hp": 8000,
+        "damage": 19,
+        "speed": 40,
+        "reference_v130": {
+          "hp": 5904,
+          "damage": 46,
+          "speed": 30
+        }
+      },
+      "22": {
+        "name": "Colônia Alfa",
+        "type": "dragon",
+        "hp": 15000,
+        "damage": 40,
+        "speed": 55,
+        "reference_v130": {
+          "hp": 5904,
+          "damage": 46,
+          "speed": 52
+        }
+      }
+    }
+  },
+  "notes": [
+    "This file does not modify the game.",
+    "Bosses spawn once at stages 5, 10, 16, 22 and are excluded from percentages.",
+    "Legacy saves can use prior wave generators; preserve them during implementation.",
+    "Stage 22 final boss may summon additional enemies outside this planned composition."
+  ]
+}

@@ -1,0 +1,17 @@
+/* ImunoDef — lote Muse (paralelo, v1.62-muse). Ícone primeiro, texto mínimo. */
+.spell.locked162 { opacity: .45; filter: grayscale(.7); }
+.spell.locked162 small { color: #c9d6e2; }
+.spell.locked162 .spell-icon { opacity: .5; }
+.unlock-notice162 { display: flex; gap: 10px; align-items: center; margin: 10px 0 2px;
+  padding: 8px 10px; border: 1px solid #7edfa8; border-radius: 10px; background: rgba(126,223,168,.08); }
+.unlock-notice162 img { width: 44px; height: 44px; object-fit: contain; }
+.unlock-notice162 b { display: block; font-size: 14px; }
+.unlock-notice162 span { font-size: 13px; opacity: .9; }
+.lesson-micros141 { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 6px; }
+.lesson-micros141 span { font-size: 13px; }
+.lesson-micros141 b { margin-right: 4px; }
+.lang-switch162 { display: flex; gap: 8px; }
+.lang-switch162 button { min-width: 52px; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid #4a6b7c; background: transparent; color: inherit; cursor: pointer; }
+.lang-switch162 button[aria-pressed="true"] { background: #2c5d6b; border-color: #7edfa8; font-weight: 700; }
+.settings-language162 h3 { margin: 0 0 8px; }

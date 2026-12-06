@@ -1,0 +1,667 @@
+{
+  "url": "http://127.0.0.1:4178",
+  "errors": [],
+  "rows": [
+    {
+      "engine": "chromium",
+      "desktop": true,
+      "stageButtons": 5,
+      "hoverFocusActiveStable": true,
+      "hardTooltip": true,
+      "autoHard": true,
+      "completedHard": true,
+      "manualNormal": true,
+      "sentinelTextAbsent": true,
+      "actualGainLabels": true,
+      "newSound": true,
+      "trustedAudioStarted": true,
+      "audioLimitation": null,
+      "muteReload": true
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 80,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 84,
+          "y": 44,
+          "right": 158,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 162,
+          "y": 44,
+          "right": 236,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 240,
+          "y": 44,
+          "right": 314,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "chromium",
+      "width": 375,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 93.75,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 97.75,
+          "y": 44,
+          "right": 185.5,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 189.5,
+          "y": 44,
+          "right": 277.25,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 281.25,
+          "y": 44,
+          "right": 369,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 97.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 101.5,
+          "y": 44,
+          "right": 193,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 197,
+          "y": 44,
+          "right": 288.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 292.5,
+          "y": 44,
+          "right": 384,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 107.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 111.5,
+          "y": 44,
+          "right": 213,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 217,
+          "y": 44,
+          "right": 318.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 322.5,
+          "y": 44,
+          "right": 424,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "webkit",
+      "desktop": true,
+      "stageButtons": 5,
+      "hoverFocusActiveStable": true,
+      "hardTooltip": true,
+      "autoHard": true,
+      "completedHard": true,
+      "manualNormal": true,
+      "sentinelTextAbsent": true,
+      "actualGainLabels": true,
+      "newSound": true,
+      "trustedAudioStarted": false,
+      "audioLimitation": "This Windows WebKit build exposes no Web Audio API; preference and gesture verified, playback unavailable",
+      "muteReload": true
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 80,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 84,
+          "y": 44,
+          "right": 158,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 162,
+          "y": 44,
+          "right": 236,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 240,
+          "y": 44,
+          "right": 314,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 93.75,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 97.75,
+          "y": 44,
+          "right": 185.5,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 189.5,
+          "y": 44,
+          "right": 277.25,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 281.25,
+          "y": 44,
+          "right": 369,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "webkit",
+      "width": 390,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 97.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 101.5,
+          "y": 44,
+          "right": 193,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 197,
+          "y": 44,
+          "right": 288.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 292.5,
+          "y": 44,
+          "right": 384,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 107.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 111.5,
+          "y": 44,
+          "right": 213,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 217,
+          "y": 44,
+          "right": 318.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 322.5,
+          "y": 44,
+          "right": 424,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "firefox",
+      "desktop": true,
+      "stageButtons": 5,
+      "hoverFocusActiveStable": true,
+      "hardTooltip": true,
+      "autoHard": true,
+      "completedHard": true,
+      "manualNormal": true,
+      "sentinelTextAbsent": true,
+      "actualGainLabels": true,
+      "newSound": true,
+      "trustedAudioStarted": true,
+      "audioLimitation": null,
+      "muteReload": true
+    },
+    {
+      "engine": "firefox",
+      "width": 320,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 80,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 84,
+          "y": 44,
+          "right": 158,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 162,
+          "y": 44,
+          "right": 236,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 240,
+          "y": 44,
+          "right": 314,
+          "bottom": 88,
+          "w": 74,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "firefox",
+      "width": 375,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 93.75,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 97.75,
+          "y": 44,
+          "right": 185.5,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 189.5,
+          "y": 44,
+          "right": 277.25,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 281.25,
+          "y": 44,
+          "right": 369,
+          "bottom": 88,
+          "w": 87.75,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "firefox",
+      "width": 390,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 97.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 101.5,
+          "y": 44,
+          "right": 193,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 197,
+          "y": 44,
+          "right": 288.5,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 292.5,
+          "y": 44,
+          "right": 384,
+          "bottom": 88,
+          "w": 91.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    },
+    {
+      "engine": "firefox",
+      "width": 430,
+      "height": 260,
+      "regionButtons": [
+        {
+          "x": 6,
+          "y": 44,
+          "right": 107.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 111.5,
+          "y": 44,
+          "right": 213,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 217,
+          "y": 44,
+          "right": 318.5,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        },
+        {
+          "x": 322.5,
+          "y": 44,
+          "right": 424,
+          "bottom": 88,
+          "w": 101.5,
+          "h": 44,
+          "font": "10px",
+          "plaqueHeight": 32
+        }
+      ],
+      "tooltipTouch": true,
+      "layoutStable": true,
+      "autoHard": true,
+      "manualNormal": true
+    }
+  ],
+  "physicalDevices": false
+}

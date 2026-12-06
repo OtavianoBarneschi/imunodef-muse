@@ -1,0 +1,47 @@
+/* The arena's ResizeObserver gives canvas and HUD the same contained 1200×700 rect. */
+#arena{background:#06131d}
+#game,#hud{position:absolute;inset:auto;margin:0;max-width:none;max-height:none;transform:none}
+#hud .hud-bottom{left:13.333333%;right:0;bottom:clamp(12px,2.4%,24px);height:auto;padding:0;display:flex;justify-content:center;gap:0;background:none}
+#hud .spells{position:relative;display:flex;flex:none;justify-content:center;gap:clamp(14px,2vw,22px);margin:0;transform:none}
+#hud .spell-hint{position:absolute;bottom:calc(100% + 12px);left:50%;transform:translateX(-50%);width:max-content;max-width:280px;text-align:center;font-size:10px;padding:5px 9px;pointer-events:none}
+#hud .vitals{position:absolute}
+#hud .spells .spell{width:76px;height:76px;min-width:76px;min-height:76px;padding:5px;overflow:hidden;touch-action:none;user-select:none;-webkit-touch-callout:none}
+#hud .spell .spell-icon{position:relative;width:56px;height:56px;display:block;margin:0;opacity:1}
+#hud .spell kbd{position:absolute!important;inset:5px auto auto 5px!important;transform:none;font:10px/16px 'Segoe UI';width:16px;height:16px;padding:0;border-radius:50%;background:#09212be6;color:#d4e5df;border:1px solid #72928c;z-index:3}
+#hud .spell small{position:absolute!important;inset:auto 0 3px!important;display:block;line-height:18px;font-size:14px;text-align:center;color:#fff;text-shadow:0 1px 3px #000,0 0 5px #000;background:#071c2588;z-index:2}
+#hud .spell:not(.unavailable) small{font-size:0;background:none}
+#hud .spell.unavailable .spell-icon{opacity:.8;filter:none}
+#hud .spell:after{display:none}
+#hud .spell[aria-disabled=true]:active{transform:none;box-shadow:none}
+/* Reset both vertical anchors: legacy top + redesigned bottom stretched the toast. */
+#toast{position:absolute;inset:auto 16px 16px auto;transform:translateY(8px);display:flex;align-items:center;gap:8px;width:max-content;max-width:min(320px,calc(100% - 32px));height:auto;min-height:0;max-height:none;box-sizing:border-box;padding:9px 12px;background:#0b222bed;border:1px solid #52746c;border-radius:8px;color:#dfebe2;font:13px/1.35 'Segoe UI',sans-serif;text-align:left;box-shadow:0 5px 18px #0006;pointer-events:none}
+#toast.visible{transform:translateY(0)}
+.toast-icon{flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#31534b;color:#c7e7c9;font-size:13px}
+.toast-text{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
+#arena:has(#hud:not([inert])) #toast{bottom:auto;top:90px}
+.modal.narrow{width:min(380px,calc(100vw - 32px));padding:22px;box-sizing:border-box}
+.modal.narrow p{font-size:14px;line-height:1.45;margin:12px 0}
+.modal.narrow h2{font-size:23px;margin:0 0 12px}
+.modal.settings-modal{padding-top:22px}
+.settings-logo{display:block;width:180px;height:60px;margin:0 auto 12px}
+.logo.asset-wrap{display:block;width:170px;height:57px;flex:none}
+.logo img,.brand-art img,.settings-logo img{width:100%;height:100%;object-fit:contain;opacity:1;mix-blend-mode:normal}
+.logo,.brand-art,.settings-logo{border-radius:6px;overflow:hidden}
+.campaign-header .brand-art{width:190px;height:63px}
+.campaign-header{min-height:63px}
+/* Level stays below the illustration, including three-digit and larger levels. */
+.live-screen .node .state-mark{right:50%;bottom:-10px;transform:translateX(50%);width:max-content;min-width:26px;height:20px;padding:0 4px;box-sizing:border-box;font:600 11px/18px 'Segoe UI';font-variant-numeric:tabular-nums;color:#e3eee7;background:#0a202b;border:1px solid #77958f;border-radius:10px}
+.live-screen .node-caption{top:calc(100% + 14px)}
+.live-screen .node>.asset{opacity:1}
+.live-screen .node.insufficient{border:1px solid #758a8f;background:#24363d}
+.live-screen .node.insufficient>.asset{filter:saturate(.4);opacity:.85}
+.live-screen .node.available{border:2px solid #c2dcb9;box-shadow:0 0 12px #8fc4a02e}
+.live-screen .node.locked{border:1px dashed #52636c;background:#0b1b25}
+.live-screen .node.locked>.asset{filter:grayscale(.9) brightness(.65);opacity:.65}
+.node-lock{position:absolute;right:-5px;top:-5px;display:grid;place-items:center;width:17px;height:17px;background:#10212c;border:1px solid #71808b;border-radius:50%}
+.node-lock .ui{width:10px;height:10px;fill:none;stroke:#d2dbe1;stroke-width:2}
+.legend-dot.poor{background:#75858a}
+@media(max-width:1050px){.logo.asset-wrap{width:145px;height:48px}.campaign-header .brand-art{width:170px;height:57px}.campaign-header{min-height:57px}}
+@media(max-height:480px){#hud .spells .spell{width:58px;height:58px;min-width:58px;min-height:58px}#hud .spell .spell-icon{width:44px;height:44px}#hud .spell small{font-size:12px;line-height:15px;bottom:1px!important}#hud .spell kbd{inset:3px auto auto 3px!important;font-size:9px;width:13px;height:13px;line-height:13px}#hud .spell-hint{font-size:9px;bottom:calc(100% + 6px)}.logo.asset-wrap{width:120px;height:40px}.campaign-header .brand-art{width:125px;height:42px}.campaign-header{min-height:42px}.live-screen .node-caption{font-size:10px}.live-screen .node .state-mark{height:18px;min-width:23px;font-size:10px;line-height:16px}#toast{font-size:12px;padding:7px 10px}}
+
+@media(max-height:480px){.modal.settings-modal{padding:12px}.settings-modal .settings-logo{width:140px;height:47px;margin-bottom:6px}.settings-modal h2{font-size:20px;margin-bottom:8px}.settings-modal .audio-controls{margin:8px 0}.settings-modal .stack{gap:5px}.settings-modal .stack button{min-height:32px;padding:6px;font-size:13px}}

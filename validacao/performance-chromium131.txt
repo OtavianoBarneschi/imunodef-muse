@@ -1,0 +1,10 @@
+chromium {"time":9.03300000000002,"state":"running","spawned":145,"living":142}
+chromium {"time":18.16599999999992,"state":"running","spawned":959,"living":899}
+chromium {"time":27.198899999999792,"state":"running","spawned":1763,"living":1504}
+chromium {"time":36.21519999999988,"state":"running","spawned":2566,"living":1877}
+chromium {"time":45.331499999999906,"state":"running","spawned":3378,"living":2225}
+chromium {"time":54.431100000000015,"state":"running","spawned":4188,"living":2758}
+chromium {"time":64.21409999999982,"state":"running","spawned":5059,"living":2976}
+chromium {"time":73.64699999999992,"state":"running","spawned":5900,"living":3385}
+chromium {"time":83.04669999999982,"state":"paused","spawned":6736,"living":3999,"done":true}
+PASS real-time 83s Chromium, exact spawns and all bosses.

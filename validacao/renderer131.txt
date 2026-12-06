@@ -1,0 +1,8 @@
+
+> imunodef@1.31.0 test:performance
+> node validacao/performance126.cjs
+
+24 59.5 FPS
+500 46.8 FPS
+3000 24.9 FPS
+11000 8.3 FPS

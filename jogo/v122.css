@@ -1,0 +1,13 @@
+#screen.lab-arsenal122,#screen.lab-red122{background:linear-gradient(#06172844,#071b3455),url('assets/redesign121/B.webp') center/cover!important}
+.lab-arsenal122 .topbar,.lab-red122 .topbar,.lab-arsenal122 .evolution-nav,.lab-red122 .evolution-nav{background:#061b30b8!important}
+.lab-arsenal122 .forge-layout{width:calc(100% - 64px)!important;max-width:1440px;margin:18px auto!important;padding:20px 28px!important;gap:26px!important}
+.lab-arsenal122 .forge-content119{gap:32px!important;background:#071c306b;border-radius:28px;padding:20px}
+.lab-arsenal122 .forge-list{gap:18px!important;padding:12px!important}
+.lab-arsenal122 .forge-evolution{background:#071c30d9;border:1px solid #a7c8d066;border-radius:24px;padding:22px!important}
+.lab-red122 .red-grid{width:calc(100% - 64px);max-width:1440px;margin:16px auto!important;gap:22px!important}
+.lab-red122 .red-card{background:linear-gradient(#18364deb,#0b2138ed)!important;border:1px solid #b1c7d255;border-radius:22px}
+.heroic-talents121 .family-nodes121 .node{border-style:solid!important}
+@media(max-height:540px) and (min-width:700px){.lab-arsenal122 .forge-layout{width:calc(100% - 28px)!important;margin:6px auto!important;padding:8px!important;gap:14px!important}.lab-arsenal122 .forge-content119{gap:14px!important;padding:8px}.lab-arsenal122 .forge-evolution{padding:12px!important}}
+@media(max-width:699px){.lab-arsenal122 .forge-layout{width:calc(100% - 20px)!important;margin:10px auto!important;padding:8px!important;gap:16px!important}.lab-arsenal122 .forge-content119{padding:10px;gap:18px!important}.lab-arsenal122 .forge-evolution{padding:14px!important}.lab-red122 .red-grid{width:calc(100% - 24px);margin:12px auto!important}}
+.lab-arsenal122 .forge-content119{min-height:0;overflow:auto}.lab-arsenal122 .forge-hero{padding:12px 0 24px}.lab-arsenal122 .forge-evolution{min-height:0;overflow:auto!important}.lab-arsenal122 .forge-layout{min-height:0}
+@media(max-width:699px){.lab-arsenal122 .forge-content119{overflow:visible!important}.lab-arsenal122 .forge-evolution{max-height:none!important;height:auto!important;overflow:visible!important}.lab-arsenal122 .forge-layout{height:auto!important}.lab-arsenal122 .forge-list{overflow-x:auto!important}}

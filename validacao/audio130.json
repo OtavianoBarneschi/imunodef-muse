@@ -1,0 +1,13 @@
+{
+  "enabled": {
+    "played": 4,
+    "state": "running",
+    "fx": 2,
+    "buffers": true
+  },
+  "muted": {
+    "played": 0,
+    "active": 0
+  },
+  "physicalDevice": false
+}

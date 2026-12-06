@@ -1,0 +1,203 @@
+{
+  "method": "Deterministic curve simulation, all stages 1..1,000,000; theoretical main vs sentinel single-target expected DPS",
+  "rows": [
+    {
+      "second": 10,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 1,
+      "attackMultiplier": 1,
+      "speedMultiplier": 2
+    },
+    {
+      "second": 11,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 1.0808,
+      "attackMultiplier": 1.06,
+      "speedMultiplier": 2.0164835164835164
+    },
+    {
+      "second": 30,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 2.92,
+      "attackMultiplier": 2.2,
+      "speedMultiplier": 2.2727272727272725
+    },
+    {
+      "second": 60,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 7,
+      "attackMultiplier": 4,
+      "speedMultiplier": 2.5357142857142856
+    },
+    {
+      "second": 120,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 19.480000000000004,
+      "attackMultiplier": 7.6,
+      "speedMultiplier": 2.825
+    },
+    {
+      "second": 600,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 326.68,
+      "attackMultiplier": 36.4,
+      "speedMultiplier": 3.3014705882352944
+    },
+    {
+      "second": 3600,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 10598.680000000002,
+      "attackMultiplier": 216.4,
+      "speedMultiplier": 3.4633152173913047
+    },
+    {
+      "second": 10000000,
+      "spawnPerSecond": 89,
+      "hpMultiplier": 1000000,
+      "attackMultiplier": 10000,
+      "speedMultiplier": 3.4999865001079993
+    }
+  ],
+  "sentinel": [
+    {
+      "bow": "basic",
+      "multishot": 0,
+      "mainDPS": 20,
+      "sentinelDPS": 4,
+      "ratio": 0.2
+    },
+    {
+      "bow": "basic",
+      "multishot": 9,
+      "mainDPS": 38,
+      "sentinelDPS": 7.6,
+      "ratio": 0.19999999999999998
+    },
+    {
+      "bow": "basic",
+      "multishot": 10,
+      "mainDPS": 40,
+      "sentinelDPS": 8,
+      "ratio": 0.2
+    },
+    {
+      "bow": "basic",
+      "multishot": 200,
+      "mainDPS": 420,
+      "sentinelDPS": 84,
+      "ratio": 0.2
+    },
+    {
+      "bow": "power",
+      "multishot": 0,
+      "mainDPS": 10,
+      "sentinelDPS": 2,
+      "ratio": 0.2
+    },
+    {
+      "bow": "power",
+      "multishot": 9,
+      "mainDPS": 19,
+      "sentinelDPS": 3.8,
+      "ratio": 0.19999999999999998
+    },
+    {
+      "bow": "power",
+      "multishot": 10,
+      "mainDPS": 20,
+      "sentinelDPS": 4,
+      "ratio": 0.2
+    },
+    {
+      "bow": "power",
+      "multishot": 200,
+      "mainDPS": 210,
+      "sentinelDPS": 42,
+      "ratio": 0.2
+    },
+    {
+      "bow": "hurricane",
+      "multishot": 0,
+      "mainDPS": 20,
+      "sentinelDPS": 4,
+      "ratio": 0.2
+    },
+    {
+      "bow": "hurricane",
+      "multishot": 9,
+      "mainDPS": 38,
+      "sentinelDPS": 7.6,
+      "ratio": 0.19999999999999998
+    },
+    {
+      "bow": "hurricane",
+      "multishot": 10,
+      "mainDPS": 40,
+      "sentinelDPS": 8,
+      "ratio": 0.2
+    },
+    {
+      "bow": "hurricane",
+      "multishot": 200,
+      "mainDPS": 420,
+      "sentinelDPS": 84,
+      "ratio": 0.2
+    },
+    {
+      "bow": "phantom",
+      "multishot": 0,
+      "mainDPS": 20,
+      "sentinelDPS": 4,
+      "ratio": 0.2
+    },
+    {
+      "bow": "phantom",
+      "multishot": 9,
+      "mainDPS": 38,
+      "sentinelDPS": 7.6,
+      "ratio": 0.19999999999999998
+    },
+    {
+      "bow": "phantom",
+      "multishot": 10,
+      "mainDPS": 40,
+      "sentinelDPS": 8,
+      "ratio": 0.2
+    },
+    {
+      "bow": "phantom",
+      "multishot": 200,
+      "mainDPS": 420,
+      "sentinelDPS": 84,
+      "ratio": 0.2
+    },
+    {
+      "bow": "thermal",
+      "multishot": 0,
+      "mainDPS": 20,
+      "sentinelDPS": 4,
+      "ratio": 0.2
+    },
+    {
+      "bow": "thermal",
+      "multishot": 9,
+      "mainDPS": 38,
+      "sentinelDPS": 7.6,
+      "ratio": 0.19999999999999998
+    },
+    {
+      "bow": "thermal",
+      "multishot": 10,
+      "mainDPS": 40,
+      "sentinelDPS": 8,
+      "ratio": 0.2
+    },
+    {
+      "bow": "thermal",
+      "multishot": 200,
+      "mainDPS": 420,
+      "sentinelDPS": 84,
+      "ratio": 0.2
+    }
+  ]
+}

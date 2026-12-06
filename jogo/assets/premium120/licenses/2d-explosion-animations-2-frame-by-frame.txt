@@ -1,0 +1,6 @@
+Author: Sinestesia / Sinestesia Studio
+Title: 2d-explosion-animations-2-frame-by-frame
+Source: https://opengameart.org/content/2d-explosion-animations-2-frame-by-frame
+License selected: CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Original source HTML and download SHA256 retained in auditoria/fontes120. Resized / recolored by IMUnoDEF.

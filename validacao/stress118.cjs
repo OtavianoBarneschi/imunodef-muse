@@ -1,0 +1,6 @@
+const fs=require('node:fs'),path=require('node:path'),a=require('node:assert/strict'),{D}=require('./engine118.cjs')();
+const rows=[];for(const second of [10,11,30,60,120,600,3600,10000000]){const c=D.Endless18.curve(second);rows.push({second,spawnPerSecond:D.Endless18.rate(second),hpMultiplier:c.hp,attackMultiplier:c.attack,speedMultiplier:c.speed});}
+const result={method:'Deterministic curve simulation, all stages 1..1,000,000; theoretical main vs sentinel single-target expected DPS',rows,sentinel:[]};
+for(let second=1;second<=1000000;second++){const c=D.Endless18.curve(second);a.ok(Object.values(c).every(Number.isFinite));a.ok(D.Endless18.rate(second)<=89);}
+for(const bow of D.CONFIG.bows){const p=D.newProfile();p.bow=bow.id;for(const multishot of [0,9,10,200]){p.levels.multishot=multishot;const s=D.stats(p),main=s.damage*((s.arrows+s.extraArrowChance)*s.arrowFactor+(s.specialArrows||0))*(1+s.critical*(s.criticalMultiplier-1))/s.interval;const sentinel=D.sentinelDPS(s);a.ok(Math.abs(sentinel/main-.2)<1e-12);result.sentinel.push({bow:bow.id,multishot,mainDPS:main,sentinelDPS:sentinel,ratio:sentinel/main});}}
+fs.writeFileSync(path.join(__dirname,'simulation-v118.json'),JSON.stringify(result,null,2));console.log('1,000,000 curve stages and 20 emitter/talent DPS scenarios passed.');

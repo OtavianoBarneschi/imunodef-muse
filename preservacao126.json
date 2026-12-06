@@ -1,0 +1,24 @@
+{
+  "base": "V1.25",
+  "version": "V1.26",
+  "modifiedExistingRuntime": [
+    "jogo/index.html",
+    "jogo/src/main.js",
+    "jogo/src/renderer.js",
+    "jogo/_headers",
+    "jogo/src/assets.js"
+  ],
+  "newRuntime": [
+    "jogo/manifest.webmanifest",
+    "jogo/mobile126.css",
+    "jogo/src/mobile126.js",
+    "jogo/assets/identidade/icon-192.png",
+    "jogo/assets/identidade/icon-512.png"
+  ],
+  "existingArtByteIdentical": true,
+  "saveKey": "imunodef-v1.8",
+  "schema": 6,
+  "newMigration": false,
+  "mechanicsByteIdentical": true,
+  "assetLoaderChange": "Detached image onload null guard only; registry and illustrations unchanged"
+}

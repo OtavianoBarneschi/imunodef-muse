@@ -1,0 +1,29 @@
+const fs=require('node:fs'),path=require('node:path'),a=require('node:assert/strict');
+const {chromium}=require(path.join(require('os').tmpdir(),'defender-v13-qa/node_modules/playwright'));
+const out=path.join(__dirname,'capturas-v118');fs.mkdirSync(out,{recursive:true});
+const report={url:process.env.QA_URL||'http://127.0.0.1:4188/',method:'Chromium real, isolated synthetic QA profiles; actual transactions and reload; no personal saves',checks:[],errors:[],captures:[]};
+(async()=>{const browser=await chromium.launch({headless:true,executablePath:path.join(process.env.LOCALAPPDATA,'ms-playwright/chromium-1223/chrome-win64/chrome.exe')});try{
+const context=await browser.newContext(),p=await context.newPage();p.on('pageerror',e=>report.errors.push(e.message));
+const ready=async()=>{await p.waitForFunction(()=>window.defenderApp);await p.evaluate(async()=>{await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));await new Promise(requestAnimationFrame);});};
+const shot=async name=>{await ready();await p.screenshot({path:path.join(out,name+'.png')});report.captures.push(name);};
+for(const [width,height]of [[1366,768],[1920,1080],[844,390],[390,844]]){
+ await p.setViewportSize({width,height});await p.goto(report.url);await ready();a.equal(await p.evaluate(()=>Defender.VERSION),'V1.18');
+ await p.evaluate(()=>{const D=Defender,q=D.newProfile();D.FragmentEconomy.credit(q,10000);defenderApp.profile=q;D.Save.write(q);defenderApp.ui.shop('bows');});await shot(`arsenal-${width}x${height}`);
+ await p.locator('[data-roll]').click();await p.locator('[data-keep]:enabled').waitFor();await shot(`roleta-${width}x${height}`);await p.locator('[data-keep]').click();a.equal(await p.evaluate(()=>defenderApp.profile.fragments.spent),'50');
+ const stored=await p.evaluate(()=>JSON.stringify(defenderApp.profile.history.v118.rolls));await p.reload();await ready();a.equal(await p.evaluate(()=>JSON.stringify(defenderApp.profile.history.v118.rolls)),stored);
+ await p.evaluate(()=>{defenderApp.ui.shop('bows');});await p.locator('[data-refund-evolution]').click();await shot(`resgate-${width}x${height}`);await p.locator('[data-confirm-refund]').click();await p.waitForFunction(()=>defenderApp.profile.fragments.spent==='10');a.equal(await p.evaluate(()=>defenderApp.profile.fragments.spent),'10');a.equal(await p.evaluate(()=>defenderApp.profile.fragments.available),'9990');
+ await p.evaluate(()=>{const D=Defender,p=defenderApp.profile;p.ratings.fill(1,0,5);p.completed=[1,2,3,4,5];p.highestUnlocked=6;p.yellow={earned:5,available:5,invested:0};p.rewardedBosses=[5];D.Save.write(p);defenderApp.ui.home();});await p.locator('[data-stage="1"]').click();await p.locator('[data-geometry="strip"]').click();a.equal(await p.evaluate(()=>defenderApp.profile.history.v118.shape),'strip');await shot(`preparacao-${width}x${height}`);
+ await p.evaluate(()=>defenderApp.ui.endlessMenu());await shot(`endless-menu-${width}x${height}`);await p.locator('[data-endless-play]').click();await p.waitForTimeout(350);a.equal(await p.evaluate(()=>defenderApp.game.oxidationShape),'strip');
+ await p.evaluate(()=>{const g=defenderApp.game;g.time=12;g.finish(false);});await shot(`resultado-${width}x${height}`);for(const button of await p.locator('.endless-actions118 button').all()){const box=await button.boundingBox();a.ok(box.x>=0&&box.y>=0&&box.x+box.width<=width+1&&box.y+box.height<=height+1,'Result action must fit viewport');}await p.locator('.record-form118 button').click();await shot(`envio-erro-${width}x${height}`);await p.locator('[data-ranking]').click();await p.locator('.rank-error118').waitFor();await shot(`ranking-erro-${width}x${height}`);
+ for(const b of await p.locator('.ranking118 button').all()){await b.scrollIntoViewIfNeeded();a.ok(await b.isVisible());}
+ await p.evaluate(()=>{const D=Defender,q=D.newProfile();defenderApp.game=null;defenderApp.profile=q;D.Save.write(q);defenderApp.ui.emitterSelection='basic';defenderApp.ui.shop('bows');});a.equal(await p.locator('[data-roll]').isDisabled(),true);await shot(`sem-fragmentos-${width}x${height}`);
+ await p.emulateMedia({reducedMotion:'reduce'});await p.evaluate(()=>{const D=Defender,q=defenderApp.profile;D.FragmentEconomy.credit(q,7000);D.Save.write(q);defenderApp.ui.emitters();});
+ for(let i=0;i<5;i++){await p.locator('[data-roll]').click();await p.locator('[data-keep]:enabled').waitFor();if(i===4)await shot(`suprema-revelacao-${width}x${height}`);await p.locator('[data-keep]').click();}
+ a.equal(await p.evaluate(()=>defenderApp.profile.fragments.spent),'7000');await shot(`suprema-arsenal-${width}x${height}`);await p.locator('[data-refund-evolution]').scrollIntoViewIfNeeded();await p.locator('[data-refund-evolution]').click();await p.locator('[data-confirm-refund]').click();await p.waitForFunction(()=>defenderApp.profile.fragments.available==='5600');
+ await p.evaluate(()=>{const D=Defender,q=D.newProfile();D.FragmentEconomy.credit(q,200);D.Save.write(q);D.evolve(q,'basic','damage',0);defenderApp.profile=q;defenderApp.ui.emitters();});a.equal(await p.locator('[data-roll]').count(),0);await shot(`legado-${width}x${height}`);await p.locator('[data-refund-evolution]').click();await p.locator('[data-confirm-refund]').click();await p.waitForFunction(()=>defenderApp.profile.specializations.basic.length===0);a.equal(await p.evaluate(()=>defenderApp.profile.fragments.spent),'10');
+ await p.emulateMedia({reducedMotion:'no-preference'});
+ report.checks.push({width,height,rollAndReload:true,refund:true,shape:true,result:true,resultActionsFit:true,realBackendUnavailable:true,insufficientFunds:true,fiveRollsAndSupreme:true,reducedMotion:true,legacyConversion:true});
+}
+await context.close();
+}finally{await browser.close();fs.writeFileSync(path.join(__dirname,'browser-v118.json'),JSON.stringify(report,null,2));}a.deepEqual(report.errors,[]);
+})().catch(e=>{console.error(e);process.exitCode=1;});

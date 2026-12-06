@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "engine": "chromium",
+      "mobile": false,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    },
+    {
+      "engine": "chromium",
+      "mobile": true,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    },
+    {
+      "engine": "webkit",
+      "mobile": false,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    },
+    {
+      "engine": "webkit",
+      "mobile": true,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    },
+    {
+      "engine": "firefox",
+      "mobile": false,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    },
+    {
+      "engine": "firefox",
+      "mobile": true,
+      "pause": true,
+      "tabs": true,
+      "names": true,
+      "art": true
+    }
+  ],
+  "errors": [],
+  "physicalDevices": false
+}

@@ -1,0 +1,150 @@
+{
+  "method": "83 seconds of actual simulation per weapon, 50ms steps. Invulnerable wall in QA only. Every common/boss/summon kept; real damage, all 18 purchased adaptations, no entity culling. These are Node execution timings, not FPS.",
+  "rows": [
+    {
+      "bow": "basic",
+      "simulatedSeconds": 82.99999999999743,
+      "spawned": 6732,
+      "living": 3907,
+      "kills": 2827,
+      "summoned": 2,
+      "bosses": [
+        {
+          "at": 10.000000000000007,
+          "stage": 5
+        },
+        {
+          "at": 30.00000000000029,
+          "stage": 10
+        },
+        {
+          "at": 49.9999999999993,
+          "stage": 16
+        },
+        {
+          "at": 69.99999999999817,
+          "stage": 22
+        }
+      ],
+      "wallMs": 9711.9727,
+      "saveBytes": 317199,
+      "heapMB": 43.14073944091797
+    },
+    {
+      "bow": "power",
+      "simulatedSeconds": 82.99999999999743,
+      "spawned": 6732,
+      "living": 3970,
+      "kills": 2764,
+      "summoned": 2,
+      "bosses": [
+        {
+          "at": 10.000000000000007,
+          "stage": 5
+        },
+        {
+          "at": 30.00000000000029,
+          "stage": 10
+        },
+        {
+          "at": 49.9999999999993,
+          "stage": 16
+        },
+        {
+          "at": 69.99999999999817,
+          "stage": 22
+        }
+      ],
+      "wallMs": 9671.472800000001,
+      "saveBytes": 335091,
+      "heapMB": 31.72020721435547
+    },
+    {
+      "bow": "hurricane",
+      "simulatedSeconds": 82.99999999999743,
+      "spawned": 6732,
+      "living": 3947,
+      "kills": 2787,
+      "summoned": 2,
+      "bosses": [
+        {
+          "at": 10.000000000000007,
+          "stage": 5
+        },
+        {
+          "at": 30.00000000000029,
+          "stage": 10
+        },
+        {
+          "at": 49.9999999999993,
+          "stage": 16
+        },
+        {
+          "at": 69.99999999999817,
+          "stage": 22
+        }
+      ],
+      "wallMs": 9635.829599999997,
+      "saveBytes": 335132,
+      "heapMB": 38.24671936035156
+    },
+    {
+      "bow": "phantom",
+      "simulatedSeconds": 82.99999999999743,
+      "spawned": 6732,
+      "living": 3932,
+      "kills": 2802,
+      "summoned": 2,
+      "bosses": [
+        {
+          "at": 10.000000000000007,
+          "stage": 5
+        },
+        {
+          "at": 30.00000000000029,
+          "stage": 10
+        },
+        {
+          "at": 49.9999999999993,
+          "stage": 16
+        },
+        {
+          "at": 69.99999999999817,
+          "stage": 22
+        }
+      ],
+      "wallMs": 9459.3769,
+      "saveBytes": 321038,
+      "heapMB": 21.030471801757812
+    },
+    {
+      "bow": "thermal",
+      "simulatedSeconds": 82.99999999999743,
+      "spawned": 6732,
+      "living": 3881,
+      "kills": 2853,
+      "summoned": 2,
+      "bosses": [
+        {
+          "at": 10.000000000000007,
+          "stage": 5
+        },
+        {
+          "at": 30.00000000000029,
+          "stage": 10
+        },
+        {
+          "at": 49.9999999999993,
+          "stage": 16
+        },
+        {
+          "at": 69.99999999999817,
+          "stage": 22
+        }
+      ],
+      "wallMs": 10075.047099999996,
+      "saveBytes": 327822,
+      "heapMB": 71.04473876953125
+    }
+  ]
+}

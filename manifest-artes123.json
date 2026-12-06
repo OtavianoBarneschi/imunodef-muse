@@ -1,0 +1,542 @@
+[
+  {
+    "original": "Fragmentos antigênicos de membrana viva-1.png",
+    "id": "fragmentos",
+    "final": "interface/fragmentos.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1234,
+      1254
+    ],
+    "size": [
+      252,
+      256
+    ],
+    "originalBytes": 1304060,
+    "bytes": 27942,
+    "sha256": "491d9b2079c112af43af21461a70501c7ec799ce273c2000dc4668cb97008cd7",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Portal orgânico de profundidade infinita-2.png",
+    "id": "portal_endless",
+    "final": "interface/portal_endless.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1243
+    ],
+    "size": [
+      384,
+      381
+    ],
+    "originalBytes": 1596754,
+    "bytes": 49198,
+    "sha256": "a28f612cdaa78df08044e0040c66658d25893dc58076bbf28bd21df954dd20c9",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Emblema supremo do anticorpo-3.png",
+    "id": "emblema_supremo",
+    "final": "interface/emblema_supremo.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      7,
+      1230,
+      1254
+    ],
+    "size": [
+      505,
+      512
+    ],
+    "originalBytes": 1459042,
+    "bytes": 65998,
+    "sha256": "7d2c61908c400dcd9646eb87578aa6612fc73a568942d77c5c6f0fc05e94c408",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Emblema celular do recorde infinito-4.png",
+    "id": "emblema_recorde",
+    "final": "interface/emblema_recorde.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      18,
+      1250,
+      1254
+    ],
+    "size": [
+      384,
+      380
+    ],
+    "originalBytes": 911076,
+    "bytes": 33212,
+    "sha256": "91208a229826118ebb6af903818fb5f6b6973f91574b44ee0f17a46716a61acc",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Medalha de Escudo Celular Âmbar-5.png",
+    "id": "medalha_ranking",
+    "final": "interface/medalha_ranking.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1252,
+      1254
+    ],
+    "size": [
+      256,
+      256
+    ],
+    "originalBytes": 1278026,
+    "bytes": 20766,
+    "sha256": "efa7f1346da0ead4600ff2e28b472df986f39cd79bdbbc34797296327614714e",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Anticorpo robusto contra fragmento antigênico-6.png",
+    "id": "talento_strength",
+    "final": "interface/talento_strength.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      384,
+      384
+    ],
+    "originalBytes": 1568137,
+    "bytes": 54168,
+    "sha256": "3a18c571b34c0a5508635c468e8083421b75b83e4eff99716b2754ab49b59305",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Cadência secretora de anticorpos-7.png",
+    "id": "talento_agility",
+    "final": "interface/talento_agility.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      7,
+      1250,
+      1254
+    ],
+    "size": [
+      384,
+      383
+    ],
+    "originalBytes": 1084175,
+    "bytes": 40882,
+    "sha256": "a4685e2f9818bb22940b0a5f5a2d02bd9201ce1225be245eea395d07ea9c9821",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Anticorpo encontra o ponto fraco-8.png",
+    "id": "talento_critChance",
+    "final": "interface/talento_critChance.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      384,
+      384
+    ],
+    "originalBytes": 1943523,
+    "bytes": 66726,
+    "sha256": "accfb5e6341be31c1d871ca5e023e69161587de0f0050f9ad4370083bcd1b3f9",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Pulso protetor da barreira celular-9.png",
+    "id": "talento_wallPulse",
+    "final": "interface/talento_wallPulse.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      384,
+      384
+    ],
+    "originalBytes": 1441682,
+    "bytes": 61120,
+    "sha256": "87eeb47b3a59a21cc3fbc3718ff8298f40fd237d5070b4b6d0ac5a8838ee5df6",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Barreira celular com dano de contato-10.png",
+    "id": "talento_wallDamage",
+    "final": "interface/talento_wallDamage.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1246,
+      1254
+    ],
+    "size": [
+      382,
+      384
+    ],
+    "originalBytes": 1519811,
+    "bytes": 47630,
+    "sha256": "ba7af6cf70b3631e322fa46b645441a6689c6ecc3460a678073f51eeda1b6c52",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Biofilme-mãe colossal em camadas translúcidas-1.png",
+    "id": "boss_biofilme_mae",
+    "final": "personagens/boss_biofilme_mae.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      5,
+      1254,
+      1250
+    ],
+    "size": [
+      640,
+      635
+    ],
+    "originalBytes": 1663806,
+    "bytes": 110302,
+    "sha256": "46dad9e4948af407a281881cdb2f55162550fa88078d3e877a2f590df8c0c7de",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Colosso fúngico dos esporos-2.png",
+    "id": "boss_colosso_fungico",
+    "final": "personagens/boss_colosso_fungico.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      640,
+      640
+    ],
+    "originalBytes": 1933732,
+    "bytes": 138480,
+    "sha256": "a752bd0255deec7fdb16b6001cd8f7269f8784b394903728436bac8765843843",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Célula-fábrica pulmonar violeta-3.png",
+    "id": "boss_celula_fabrica",
+    "final": "personagens/boss_celula_fabrica.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      640,
+      640
+    ],
+    "originalBytes": 1885612,
+    "bytes": 129592,
+    "sha256": "125bce75b9d982080164983e5bb57fd3989eaec9f4d514c212610e07aeb17fee",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Colônia Alfa_ núcleo carmim-4.png",
+    "id": "boss_colonia_alfa",
+    "final": "personagens/boss_colonia_alfa.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      768,
+      768
+    ],
+    "originalBytes": 2036645,
+    "bytes": 179288,
+    "sha256": "05e101a19a32d5d235f4dca35062812eb4be0ff4103aaac6f41cd27208594da8",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Bacilo invasor em fundo transparente-6.png",
+    "id": "bacilo_invasor",
+    "final": "personagens/bacilo_invasor.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      20,
+      1254,
+      1240
+    ],
+    "size": [
+      256,
+      249
+    ],
+    "originalBytes": 875688,
+    "bytes": 16102,
+    "sha256": "f1180af921c07badfac527ab76dc3df5673298c4ec1846bb6e133a855ca7d5ce",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Vírus espinhoso roxo-7.png",
+    "id": "virus_espinhoso",
+    "final": "personagens/virus_espinhoso.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "size": [
+      256,
+      256
+    ],
+    "originalBytes": 1423185,
+    "bytes": 26638,
+    "sha256": "91f4d20f01e8effc53467f09874d4b90a18012c9d110911ce5e5efd584a24217",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Bactéria encapsulada em gel turquesa-8.png",
+    "id": "bacteria_encapsulada",
+    "final": "personagens/bacteria_encapsulada.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1253,
+      1254
+    ],
+    "size": [
+      256,
+      256
+    ],
+    "originalBytes": 1483509,
+    "bytes": 22824,
+    "sha256": "bf43d8dcc9ac076e0bbe6a5fee332e2af2a518d67f6caf06dd787a3d6761bfed",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Fungo tóxico com sacos translúcidos-9.png",
+    "id": "fungo_toxigenico",
+    "final": "personagens/fungo_toxigenico.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      0,
+      1250,
+      1202
+    ],
+    "size": [
+      256,
+      246
+    ],
+    "originalBytes": 1516064,
+    "bytes": 29694,
+    "sha256": "d0b6d574f128068e09d579f74cd709e6b2a664ab80683679b80b986fe8726e6f",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Patógeno radial de seis lóbulos-10.png",
+    "id": "patogeno_refratario",
+    "final": "personagens/patogeno_refratario.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      7,
+      1244,
+      1242
+    ],
+    "size": [
+      256,
+      254
+    ],
+    "originalBytes": 1173836,
+    "bytes": 21918,
+    "sha256": "e5eda9560a4f58571ae4f15eccd51f26246d0976092d20bcd0036ef29b1098e1",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  },
+  {
+    "original": "Emissor IgG turquesa de perfil-11.png",
+    "id": "emissor_igg",
+    "final": "emissores/emissor_igg.webp",
+    "originalSize": [
+      1254,
+      1254
+    ],
+    "alphaBounds": [
+      0,
+      11,
+      1246,
+      1247
+    ],
+    "size": [
+      512,
+      508
+    ],
+    "originalBytes": 1323666,
+    "bytes": 63654,
+    "sha256": "593282c8e32c1b27a72d4bdd5e4bdc3f0d62f37e27dbc32a7a8f48d6b237a2f6",
+    "alphaExtrema": [
+      0,
+      255
+    ],
+    "status": "integrated"
+  }
+]

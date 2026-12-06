@@ -1,0 +1,5 @@
+
+> imunodef@1.31.0 test:touch
+> node validacao/touch126.cjs
+
+Touch drag, scrolling, multitouch, unsupported APIs, portrait entry, sprite proportions passed

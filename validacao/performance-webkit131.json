@@ -1,0 +1,616 @@
+{
+  "method": "Real-time requestAnimationFrame measurement of actual game updates/draws/saves, 0–83 seconds, 844x390 touch DPR 2, desktop hardware. Wall invulnerable in QA to retain all spawns. No entities discarded. Not physical mobile performance.",
+  "rows": [
+    {
+      "engine": "webkit",
+      "projection": {
+        "width": 768,
+        "height": 342,
+        "dpr": 0.5,
+        "sx": 0.32,
+        "sy": 0.24428571428571427
+      },
+      "buffer": [
+        384,
+        171
+      ],
+      "time": 83.02299999999856,
+      "wallSeconds": 91.525,
+      "spawned": 6734,
+      "expected": 6734,
+      "unrepresentedStationary": 0,
+      "stationary": 3077,
+      "living": 3865,
+      "kills": 2871,
+      "summoned": 2,
+      "summonKills": 0,
+      "bosses": [
+        {
+          "time": 10.03100000000001,
+          "stage": 5
+        },
+        {
+          "time": 30.044000000000295,
+          "stage": 10
+        },
+        {
+          "time": 50.00299999999965,
+          "stage": 16
+        },
+        {
+          "time": 70.03499999999887,
+          "stage": 22
+        }
+      ],
+      "saveBytes": 354626,
+      "heapMB": null,
+      "save": {
+        "count": 78,
+        "median": 8,
+        "p95": 14,
+        "max": 24
+      },
+      "touch": {
+        "count": 9,
+        "median": 1,
+        "p95": 1,
+        "max": 1
+      },
+      "longTasks": [],
+      "bands": [
+        {
+          "from": 0,
+          "to": 10,
+          "frames": {
+            "count": 171,
+            "median": 55,
+            "p95": 74,
+            "max": 209
+          },
+          "fps": 17.500767577525327,
+          "update": {
+            "count": 467,
+            "median": 0,
+            "p95": 1,
+            "max": 2
+          },
+          "draw": {
+            "count": 171,
+            "median": 6,
+            "p95": 18,
+            "max": 169
+          }
+        },
+        {
+          "from": 10,
+          "to": 30,
+          "frames": {
+            "count": 335,
+            "median": 62,
+            "p95": 74,
+            "max": 97
+          },
+          "fps": 16.739119572278018,
+          "update": {
+            "count": 919,
+            "median": 1,
+            "p95": 2,
+            "max": 17
+          },
+          "draw": {
+            "count": 335,
+            "median": 8,
+            "p95": 26,
+            "max": 54
+          }
+        },
+        {
+          "from": 30,
+          "to": 50,
+          "frames": {
+            "count": 302,
+            "median": 70,
+            "p95": 83,
+            "max": 115
+          },
+          "fps": 15.156838143036387,
+          "update": {
+            "count": 880,
+            "median": 1,
+            "p95": 3,
+            "max": 25
+          },
+          "draw": {
+            "count": 302,
+            "median": 25,
+            "p95": 36,
+            "max": 47
+          }
+        },
+        {
+          "from": 50,
+          "to": 75,
+          "frames": {
+            "count": 327,
+            "median": 82,
+            "p95": 103,
+            "max": 340
+          },
+          "fps": 13.055455743202778,
+          "update": {
+            "count": 1009,
+            "median": 2,
+            "p95": 4,
+            "max": 36
+          },
+          "draw": {
+            "count": 327,
+            "median": 33,
+            "p95": 49,
+            "max": 58
+          }
+        },
+        {
+          "from": 75,
+          "to": 84,
+          "frames": {
+            "count": 96,
+            "median": 88,
+            "p95": 125,
+            "max": 281
+          },
+          "fps": 11.915104877746058,
+          "update": {
+            "count": 425,
+            "median": 1,
+            "p95": 6,
+            "max": 32
+          },
+          "draw": {
+            "count": 215,
+            "median": 19,
+            "p95": 53,
+            "max": 82
+          }
+        }
+      ],
+      "resources": [
+        {
+          "name": "habilidades/explosao_oxidativa_area.webp",
+          "duration": 2,
+          "transfer": 45384,
+          "decoded": 45084
+        },
+        {
+          "name": "habilidades/neutrofilos_congelamento.webp",
+          "duration": 2,
+          "transfer": 32266,
+          "decoded": 31966
+        },
+        {
+          "name": "interface/icone_integridade_celular.webp",
+          "duration": 2,
+          "transfer": 22838,
+          "decoded": 22538
+        },
+        {
+          "name": "v112/assets_principais/habilidades/febre_icone.png",
+          "duration": 6,
+          "transfer": 1859953,
+          "decoded": 1859653
+        },
+        {
+          "name": "v112/assets_principais/interface/nutrientes.png",
+          "duration": 5,
+          "transfer": 962765,
+          "decoded": 962465
+        },
+        {
+          "name": "premium120/impact.webp",
+          "duration": 2,
+          "transfer": 41460,
+          "decoded": 41160
+        },
+        {
+          "name": "premium120/critical.webp",
+          "duration": 1,
+          "transfer": 56858,
+          "decoded": 56558
+        },
+        {
+          "name": "premium120/burst.webp",
+          "duration": 2,
+          "transfer": 135356,
+          "decoded": 135056
+        },
+        {
+          "name": "premium120/dissolve.webp",
+          "duration": 1,
+          "transfer": 90290,
+          "decoded": 89990
+        },
+        {
+          "name": "premium120/containment.webp",
+          "duration": 2,
+          "transfer": 35872,
+          "decoded": 35572
+        },
+        {
+          "name": "premium120/heat.webp",
+          "duration": 2,
+          "transfer": 171302,
+          "decoded": 171002
+        },
+        {
+          "name": "premium120/reward-flower.webp",
+          "duration": 1,
+          "transfer": 101190,
+          "decoded": 100890
+        },
+        {
+          "name": "cenarios/fundo_menu.webp",
+          "duration": 1,
+          "transfer": 33918,
+          "decoded": 33618
+        },
+        {
+          "name": "update129/logo.png",
+          "duration": 4,
+          "transfer": 1276536,
+          "decoded": 1276236
+        },
+        {
+          "name": "personagens/boss_biofilme_mae.webp",
+          "duration": 3,
+          "transfer": 110602,
+          "decoded": 110302
+        },
+        {
+          "name": "personagens/boss_celula_fabrica.webp",
+          "duration": 2,
+          "transfer": 129892,
+          "decoded": 129592
+        },
+        {
+          "name": "personagens/boss_colosso_fungico.webp",
+          "duration": 2,
+          "transfer": 138780,
+          "decoded": 138480
+        },
+        {
+          "name": "interface/estrela_amarela.webp",
+          "duration": 2,
+          "transfer": 57778,
+          "decoded": 57478
+        },
+        {
+          "name": "personagens/boss_colonia_alfa.webp",
+          "duration": 2,
+          "transfer": 179588,
+          "decoded": 179288
+        },
+        {
+          "name": "interface/estrela_vermelha.webp",
+          "duration": 1,
+          "transfer": 59024,
+          "decoded": 58724
+        },
+        {
+          "name": "cenarios/mapa_campanha_base.webp",
+          "duration": 2,
+          "transfer": 286124,
+          "decoded": 285824
+        },
+        {
+          "name": "interface/portal_endless.webp",
+          "duration": 2,
+          "transfer": 49498,
+          "decoded": 49198
+        },
+        {
+          "name": "cenarios/pele_ferida.webp",
+          "duration": 1,
+          "transfer": 185352,
+          "decoded": 185052
+        },
+        {
+          "name": "cenarios/pele_ferida.webp",
+          "duration": 9,
+          "transfer": 185352,
+          "decoded": 185052
+        },
+        {
+          "name": "update129/bacilo.png",
+          "duration": 11,
+          "transfer": 838034,
+          "decoded": 837734
+        },
+        {
+          "name": "personagens/bacilo_invasor.webp",
+          "duration": 8,
+          "transfer": 16402,
+          "decoded": 16102
+        },
+        {
+          "name": "personagens/virus_espinhoso.webp",
+          "duration": 8,
+          "transfer": 26938,
+          "decoded": 26638
+        },
+        {
+          "name": "update129/cisto.png",
+          "duration": 12,
+          "transfer": 1713354,
+          "decoded": 1713054
+        },
+        {
+          "name": "personagens/bacteria_encapsulada.webp",
+          "duration": 7,
+          "transfer": 23124,
+          "decoded": 22824
+        },
+        {
+          "name": "personagens/fungo_toxigenico.webp",
+          "duration": 9,
+          "transfer": 29994,
+          "decoded": 29694
+        },
+        {
+          "name": "personagens/patogeno_refratario.webp",
+          "duration": 8,
+          "transfer": 22218,
+          "decoded": 21918
+        },
+        {
+          "name": "personagens/bacilo_ancora.webp",
+          "duration": 8,
+          "transfer": 84816,
+          "decoded": 84516
+        },
+        {
+          "name": "emissores/emissor_igg.webp",
+          "duration": 8,
+          "transfer": 63954,
+          "decoded": 63654
+        },
+        {
+          "name": "emissores/emissor_alta_afinidade.webp",
+          "duration": 10,
+          "transfer": 67858,
+          "decoded": 67558
+        },
+        {
+          "name": "projeteis/anticorpo_igg.webp",
+          "duration": 11,
+          "transfer": 51038,
+          "decoded": 50738
+        },
+        {
+          "name": "projeteis/anticorpo_alta_afinidade.webp",
+          "duration": 11,
+          "transfer": 62108,
+          "decoded": 61808
+        },
+        {
+          "name": "emissores/emissor_complexo_igm.webp",
+          "duration": 11,
+          "transfer": 74146,
+          "decoded": 73846
+        },
+        {
+          "name": "projeteis/anticorpo_secrecao_acelerada.webp",
+          "duration": 11,
+          "transfer": 18972,
+          "decoded": 18672
+        },
+        {
+          "name": "emissores/emissor_secrecao_acelerada.webp",
+          "duration": 12,
+          "transfer": 46232,
+          "decoded": 45932
+        },
+        {
+          "name": "v112/assets_principais/emissores/emissor_termogenico.png",
+          "duration": 17,
+          "transfer": 1818112,
+          "decoded": 1817812
+        },
+        {
+          "name": "projeteis/anticorpo_complexo_igm.webp",
+          "duration": 13,
+          "transfer": 33938,
+          "decoded": 33638
+        },
+        {
+          "name": "personagens/nucleo_secretor.webp",
+          "duration": 13,
+          "transfer": 56180,
+          "decoded": 55880
+        },
+        {
+          "name": "barreira/barreira_integra.webp",
+          "duration": 13,
+          "transfer": 88906,
+          "decoded": 88606
+        },
+        {
+          "name": "barreira/barreira_alerta.webp",
+          "duration": 13,
+          "transfer": 80924,
+          "decoded": 80624
+        },
+        {
+          "name": "barreira/barreira_critica.webp",
+          "duration": 14,
+          "transfer": 113746,
+          "decoded": 113446
+        },
+        {
+          "name": "efeitos/estilhacos_congelamento.webp",
+          "duration": 15,
+          "transfer": 53274,
+          "decoded": 52974
+        },
+        {
+          "name": "efeitos/impacto_critico.webp",
+          "duration": 15,
+          "transfer": 36834,
+          "decoded": 36534
+        },
+        {
+          "name": "efeitos/invocacao_colonia_alfa.webp",
+          "duration": 15,
+          "transfer": 135914,
+          "decoded": 135614
+        },
+        {
+          "name": "habilidades/redes_neutrofilos_area.webp",
+          "duration": 16,
+          "transfer": 85322,
+          "decoded": 85022
+        },
+        {
+          "name": "v112/assets_principais/efeitos/propagacao_rede.png",
+          "duration": 19,
+          "transfer": 1348837,
+          "decoded": 1348537
+        },
+        {
+          "name": "v112/assets_principais/efeitos/febre_global.png",
+          "duration": 20,
+          "transfer": 1624777,
+          "decoded": 1624477
+        },
+        {
+          "name": "v131/emissores/igm_auxiliar_a.webp",
+          "duration": 3,
+          "transfer": 57910,
+          "decoded": 57610
+        },
+        {
+          "name": "v131/emissores/igm_auxiliar_b.webp",
+          "duration": 3,
+          "transfer": 89864,
+          "decoded": 89564
+        },
+        {
+          "name": "v131/efeitos/fx_barreira_imunidade_emergencia.webp",
+          "duration": 4,
+          "transfer": 121710,
+          "decoded": 121410
+        },
+        {
+          "name": "v131/efeitos/fx_ricochete_anticorpos.webp",
+          "duration": 4,
+          "transfer": 93282,
+          "decoded": 92982
+        },
+        {
+          "name": "v131/efeitos/fx_explosao_reacao_cadeia.webp",
+          "duration": 6,
+          "transfer": 175174,
+          "decoded": 174874
+        },
+        {
+          "name": "v131/efeitos/fx_impacto_choque_molecular.webp",
+          "duration": 6,
+          "transfer": 138788,
+          "decoded": 138488
+        },
+        {
+          "name": "v131/efeitos/fx_febre_persistente.webp",
+          "duration": 5,
+          "transfer": 199166,
+          "decoded": 198866
+        },
+        {
+          "name": "v131/efeitos/fx_congelamento_profundo.webp",
+          "duration": 5,
+          "transfer": 254884,
+          "decoded": 254584
+        },
+        {
+          "name": "v131/efeitos/fx_onda_defesa_reativa.webp",
+          "duration": 5,
+          "transfer": 195950,
+          "decoded": 195650
+        },
+        {
+          "name": "v131/efeitos/fx_imunidade_congelamento.webp",
+          "duration": 6,
+          "transfer": 147146,
+          "decoded": 146846
+        },
+        {
+          "name": "v131/efeitos/fx_oxidacao_contagiosa.webp",
+          "duration": 7,
+          "transfer": 155832,
+          "decoded": 155532
+        }
+      ],
+      "assets": {
+        "loaded": [
+          "av120_impact",
+          "av120_critical",
+          "av120_burst",
+          "av120_dissolve",
+          "av120_containment",
+          "av120_heat",
+          "av120_reward-flower",
+          "fundo_menu",
+          "logo_imunodef",
+          "mapa_campanha_base",
+          "explosao_oxidativa_area",
+          "boss_biofilme_mae",
+          "boss_colosso_fungico",
+          "boss_celula_fabrica",
+          "boss_colonia_alfa",
+          "pele_ferida",
+          "bacilo_invasor",
+          "virus_espinhoso",
+          "bacteria_encapsulada",
+          "bacilo129",
+          "fungo_toxigenico",
+          "patogeno_refratario",
+          "bacilo_ancora",
+          "emissor_igg",
+          "cisto129",
+          "emissor_alta_afinidade",
+          "anticorpo_igg",
+          "anticorpo_alta_afinidade",
+          "emissor_complexo_igm",
+          "anticorpo_secrecao_acelerada",
+          "emissor_secrecao_acelerada",
+          "anticorpo_complexo_igm",
+          "nucleo_secretor",
+          "barreira_integra",
+          "barreira_alerta",
+          "barreira_critica",
+          "emissor_termogenico",
+          "estilhacos_congelamento",
+          "impacto_critico",
+          "invocacao_colonia_alfa",
+          "redes_neutrofilos_area",
+          "propagacao_rede",
+          "febre_global",
+          "igm_auxiliar_a",
+          "igm_auxiliar_b",
+          "fx_barreira_imunidade_emergencia",
+          "fx_ricochete_anticorpos",
+          "fx_febre_persistente",
+          "fx_explosao_reacao_cadeia",
+          "fx_impacto_choque_molecular",
+          "fx_congelamento_profundo",
+          "fx_onda_defesa_reativa",
+          "fx_imunidade_congelamento",
+          "fx_oxidacao_contagiosa"
+        ],
+        "pending": [],
+        "failed": [],
+        "activeRegion": "pele_ferida",
+        "activeBoss": null
+      }
+    }
+  ],
+  "errors": []
+}

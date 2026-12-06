@@ -1,0 +1,14 @@
+{
+  "url": "https://imunodef.pages.dev/",
+  "version": "V1.25",
+  "errors": [],
+  "checks": [
+    "public map and stage popup",
+    "public ranking GET",
+    "public result primary action opens talent tree",
+    "file origin reads real deployed API with authorization preflight",
+    "POST preflight permits local file origin"
+  ],
+  "preflightStatus": 204,
+  "noProductionScoreWrites": true
+}

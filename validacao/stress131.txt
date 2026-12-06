@@ -1,0 +1,9 @@
+
+> imunodef@1.31.0 test:stress
+> node validacao/stress131.cjs
+
+basic PASS 6732 2827 317199 bytes
+power PASS 6732 2764 335091 bytes
+hurricane PASS 6732 2787 335132 bytes
+phantom PASS 6732 2802 321038 bytes
+thermal PASS 6732 2853 327822 bytes

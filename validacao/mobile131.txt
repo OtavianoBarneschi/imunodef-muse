@@ -1,0 +1,17 @@
+
+> imunodef@1.31.0 test:mobile
+> node validacao/mobile128.cjs
+
+chromium 568 260 results passed
+chromium 568 320 results passed
+chromium 667 375 results passed
+chromium 740 360 results passed
+chromium 844 390 results passed
+chromium 932 430 results passed
+chromium 960 440 results passed
+chromium 1024 768 results passed
+webkit 568 320 results passed
+webkit 844 390 results passed
+firefox 568 320 results passed
+firefox 844 390 results passed
+V1.31 touch, nearest-target tap and contained result scrolling passed

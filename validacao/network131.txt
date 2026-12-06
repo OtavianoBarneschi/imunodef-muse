@@ -1,0 +1,1 @@
+PASS: throttled network, map touch, twenty decoded assets, zero errors.

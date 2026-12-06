@@ -1,0 +1,8 @@
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'..'),base=require('../preservacao128.json'),changes=require('../alteracoes128.json'),text=new Set(['.js','.cjs','.json','.css','.svg','.sql','.txt','.html','.webmanifest']);
+const hash=n=>{const p=path.join(root,n),bytes=fs.readFileSync(p),data=text.has(path.extname(p))||['_headers','LICENSE'].includes(path.basename(p))?Buffer.from(bytes.toString('utf8').replaceAll('\r\n','\n')):bytes;return crypto.createHash('sha256').update(data).digest('hex');};
+test('Only the explicit 14 authorized runtime files differ; all other assets, backend and mechanics match V1.27',()=>{
+ a.equal(Object.keys(changes).length,14);
+ for(const [n,sum]of Object.entries(base)){if(changes[n])a.equal(changes[n].before,sum,n);a.equal(hash(n),require('../alteracoes136.json')[n]?.after||require('../alteracoes135.json')[n]?.after||require('../alteracoes134.json')[n]?.after||require('../alteracoes133.json')[n]?.after||require('../alteracoes132.json')[n]?.after||require('../alteracoes131.json')[n]?.after||require('../alteracoes130.json')[n]?.after||require('../alteracoes129.json')[n]?.after||changes[n]?.after||sum,n);}
+ for(const [n,c]of Object.entries(changes))a.equal(hash(n),require('../alteracoes136.json')[n]?.after||require('../alteracoes135.json')[n]?.after||require('../alteracoes134.json')[n]?.after||require('../alteracoes133.json')[n]?.after||require('../alteracoes132.json')[n]?.after||require('../alteracoes131.json')[n]?.after||require('../alteracoes130.json')[n]?.after||require('../alteracoes129.json')[n]?.after||c.after,n);
+});

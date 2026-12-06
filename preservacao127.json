@@ -1,0 +1,15 @@
+{
+  "base": "V1.26",
+  "version": "V1.27",
+  "modified": [
+    "jogo/index.html",
+    "jogo/src/main.js"
+  ],
+  "added": [
+    "jogo/src/mobile127.js",
+    "jogo/mobile127.css"
+  ],
+  "allOtherRuntimeUnchanged": true,
+  "saveKey": "imunodef-v1.8",
+  "newMigration": false
+}

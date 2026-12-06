@@ -1,0 +1,29 @@
+{
+  "url": "https://f7e9fbff.imunodef.pages.dev",
+  "codeCommit": "a4f4a00",
+  "method": "Text normalized LF to match repository gitattributes",
+  "files": [
+    {
+      "file": "index.html",
+      "normalizedSha256": "028462d47e87309c71ce491ad99b8d8e9cfaed7b6fd1ce8c25b8f17d800c36ec"
+    },
+    {
+      "file": "src/interface118.js",
+      "normalizedSha256": "660bef251a25ad996ccb777f24d77dc26ff793110e0860bf9f6c6a68af6572df"
+    },
+    {
+      "file": "src/save.js",
+      "normalizedSha256": "eac4bcf8bc33896e3f084515b6416fe52aec0be3b2fdc8462eca03f488cd296b"
+    },
+    {
+      "file": "src/sprites.js",
+      "normalizedSha256": "1d2e127a9c2744d3c4f37ff333f4a5dd7f2d63d5b814642725463df1adccf3eb"
+    },
+    {
+      "file": "v118.css",
+      "normalizedSha256": "4be526287497bc9dfbc7003108d7d911b240772440be1454128c1cff467f8224"
+    }
+  ],
+  "oversizedBody": 413,
+  "passed": true
+}

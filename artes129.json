@@ -1,0 +1,22 @@
+{
+  "logo.png": {
+    "sha256": "554f57c1a2959cf420d7efaddc55341ac42d7ddc826b0381d00d149c2c2cda1e",
+    "source": "Imagem do ChatGPT 4 de nov. de 2026, 00_18_39.png",
+    "unaltered": true
+  },
+  "sentinela.png": {
+    "sha256": "61757a3b87dae47d1ab2dfaeedf626619aed46c740644cd9038c823854472089",
+    "source": "Emissor IgG biológico em tons turquesa-10.png",
+    "unaltered": true
+  },
+  "bacilo.png": {
+    "sha256": "f93c9650c1122551b931db8ad20f20eaf8d9b2f76a35605be85219df726cb4a5",
+    "source": "codex-clipboard-799c2386-0507-49fe-ba4b-c1f3d6d0355e.png",
+    "unaltered": true
+  },
+  "cisto.png": {
+    "sha256": "d1fac5c129a63f2ae58362176b0a88964042d9089dc5c1beb7bc1d5082121a3a",
+    "source": "codex-clipboard-8c4683c9-8d88-44af-a5c6-4406390fbc0e.png",
+    "unaltered": true
+  }
+}

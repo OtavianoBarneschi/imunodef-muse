@@ -1,0 +1,35 @@
+{
+  "method": "120 synchronous update+render calls, emulated 844x390, desktop CPU; not physical mobile FPS.",
+  "rows": [
+    {
+      "stage": 4,
+      "alive": 20,
+      "medianMs": 0.10000000149011612,
+      "p95Ms": 0.5
+    },
+    {
+      "stage": 6,
+      "alive": 32,
+      "medianMs": 0.19999999925494194,
+      "p95Ms": 0.599999999627471
+    },
+    {
+      "stage": 9,
+      "alive": 56,
+      "medianMs": 0.2000000011175871,
+      "p95Ms": 0.5
+    },
+    {
+      "stage": 18,
+      "alive": 415,
+      "medianMs": 0.6999999992549419,
+      "p95Ms": 1.800000000745058
+    },
+    {
+      "stage": 22,
+      "alive": 1189,
+      "medianMs": 1.5,
+      "p95Ms": 5
+    }
+  ]
+}

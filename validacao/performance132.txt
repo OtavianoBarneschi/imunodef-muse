@@ -1,0 +1,26 @@
+chromium {"time":9.099600000000034,"state":"running","spawned":151,"living":148}
+chromium {"time":18.36589999999988,"state":"running","spawned":977,"living":907}
+chromium {"time":27.46549999999972,"state":"running","spawned":1786,"living":1523}
+chromium {"time":36.54849999999982,"state":"running","spawned":2596,"living":1886}
+chromium {"time":45.681399999999726,"state":"running","spawned":3409,"living":2312}
+chromium {"time":54.88109999999959,"state":"running","spawned":4228,"living":2826}
+chromium {"time":64.48069999999935,"state":"running","spawned":5083,"living":2915}
+chromium {"time":74.08039999999943,"state":"running","spawned":5938,"living":3361}
+chromium {"time":83.04669999999938,"state":"paused","spawned":6736,"living":3959,"done":true}
+webkit {"time":9.160999999999994,"state":"running","spawned":156,"living":153}
+webkit {"time":18.439000000000085,"state":"running","spawned":983,"living":911}
+webkit {"time":27.466000000000204,"state":"running","spawned":1786,"living":1527}
+webkit {"time":36.47800000000008,"state":"running","spawned":2590,"living":1912}
+webkit {"time":45.535999999999746,"state":"running","spawned":3396,"living":2277}
+webkit {"time":54.55299999999934,"state":"running","spawned":4199,"living":2755}
+webkit {"time":63.903999999998945,"state":"running","spawned":5031,"living":2933}
+webkit {"time":74.01799999999865,"state":"running","spawned":5933,"living":3368}
+webkit {"time":83.00499999999838,"state":"paused","spawned":6732,"living":3941,"done":true}
+AssertionError [ERR_ASSERTION]: frame p95 exceeds 100ms
+    at C:\Users\Pichau\Documents\ChatGPT\Defender\DEFENDER V1.32\validacao\performance132.cjs:9:2408 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}

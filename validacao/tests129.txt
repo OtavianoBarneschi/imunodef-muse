@@ -1,0 +1,464 @@
+
+> imunodef@1.29.0 test
+> node --test validacao/v119*.test.cjs validacao/v120*.test.cjs validacao/v125*.test.cjs validacao/v126*.test.cjs validacao/v127*.test.cjs validacao/v128*.test.cjs validacao/v129*.test.cjs
+
+TAP version 13
+# Subtest: 26 abates = 26 Normal / 130 Hard; HP/dano/velocidade e reforços zero
+ok 1 - 26 abates = 26 Normal / 130 Hard; HP/dano/velocidade e reforços zero
+  ---
+  duration_ms: 45.4464
+  ...
+# Subtest: Prêmio único do chefe continua 500 no Normal, nunca multiplicado no Hard
+ok 2 - Prêmio único do chefe continua 500 no Normal, nunca multiplicado no Hard
+  ---
+  duration_ms: 35.4644
+  ...
+# Subtest: Resgates isolados, equipamentos, backup, duplicação e falha de armazenamento
+ok 3 - Resgates isolados, equipamentos, backup, duplicação e falha de armazenamento
+  ---
+  duration_ms: 27.778
+  ...
+# Subtest: Raios 80/120/160/240; extras acumuláveis e propagação/duração dupla
+ok 4 - Raios 80/120/160/240; extras acumuláveis e propagação/duração dupla
+  ---
+  duration_ms: 19.6789
+  ...
+# Subtest: Migração preserva Propagação 20; 20 estrelas devolvidas, backup integral e reload/import idempotentes
+ok 5 - Migração preserva Propagação 20; 20 estrelas devolvidas, backup integral e reload/import idempotentes
+  ---
+  duration_ms: 42.2789
+  ...
+# Subtest: Batalha Hard V1.12 mantém HP, nutrientes e habilidades antigos após migração
+ok 6 - Batalha Hard V1.12 mantém HP, nutrientes e habilidades antigos após migração
+  ---
+  duration_ms: 45.0069
+  ...
+# Subtest: Atalhos de cooldown e avisos automáticos silenciosos
+ok 7 - Atalhos de cooldown e avisos automáticos silenciosos
+  ---
+  duration_ms: 9.938
+  ...
+# Subtest: UI: cooldown retorna silenciosamente antes de selecionar, disparar ou notificar
+ok 8 - UI: cooldown retorna silenciosamente antes de selecionar, disparar ou notificar
+  ---
+  duration_ms: 41.7355
+  ...
+# Subtest: Dano é apenas rótulo: ID strength, efeito +5%, custo e save conservados
+ok 9 - Dano é apenas rótulo: ID strength, efeito +5%, custo e save conservados
+  ---
+  duration_ms: 11.9945
+  ...
+# Subtest: Save V1.12 migra com backup e batalha continua deterministicamente na V1.14
+ok 10 - Save V1.12 migra com backup e batalha continua deterministicamente na V1.14
+  ---
+  duration_ms: 35.3194
+  ...
+# Subtest: definitive table: five existing prices, damage, cadence, antibodies and base HP
+ok 11 - definitive table: five existing prices, damage, cadence, antibodies and base HP
+  ---
+  duration_ms: 49.4102
+  ...
+# Subtest: thermal absolute +10%: 0→10, 9→19, cap 100%; 30% penalty follows existing HP modifier order
+ok 12 - thermal absolute +10%: 0→10, 9→19, cap 100%; 30% penalty follows existing HP modifier order
+  ---
+  duration_ms: 8.6767
+  ...
+# Subtest: existing perforation minimum and doubled probabilistic/guaranteed talents unchanged
+ok 13 - existing perforation minimum and doubled probabilistic/guaranteed talents unchanged
+  ---
+  duration_ms: 11.9682
+  ...
+# Subtest: IgM still doubles all antibodies after probabilistic talents, main damage/cadence preserved
+ok 14 - IgM still doubles all antibodies after probabilistic talents, main damage/cadence preserved
+  ---
+  duration_ms: 10.4751
+  ...
+# Subtest: power: exactly one 20% proc draw per successful manual Fever; ice proc never recurses or spends manual ice
+ok 15 - power: exactly one 20% proc draw per successful manual Fever; ice proc never recurses or spends manual ice
+  ---
+  duration_ms: 49.1814
+  ...
+# Subtest: power proc accepts valid automated Fever, applies owned area/duration/propagation upgrades
+ok 16 - power proc accepts valid automated Fever, applies owned area/duration/propagation upgrades
+  ---
+  duration_ms: 11.8013
+  ...
+# Subtest: Secretion emits Oxidation at 10 s, uses a cluster, real damage/area/extras and independent cooldown
+ok 17 - Secretion emits Oxidation at 10 s, uses a cluster, real damage/area/extras and independent cooldown
+  ---
+  duration_ms: 10.4224
+  ...
+# Subtest: IgM emits only ice at 10 s, nearest threats get the owned duration; no manual cooldown consumed
+ok 18 - IgM emits only ice at 10 s, nearest threats get the owned duration; no manual cooldown consumed
+  ---
+  duration_ms: 15.9956
+  ...
+# Subtest: missed pulses are discarded; paused/finished timers stop; resumed snapshots do not duplicate
+ok 19 - missed pulses are discarded; paused/finished timers stop; resumed snapshots do not duplicate
+  ---
+  duration_ms: 20.9423
+  ...
+# Subtest: thermal Fever is fixed at 15 s and independent from manual cooldown; no constructor RNG consumed
+ok 20 - thermal Fever is fixed at 15 s and independent from manual cooldown; no constructor RNG consumed
+  ---
+  duration_ms: 27.3343
+  ...
+# Subtest: ability immunity/resistance and the main sentry formula remain the existing engine rules
+ok 21 - ability immunity/resistance and the main sentry formula remain the existing engine rules
+  ---
+  duration_ms: 9.3861
+  ...
+# Subtest: Oxidation is always circular, including old preferred shape passed directly to constructor
+ok 22 - Oxidation is always circular, including old preferred shape passed directly to constructor
+  ---
+  duration_ms: 9.0224
+  ...
+# Subtest: five costs, category, exact debit, persisted RNG result, old talent levels unchanged
+ok 23 - five costs, category, exact debit, persisted RNG result, old talent levels unchanged
+  ---
+  duration_ms: 81.8695
+  ...
+# Subtest: refund: exactly 80%, permanent 20% fee, emitter retained, no duplicate/stale purchase
+ok 24 - refund: exactly 80%, permanent 20% fee, emitter retained, no duplicate/stale purchase
+  ---
+  duration_ms: 23.4953
+  ...
+# Subtest: quota/backup failure leaves economic state untouched
+ok 25 - quota/backup failure leaves economic state untouched
+  ---
+  duration_ms: 17.9755
+  ...
+# Subtest: legacy specializations retain effects until explicit conversion with backup
+ok 26 - legacy specializations retain effects until explicit conversion with backup
+  ---
+  duration_ms: 11.125
+  ...
+# Subtest: repeated rewards add, emitter scoped, probabilities cross guaranteed tiers; no real levels changed
+ok 27 - repeated rewards add, emitter scoped, probabilities cross guaranteed tiers; no real levels changed
+  ---
+  duration_ms: 11.2937
+  ...
+# Subtest: critical and cooldown ceilings excluded, propagation crosses 10 and caps at 20
+ok 28 - critical and cooldown ceilings excluded, propagation crosses 10 and caps at 20
+  ---
+  duration_ms: 8.3983
+  ...
+# Subtest: Endless18 exact Fibonacci cap and finite curve at 10 million seconds
+ok 29 - Endless18 exact Fibonacci cap and finite curve at 10 million seconds
+  ---
+  duration_ms: 70.0428
+  ...
+# Subtest: Endless18 resume exact, arbitrary dt chunking, old Endless16 rules continue separately
+ok 30 - Endless18 resume exact, arbitrary dt chunking, old Endless16 rules continue separately
+  ---
+  duration_ms: 78.4717
+  ...
+# Subtest: sentinel unlock, nearest target, exact theoretical 20% DPS, no replacement of main fire
+ok 31 - sentinel unlock, nearest target, exact theoretical 20% DPS, no replacement of main fire
+  ---
+  duration_ms: 11.1789
+  ...
+# Subtest: supreme refund, forged fees rejected, stale tabs blocked and battle blocks spending
+ok 32 - supreme refund, forged fees rejected, stale tabs blocked and battle blocks spending
+  ---
+  duration_ms: 17.5715
+  ...
+# Subtest: new piercing rewards beyond the old talent ceiling still save and reload projectiles
+ok 33 - new piercing rewards beyond the old talent ceiling still save and reload projectiles
+  ---
+  duration_ms: 12.7775
+  ...
+# Subtest: real V1.17 compact Endless16 snapshot loads and continues with identical enemies/RNG/clock
+ok 34 - real V1.17 compact Endless16 snapshot loads and continues with identical enemies/RNG/clock
+  ---
+  duration_ms: 123.0841
+  ...
+# Subtest: V1.18 compact save: normalize old geometry with exact raw backup; keep balances, purchases, talents, evolution and records
+ok 35 - V1.18 compact save: normalize old geometry with exact raw backup; keep balances, purchases, talents, evolution and records
+  ---
+  duration_ms: 67.431
+  ...
+# Subtest: migration quota failure leaves original bytes intact and exportable; import is backed up and idempotent
+ok 36 - migration quota failure leaves original bytes intact and exportable; import is backed up and idempotent
+  ---
+  duration_ms: 34.214
+  ...
+# Subtest: new Endless19 auto-emitter timer and compact codec resume with identical simulation state
+ok 37 - new Endless19 auto-emitter timer and compact codec resume with identical simulation state
+  ---
+  duration_ms: 285.0342
+  ...
+# Subtest: new personal record is isolated without overwriting the previous season or pending submission
+ok 38 - new personal record is isolated without overwriting the previous season or pending submission
+  ---
+  duration_ms: 11.5455
+  ...
+# (node:15696) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:15696) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Pichau/Documents/ChatGPT/Defender/DEFENDER%20V1.29/functions/api/endless/%5B%5Bpath%5D%5D.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\Pichau\\Documents\\ChatGPT\\Defender\\DEFENDER V1.29\\package.json.
+# Subtest: D1 handler with real SQLite: central best, kill-only ties, personal rank, duplicate and conflicting submissions
+ok 39 - D1 handler with real SQLite: central best, kill-only ties, personal rank, duplicate and conflicting submissions
+  ---
+  duration_ms: 92.9301
+  ...
+# Subtest: reject forged/invalid names, impossible kills, elapsed time, seasons, origin and identity; explicit absent DB
+ok 40 - reject forged/invalid names, impossible kills, elapsed time, seasons, origin and identity; explicit absent DB
+  ---
+  duration_ms: 24.2593
+  ...
+# Subtest: persistent IP rate limit on anonymous identities
+ok 41 - persistent IP rate limit on anonymous identities
+  ---
+  duration_ms: 16.8005
+  ...
+# Subtest: top 100 limit preserves a personal position outside top 100
+ok 42 - top 100 limit preserves a personal position outside top 100
+  ---
+  duration_ms: 27.4716
+  ...
+# Subtest: V1.18 records and issued tickets remain valid in archive; new V1.19 scores never overwrite them
+ok 43 - V1.18 records and issued tickets remain valid in archive; new V1.19 scores never overwrite them
+  ---
+  duration_ms: 13.8294
+  ...
+# Subtest: Todas as dez adaptações custam 1, compras únicas e histórico individual
+ok 44 - Todas as dez adaptações custam 1, compras únicas e histórico individual
+  ---
+  duration_ms: 31.6189
+  ...
+# Subtest: Resgate vermelho exclusivo conserva nutrientes, amarelas, equipamentos e campanha
+ok 45 - Resgate vermelho exclusivo conserva nutrientes, amarelas, equipamentos e campanha
+  ---
+  duration_ms: 16.3841
+  ...
+# Subtest: Saves V1.14: preços antigos preservados, compras novas 1, resgate exato e migração idempotente
+ok 46 - Saves V1.14: preços antigos preservados, compras novas 1, resgate exato e migração idempotente
+  ---
+  duration_ms: 59.4878
+  ...
+# Subtest: Colisões reais: Oxidação 25/50, gelo 3 s e Febre empurra 1+2 por nível
+ok 47 - Colisões reais: Oxidação 25/50, gelo 3 s e Febre empurra 1+2 por nível
+  ---
+  duration_ms: 33.0731
+  ...
+# Subtest: Automáticos executam as habilidades reais, térmico e estrela têm relógios independentes
+ok 48 - Automáticos executam as habilidades reais, térmico e estrela têm relógios independentes
+  ---
+  duration_ms: 16.1893
+  ...
+# Subtest: Fórmulas legadas V1.18 das habilidades em todos os níveis e velocidade inicial 2/s
+ok 49 - Fórmulas legadas V1.18 das habilidades em todos os níveis e velocidade inicial 2/s
+  ---
+  duration_ms: 10.5631
+  ...
+# Subtest: Críticos: +1% e 200→210→220→230, chance limitada a 100%
+ok 50 - Críticos: +1% e 200→210→220→230, chance limitada a 100%
+  ---
+  duration_ms: 9.9106
+  ...
+# Subtest: Cinco emissores: custos e fatores efetivos; IgM dobra o total após os talentos
+ok 51 - Cinco emissores: custos e fatores efetivos; IgM dobra o total após os talentos
+  ---
+  duration_ms: 18.6317
+  ...
+# Subtest: Invasores usam inteiros reais e multiplicadores Hard após arredondamento
+ok 52 - Invasores usam inteiros reais e multiplicadores Hard após arredondamento
+  ---
+  duration_ms: 8.7767
+  ...
+# Subtest: Estrelas: bloqueio, 10 compras únicas, custo total 10, saldo e resgate exatos
+ok 53 - Estrelas: bloqueio, 10 compras únicas, custo total 10, saldo e resgate exatos
+  ---
+  duration_ms: 16.0698
+  ...
+# Subtest: Primeira vitória Difícil real libera a tela e uma estrela; repetição não duplica
+ok 54 - Primeira vitória Difícil real libera a tela e uma estrela; repetição não duplica
+  ---
+  duration_ms: 16.8551
+  ...
+# Subtest: Três resfriamentos reduzem em 20%; recarga manual independente dos automáticos
+ok 55 - Três resfriamentos reduzem em 20%; recarga manual independente dos automáticos
+  ---
+  duration_ms: 11.9604
+  ...
+# Subtest: Poça ácida: faixa de 15 px, 10 dano/s, respeita imunidade a habilidades
+ok 56 - Poça ácida: faixa de 15 px, 10 dano/s, respeita imunidade a habilidades
+  ---
+  duration_ms: 11.452
+  ...
+# Subtest: Regenerações por abate: congelado +1, Febre +5, limite máximo e sem cura por simples hit
+ok 57 - Regenerações por abate: congelado +1, Febre +5, limite máximo e sem cura por simples hit
+  ---
+  duration_ms: 36.5092
+  ...
+# Subtest: Resíduo Oxidante: 5 dano/s por 3 s e desaparece; cada explosão deixa poça
+ok 58 - Resíduo Oxidante: 5 dano/s por 3 s e desaparece; cada explosão deixa poça
+  ---
+  duration_ms: 12.7484
+  ...
+# Subtest: Automáticos: pontos aleatórios válidos, intervalos 20/20/30, pausa e RNG persistidos
+ok 59 - Automáticos: pontos aleatórios válidos, intervalos 20/20/30, pausa e RNG persistidos
+  ---
+  duration_ms: 19.1564
+  ...
+# Subtest: Save novo, export/import, backup, rollback de escrita e rejeição de adulteração
+ok 60 - Save novo, export/import, backup, rollback de escrita e rejeição de adulteração
+  ---
+  duration_ms: 17.8642
+  ...
+# Subtest: Migra V1.11 e V1.9: preserva saldo, compras, batalha, RNG e fórmulas antigas
+ok 61 - Migra V1.11 e V1.9: preserva saldo, compras, batalha, RNG e fórmulas antigas
+  ---
+  duration_ms: 234.6126
+  ...
+# Subtest: Migração sem espaço preserva os bytes originais, exportáveis; import legado mantém preço pago
+ok 62 - Migração sem espaço preserva os bytes originais, exportáveis; import legado mantém preço pago
+  ---
+  duration_ms: 27.1697
+  ...
+# Subtest: Snapshot novo: poças, temporizadores, cooldown e continuação determinística
+ok 63 - Snapshot novo: poças, temporizadores, cooldown e continuação determinística
+  ---
+  duration_ms: 21.1343
+  ...
+# Subtest: Pacote oficial: 20 artes copiadas sem alteração de bytes e ligadas ao runtime
+ok 64 - Pacote oficial: 20 artes copiadas sem alteração de bytes e ligadas ao runtime
+  ---
+  duration_ms: 83.4016
+  ...
+# Subtest: V1.29 approved files match baseline; remaining mechanics and assets preserved
+ok 65 - V1.29 approved files match baseline; remaining mechanics and assets preserved
+  ---
+  duration_ms: 146.645
+  ...
+# Subtest: local licensed manifest has real files, decoded frame geometry, hashes and MP3 alternatives
+ok 66 - local licensed manifest has real files, decoded frame geometry, hashes and MP3 alternatives
+  ---
+  duration_ms: 18.199
+  ...
+# Subtest: runtime uses sampled audio and V1.20 visual adapters, no external presentation dependency
+ok 67 - runtime uses sampled audio and V1.20 visual adapters, no external presentation dependency
+  ---
+  duration_ms: 0.8886
+  ...
+# Subtest: Hard common enemies grant 5 nutrients without boss events; actual first boss award remains unique
+ok 68 - Hard common enemies grant 5 nutrients without boss events; actual first boss award remains unique
+  ---
+  duration_ms: 34.351
+  ...
+# Subtest: An offline personal best does not block a lower validated score from publication
+ok 69 - An offline personal best does not block a lower validated score from publication
+  ---
+  duration_ms: 12.1836
+  ...
+# (node:12936) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/Pichau/Documents/ChatGPT/Defender/DEFENDER%20V1.29/functions/api/endless/%5B%5Bpath%5D%5D.js is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to C:\\Users\\Pichau\\Documents\\ChatGPT\\Defender\\DEFENDER V1.29\\package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: CORS allows local file and loopback clients, rejects foreign websites, includes errors
+ok 70 - CORS allows local file and loopback clients, rejects foreign websites, includes errors
+  ---
+  duration_ms: 45.4658
+  ...
+# Subtest: V1.29 authorized changes only; other simulation, economy, ranking and art stay identical
+ok 71 - V1.29 authorized changes only; other simulation, economy, ranking and art stay identical
+  ---
+  duration_ms: 23.7476
+  ...
+# Subtest: PWA references existing original-identity icons and has no service-worker cache
+ok 72 - PWA references existing original-identity icons and has no service-worker cache
+  ---
+  duration_ms: 1.2339
+  ...
+# 11000 target calculation ms: 31.201099999999997
+# Subtest: Mobile skills choose largest cluster for both manual area skills, keep cooldown and immunity rules
+ok 73 - Mobile skills choose largest cluster for both manual area skills, keep cooldown and immunity rules
+  ---
+  duration_ms: 36.5876
+  ...
+# Subtest: Large horde targeting is bounded and does not consume RNG or mutate enemies
+ok 74 - Large horde targeting is bounded and does not consume RNG or mutate enemies
+  ---
+  duration_ms: 53.9318
+  ...
+# Subtest: Enemy growth is exactly 15 percent in mobile presentation only
+ok 75 - Enemy growth is exactly 15 percent in mobile presentation only
+  ---
+  duration_ms: 11.0059
+  ...
+# Subtest: Only the explicit 14 authorized runtime files differ; all other assets, backend and mechanics match V1.27
+ok 76 - Only the explicit 14 authorized runtime files differ; all other assets, backend and mechanics match V1.27
+  ---
+  duration_ms: 173.9868
+  ...
+# Subtest: Actual spell totals at every requested boundary, and next-level increments
+ok 77 - Actual spell totals at every requested boundary, and next-level increments
+  ---
+  duration_ms: 24.3383
+  ...
+# Subtest: Propagation buys all 20 levels at one star each, persists, and refunds exactly paid costs
+ok 78 - Propagation buys all 20 levels at one star each, persists, and refunds exactly paid costs
+  ---
+  duration_ms: 23.6338
+  ...
+# Subtest: V1.27 fixture keeps every level, ledger, reward, resource and manual mute without a migration
+ok 79 - V1.27 fixture keeps every level, ledger, reward, resource and manual mute without a migration
+  ---
+  duration_ms: 10.5912
+  ...
+# Subtest: Unmentioned effects and nominal equipment rewards retain their original values
+ok 80 - Unmentioned effects and nominal equipment rewards retain their original values
+  ---
+  duration_ms: 8.0041
+  ...
+# Subtest: Explicit old battle rules retain the pre-update curves
+ok 81 - Explicit old battle rules retain the pre-update curves
+  ---
+  duration_ms: 26.0001
+  ...
+# Subtest: A real paused V1.27 battle loads, resumes, casts and saves with the same ledger
+ok 82 - A real paused V1.27 battle loads, resumes, casts and saves with the same ledger
+  ---
+  duration_ms: 17.5171
+  ...
+# Subtest: Audio default, explicit mute and volume survive load; autoplay waits for trusted input
+ok 83 - Audio default, explicit mute and volume survive load; autoplay waits for trusted input
+  ---
+  duration_ms: 9.6293
+  ...
+# Subtest: New enemies use confirmed common-enemy reference and existing severe multipliers
+ok 84 - New enemies use confirmed common-enemy reference and existing severe multipliers
+  ---
+  duration_ms: 25.0599
+  ...
+# Subtest: New waves preserve totals and bosses, only introduce new enemies at chosen thresholds
+ok 85 - New waves preserve totals and bosses, only introduce new enemies at chosen thresholds
+  ---
+  duration_ms: 740.9682
+  ...
+# Subtest: Cyst ignores damage, freeze and displacement from all three real casts but takes antibody damage
+ok 86 - Cyst ignores damage, freeze and displacement from all three real casts but takes antibody damage
+  ---
+  duration_ms: 10.7067
+  ...
+# Subtest: Both boss types receive exactly half freeze inside and outside propagated area
+ok 87 - Both boss types receive exactly half freeze inside and outside propagated area
+  ---
+  duration_ms: 17.8711
+  ...
+# Subtest: V1.28 paused save retains exact old wave, while new campaign saves use wave 4 and reload
+ok 88 - V1.28 paused save retains exact old wave, while new campaign saves use wave 4 and reload
+  ---
+  duration_ms: 43.0358
+  ...
+1..88
+# tests 88
+# suites 0
+# pass 88
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1760.237

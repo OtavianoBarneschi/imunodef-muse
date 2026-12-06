@@ -1,0 +1,126 @@
+{
+  "method": "Actual Chromium, 120 s continuous 11000-enemy renderer fixture. Headless on this PC. No logical update: isolates cosmetic renderer/audio memory and sprite continuity; separate exact-engine and long engine stress checks cover simulation.",
+  "errors": [],
+  "soak": {
+    "samples": [
+      {
+        "seconds": 10.03460000000149,
+        "heapMB": 4.352869987487793,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 3,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 20.04490000000149,
+        "heapMB": 4.365416526794434,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 0,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 30.069200000001487,
+        "heapMB": 4.373553276062012,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 3,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 40.107500000001494,
+        "heapMB": 4.378790855407715,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 50.124800000001486,
+        "heapMB": 4.406939506530762,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 1,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 60.14210000000149,
+        "heapMB": 4.426840782165527,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 70.15950000000149,
+        "heapMB": 4.426905632019043,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 80.16990000000149,
+        "heapMB": 4.42862606048584,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 0,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 90.20110000000149,
+        "heapMB": 4.429064750671387,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 100.20450000000149,
+        "heapMB": 4.429106712341309,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      },
+      {
+        "seconds": 110.21490000000149,
+        "heapMB": 4.429160118103027,
+        "living": 11000,
+        "atlasLoaded": 7,
+        "voices": 2,
+        "buffers": 19,
+        "pending": 0,
+        "canvases": 1
+      }
+    ],
+    "seconds": 120.0237000000015,
+    "frames": 2951,
+    "fps": 24.586810771538982,
+    "peakVoices": 3,
+    "voicesAfterMute": 0,
+    "bufferCount": 19,
+    "failed": []
+  },
+  "touchLandscapeCombat": true
+}

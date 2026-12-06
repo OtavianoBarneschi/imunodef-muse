@@ -1,0 +1,12 @@
+{
+  "changes": [
+    "jogo/src/assets.js",
+    "jogo/src/campaign.js",
+    "jogo/src/interface123.js",
+    "jogo/assets/cenarios/intestino.webp",
+    "jogo/assets/cenarios/mapa_campanha_base.webp",
+    "jogo/assets/cenarios/pele_ferida.webp",
+    "jogo/assets/cenarios/pulmoes.webp"
+  ],
+  "campaignNamesOnly": true
+}

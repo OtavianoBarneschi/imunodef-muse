@@ -1,0 +1,12 @@
+chromium 1366 PASS
+chromium 844 PASS
+chromium 568 PASS
+chromium 1024 PASS
+webkit 1366 PASS
+webkit 844 PASS
+webkit 568 PASS
+webkit 1024 PASS
+firefox 1366 PASS
+firefox 844 PASS
+firefox 568 PASS
+firefox 1024 PASS

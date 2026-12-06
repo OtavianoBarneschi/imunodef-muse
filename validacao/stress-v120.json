@@ -1,0 +1,144 @@
+{
+  "method": "60 simulated seconds per emitter using actual engine, 50 ms steps, exact snapshot/reload checkpoints. Wall invulnerable only in QA. V1.20 preserves the V1.19 engine. This is not an FPS measurement.",
+  "rows": [
+    {
+      "bow": "basic",
+      "simulatedSeconds": 59.99999999999873,
+      "spawned": 4681,
+      "living": 4674,
+      "kills": 7,
+      "autoEvents": [],
+      "wallMs": 3038.8217,
+      "saveBytes": 153028,
+      "heapMB": 49.12596130371094
+    },
+    {
+      "bow": "power",
+      "simulatedSeconds": 59.99999999999873,
+      "spawned": 4681,
+      "living": 4676,
+      "kills": 5,
+      "autoEvents": [],
+      "wallMs": 3103.758,
+      "saveBytes": 192407,
+      "heapMB": 35.49883270263672
+    },
+    {
+      "bow": "hurricane",
+      "simulatedSeconds": 59.99999999999873,
+      "spawned": 4681,
+      "living": 4400,
+      "kills": 281,
+      "autoEvents": [
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 10.000000000000007
+        },
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 20.00000000000015
+        },
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 30.00000000000029
+        },
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 39.999999999999865
+        },
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 49.9999999999993
+        },
+        {
+          "type": "autoSpell",
+          "key": "fire",
+          "time": 59.99999999999873
+        }
+      ],
+      "wallMs": 3014.927100000001,
+      "saveBytes": 168817,
+      "heapMB": 31.259010314941406
+    },
+    {
+      "bow": "phantom",
+      "simulatedSeconds": 59.99999999999873,
+      "spawned": 4681,
+      "living": 4674,
+      "kills": 7,
+      "autoEvents": [
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 10.000000000000007
+        },
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 20.00000000000015
+        },
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 30.00000000000029
+        },
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 39.999999999999865
+        },
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 49.9999999999993
+        },
+        {
+          "type": "autoSpell",
+          "key": "ice",
+          "time": 59.99999999999873
+        }
+      ],
+      "wallMs": 3109.979300000001,
+      "saveBytes": 182796,
+      "heapMB": 49.21965789794922
+    },
+    {
+      "bow": "thermal",
+      "simulatedSeconds": 59.99999999999873,
+      "spawned": 4681,
+      "living": 4670,
+      "kills": 11,
+      "autoEvents": [
+        {
+          "type": "autoFever",
+          "key": "lightning",
+          "time": 15.000000000000078
+        },
+        {
+          "type": "autoFever",
+          "key": "lightning",
+          "time": 30.00000000000029
+        },
+        {
+          "type": "autoFever",
+          "key": "lightning",
+          "time": 44.99999999999958
+        },
+        {
+          "type": "autoFever",
+          "key": "lightning",
+          "time": 59.99999999999873
+        }
+      ],
+      "wallMs": 3048.1846000000005,
+      "saveBytes": 200969,
+      "heapMB": 30.618927001953125
+    }
+  ],
+  "passed": true
+}

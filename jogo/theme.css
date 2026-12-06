@@ -1,0 +1,64 @@
+/* IMUnoDEF V1.7: supplied WebP illustrations, procedural fallback preserved. */
+body { background: #071823; color: #d8eaf0; font-family: "Segoe UI", sans-serif; }
+.campaign-screen, .talent-sanctum, .modal {
+  background: radial-gradient(ellipse at 20% 10%, #1e3d50, transparent 60%), #0a1c2a;
+}
+.cell-symbol { display: inline-block; width: 48px; height: 48px; border: 3px solid #6ed2d8; border-radius: 46% 54% 55% 45%; background: radial-gradient(ellipse at 45% 45%, #b39ae5 0 24%, #396f8c 26% 55%, #1e455e 58%); box-shadow: 0 0 22px #62cad344; }
+.tree-core .cell-symbol { width: 54px; height: 58px; }
+.tree-core span:not(.cell-symbol) { color: #b9e8ec; font-family: "Segoe UI", sans-serif; }
+.detail-empty .cell-symbol { opacity: .7; }
+.tissue-map { position: absolute; inset: 0; background: #142339; }
+.tissue { position: absolute; width: 50%; height: 50%; padding: 4%; text-transform: uppercase; font-size: 1.1cqw; letter-spacing: .16em; color: #ffecf0b0; background-size: 55px 45px; }
+.gut { left: 0; top: 50%; background-image: radial-gradient(ellipse, #d2909755 20%, transparent 65%); background-color: #593445; }
+.lung { left: 0; top: 0; background-image: radial-gradient(circle, #bbade744 35%, transparent 39%); background-color: #343650; }
+.skin { left: 50%; top: 50%; background-image: radial-gradient(ellipse, #f2bfa355 25%, transparent 60%); background-color: #65453f; }
+.blood { left: 50%; top: 0; background-image: radial-gradient(ellipse, #e56c8355 20%, transparent 60%); background-color: #55233a; }
+.map-board, #arena { border-color: #438899; outline-color: #102b3a; }
+.region-tabs button.active { background: #2b627555; border-bottom-color: #83d8df; color: #d1f8ff; }
+.campaign-header h2, .campaign-detail h3, .talent-header h2, .detail-title h3 { color: #e3f4f6; font-family: "Segoe UI", sans-serif; }
+.eyebrow, .talent-header .eyebrow, .tree-caption { color: #9bc5d2; }
+.primary, .talent-confirm { background: linear-gradient(#8cdae1,#5eaabb); color: #092635; }
+.talent-node .node-name { font-family: "Segoe UI", sans-serif; width: 120px; line-height: 1.15; }
+.talent-node.ice .node-name { width: 110px; }
+.spell { width: 8.5cqw; min-width: 58px; }
+.spell b { font-size: max(8px,.72cqw); letter-spacing: 0; }
+.spell small { font-size: max(8px,.7cqw); }
+.spell.lightning { --branch: #ff9baf; }
+.bow-drawing { font-size: 0; position: relative; }
+.bow-drawing::after { content: "Y"; color: var(--bow); font: bold 56px "Segoe UI", sans-serif; }
+.bow-card h3, .bow-card p, .bow-spec { overflow-wrap: anywhere; }
+.hud .currency .coin::after { content: ""; }
+.campaign-detail dl > div { flex-wrap: wrap; }
+
+.campaign-screen, .talent-sanctum, .modal {
+  background-image: linear-gradient(#071823b8,#071823ec), var(--menu-art,none);
+  background-size: cover; background-position: center;
+}
+.tissue-map { background-image: linear-gradient(#0a10281a,#0a102833),var(--map-art,none); background-size:cover; background-position:center; }
+.tissue-map:has(~ .map-path) .tissue { background:none; color:transparent; }
+.map-path path { stroke:#fff1b7; stroke-width:.6; filter:drop-shadow(0 1px 2px #071823); }
+.stage-node { box-shadow:0 2px 8px #000c; }
+.asset-wrap { display:inline-block; position:relative; vertical-align:middle; }
+.asset-wrap img { width:100%; height:100%; object-fit:contain; position:absolute; inset:0; }
+.asset-fallback { display:flex; height:100%; align-items:center; justify-content:center; }
+.asset-ready > .asset-fallback { visibility:hidden; }
+.brand-art { width:19cqw; height:5.43cqw; min-width:128px; min-height:37px; max-width:260px; max-height:75px; filter:drop-shadow(0 2px 4px #000); font-weight:bold; color:#fff5dc; }
+.campaign-header h2 { font-size:1.6cqw; margin:.2cqw 0; }
+.campaign-header > div:first-child { display:flex; align-items:center; gap:1.5cqw; }
+.campaign-header, .region-tabs, .campaign-footer { flex-shrink:0; }
+.campaign-body { flex:1 0 auto; min-height:auto; }
+.brand-art { width:15cqw; height:4.29cqw; min-height:0; }
+.bow-drawing { height:11cqw; display:flex; justify-content:center; align-items:center; }
+.bow-drawing::after { display:none; }
+.emitter-art { width:100%; height:100%; font-size:14px; }
+.arsenal-content .bow-drawing { clip-path:none; background:radial-gradient(ellipse,#244c5266,transparent 70%); width:100%; }
+.arsenal-content .emitter-art { width:80%; height:90%; }
+.spell-icon { display:grid; place-items:center; }
+.spell-art { display:block; }
+.asset-talent { width:100%; height:100%; filter:drop-shadow(0 1px 3px #001a); }
+.asset-talent .asset-fallback { font:8px 'Segoe UI'; color:#d8eaf0; text-align:center; }
+.spell-art { width:100%; height:100%; }
+.spell-icon { display:inline-block; width:3cqw; height:3cqw; min-width:22px; min-height:22px; }
+.integrity-art { width:20px; height:14px; margin-right:4px; }
+.detail-title .asset-talent { width:48px; height:48px; flex-shrink:0; }
+@media(max-width:900px) { .brand-art { min-width:100px; min-height:29px; } .campaign-header h2 { font-size:1.65cqw; } .integrity-art { width:14px; height:10px; margin-right:2px; } }

@@ -1,0 +1,30 @@
+{
+  "jogo/index.html": {
+    "before": "753e14a29e15506be8d133a82d9b1fd033516336f42bc5111eb15e16ed85c6cf",
+    "after": "1fe8a479b3107aa172d1318fe1b1fd536316a7ff88fc30a14037c4d3a4fd3fb7"
+  },
+  "jogo/src/combat.js": {
+    "before": "cd50afa080ebd620507006e894e3222a637ced84c5694125b989068c5bf53a4d",
+    "after": "b0b8df9f2829e5e538df804ab331225d4900bd017e4d3e9527f0b5051e8e3891"
+  },
+  "jogo/src/interface133.js": {
+    "before": "5dfa58080ab3f4ca8686df3c5d38c2eb19ac613b8e12acc87353cbd0a7fd047c",
+    "after": "eaf7c7797e0b6c59315f15773a46b883d75cf662e1dec1621aa1bdc6caf2db61"
+  },
+  "jogo/src/rules131.js": {
+    "before": "e3c9aabfafd17a0ab11666969c1f429350982ae8f999893e171f8b978a42a517",
+    "after": "3b6655eb591f6686468d08a02dd50d6af591662e22e3a672b51450e3fbf9312c"
+  },
+  "jogo/src/rules135.js": {
+    "before": null,
+    "after": "831072a76cac0b78fc572cc98e8026b7113d5301cd8009c6ca7b25da9d59b195"
+  },
+  "jogo/src/ui.js": {
+    "before": "98b4fb15b164d06cb077cd439709c7f26b21602ac3e6a2a3a643c5fc404fd731",
+    "after": "0139a5538085d7be491ff4ba411eaca4581d7db3e6621a52ea717f7563b1813f"
+  },
+  "jogo/src/validation131.js": {
+    "before": "795e45a75de644ebc1b2389272a78c52e6e595f4eb5482692f8a297e274003b2",
+    "after": "d0c561cdc2dbf4ec26b2d4c17addd9840abbe8be221801a75f6276fb099a84df"
+  }
+}

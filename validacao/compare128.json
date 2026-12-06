@@ -1,0 +1,566 @@
+[
+  {
+    "mobile": false,
+    "width": 1366,
+    "before": {
+      "navHeight": 60,
+      "buttons": [
+        {
+          "width": 81.21875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 116.84375,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 114.1875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 110.8125,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 60,
+      "buttons": [
+        {
+          "width": 81.21875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 116.84375,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 114.1875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 110.8125,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    }
+  },
+  {
+    "mobile": false,
+    "width": 1920,
+    "before": {
+      "navHeight": 60,
+      "buttons": [
+        {
+          "width": 81.21875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 116.84375,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 114.1875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 110.8125,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 60,
+      "buttons": [
+        {
+          "width": 81.21875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 116.84375,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 114.1875,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 110.8125,
+          "height": 44,
+          "font": "16px",
+          "padding": "8px 24px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    }
+  },
+  {
+    "mobile": true,
+    "width": 320,
+    "before": {
+      "navHeight": 48,
+      "buttons": [
+        {
+          "width": 71.5,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 71.5,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 71.5,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 71.5,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 44,
+      "buttons": [
+        {
+          "width": 74,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(46, 41, 24)",
+          "plaque": 32
+        },
+        {
+          "width": 74,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 74,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 74,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        }
+      ]
+    }
+  },
+  {
+    "mobile": true,
+    "width": 375,
+    "before": {
+      "navHeight": 48,
+      "buttons": [
+        {
+          "width": 85.25,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 85.25,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 85.25,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 85.25,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 44,
+      "buttons": [
+        {
+          "width": 87.75,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(46, 41, 24)",
+          "plaque": 32
+        },
+        {
+          "width": 87.75,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 87.75,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 87.75,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        }
+      ]
+    }
+  },
+  {
+    "mobile": true,
+    "width": 390,
+    "before": {
+      "navHeight": 48,
+      "buttons": [
+        {
+          "width": 89,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 89,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 89,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 89,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 44,
+      "buttons": [
+        {
+          "width": 91.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(46, 41, 24)",
+          "plaque": 32
+        },
+        {
+          "width": 91.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 91.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 91.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        }
+      ]
+    }
+  },
+  {
+    "mobile": true,
+    "width": 430,
+    "before": {
+      "navHeight": 48,
+      "buttons": [
+        {
+          "width": 99,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(227, 182, 93)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 99,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 99,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        },
+        {
+          "width": 99,
+          "height": 44,
+          "font": "11px",
+          "padding": "3px",
+          "background": "rgb(23, 74, 80)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(115, 192, 180)",
+          "plaque": 44
+        }
+      ]
+    },
+    "after": {
+      "navHeight": 44,
+      "buttons": [
+        {
+          "width": 101.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(46, 41, 24)",
+          "border": "rgb(46, 41, 24)",
+          "plaque": 32
+        },
+        {
+          "width": 101.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 101.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        },
+        {
+          "width": 101.5,
+          "height": 44,
+          "font": "10px",
+          "padding": "2px 5px",
+          "background": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 240, 203)",
+          "border": "rgb(255, 240, 203)",
+          "plaque": 32
+        }
+      ]
+    }
+  }
+]

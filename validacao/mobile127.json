@@ -1,0 +1,486 @@
+{
+  "errors": [],
+  "rows": [
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "mode": "normal",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": true,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "mode": "hard",
+      "victory": false,
+      "noScroll": true
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "mode": "endless",
+      "victory": false,
+      "noScroll": true
+    }
+  ],
+  "physicalDevices": false
+}

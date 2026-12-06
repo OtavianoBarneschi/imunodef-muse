@@ -1,0 +1,76 @@
+{
+  "url": "https://imunodef.pages.dev/",
+  "observedAt": "2026-11-04T02:03:57.977Z",
+  "files": [
+    {
+      "file": "jogo/index.html",
+      "status": 200,
+      "sha": "a80aab0c98d98df5cf2b9077529042ad210a17ec8c39e1f09e9360e7090be341"
+    },
+    {
+      "file": "jogo/src/audio120.js",
+      "status": 200,
+      "sha": "6b7c8cf208c43c1e51cd1509daaf5d36b8415b715aff96d223e7ba841b8716f9"
+    },
+    {
+      "file": "jogo/src/campaign.js",
+      "status": 200,
+      "sha": "eaab4875c96e3216ef0bdcdcb5e1ad9fa924d991f344b129b8d828ac878c51a7"
+    },
+    {
+      "file": "jogo/src/interface118.js",
+      "status": 200,
+      "sha": "9532748a53ee55c34385e9a53ac6e43834d4b32f78b4c9dd172cad8f99d0104e"
+    },
+    {
+      "file": "jogo/src/main.js",
+      "status": 200,
+      "sha": "0d4c7a4579a222b8a2217925833661f60ace9734b73df4966e84da70f230dee3"
+    },
+    {
+      "file": "jogo/src/mobile127.js",
+      "status": 200,
+      "sha": "8e5f42136746017f77bd46eee3e84e4668d9b94b5c0e9312f7a00374cabc7369"
+    },
+    {
+      "file": "jogo/src/progression118.js",
+      "status": 200,
+      "sha": "75fd6813b82d3f711335db2e3f59857a070575f227972c24f5c7961155786870"
+    },
+    {
+      "file": "jogo/src/progression119.js",
+      "status": 200,
+      "sha": "e1b66fd76e4f3af3c0a6e94a98327e064190a9bd8574bdea82765ffb8b3cbfd8"
+    },
+    {
+      "file": "jogo/src/red-stars.js",
+      "status": 200,
+      "sha": "bca6fb869e5e681ee0a501497b02589890f94e40fca26274d3b4796aa436ee07"
+    },
+    {
+      "file": "jogo/src/redesign.js",
+      "status": 200,
+      "sha": "1729adef8a14725d85aa5c0a119ba1f9c18a11cd09166f9c7552f6aacad94afe"
+    },
+    {
+      "file": "jogo/src/save.js",
+      "status": 200,
+      "sha": "73f60e0d188e56818600a18ae7f786ce00524f66eacf6999e2c41c4ddf55e6a9"
+    },
+    {
+      "file": "jogo/src/talents-ui.js",
+      "status": 200,
+      "sha": "43b7d583a9b7dce2e8d24ac31891e1da2ad070ed4a546a07244b7c3ea64c7884"
+    },
+    {
+      "file": "jogo/src/ui.js",
+      "status": 200,
+      "sha": "796fadad689ee2469567da524ef058fedae0ee360304938b8c8c3891d224fc77"
+    },
+    {
+      "file": "jogo/v128.css",
+      "status": 200,
+      "sha": "680fb6e14ceecf3cc63d24ac7463cea74a1c5779d13cdf82d83266acf15e0358"
+    }
+  ]
+}

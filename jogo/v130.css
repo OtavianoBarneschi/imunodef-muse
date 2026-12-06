@@ -1,0 +1,9 @@
+/* Each flex child owns a bounded scrolling area; cards never shrink offscreen. */
+.mobile126 #screen.lab-red122 .red-summary{flex:none;min-height:44px;margin:0;padding:6px 12px;flex-wrap:wrap}
+.mobile126 #screen.lab-red122 .red-grid{flex:1 1 0!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;align-content:start;grid-auto-rows:max-content;box-sizing:border-box;padding:12px 12px calc(18px + env(safe-area-inset-bottom))!important;touch-action:pan-y;overscroll-behavior:contain;scroll-padding:12px}
+.mobile126 #screen.lab-red122 .red-card{display:grid!important;flex:none;min-height:145px;box-sizing:border-box;grid-template-columns:54px minmax(0,1fr);align-items:start}
+.mobile126 #screen.lab-red122 .red-card h2{font-size:16px;overflow-wrap:anywhere}
+.mobile126 #screen.lab-red122 .red-card button{min-height:44px;grid-column:1/-1}
+.mobile126 #screen.lab-red122 .red-card .red-upgrade-art{width:54px;height:54px}
+@media(max-width:600px){.mobile126 #screen.lab-red122 .red-grid{grid-template-columns:minmax(0,1fr)!important}}
+.mobile126 #overlay .mobile-result127 .result-body127{overflow-y:auto!important;justify-content:flex-start!important;padding-top:16px!important;padding-bottom:calc(16px + env(safe-area-inset-bottom))!important}

@@ -1,0 +1,54 @@
+[
+  {
+    "source": "pele-v2.png",
+    "crop": [
+      7,
+      6,
+      1175,
+      627
+    ],
+    "file": "jogo/assets/cenarios/pele_ferida.webp",
+    "width": 1168,
+    "height": 621,
+    "sha256": "a8dc58d704f5a0bb3356e90a2da50111151968d142b17be5c4d17ab662845f22"
+  },
+  {
+    "source": "intestino-v2.png",
+    "crop": [
+      7,
+      6,
+      1175,
+      627
+    ],
+    "file": "jogo/assets/cenarios/intestino.webp",
+    "width": 1168,
+    "height": 621,
+    "sha256": "60efa700dda20567b90cb16aa97de8f21ada334f220f2399be0636569fad188a"
+  },
+  {
+    "source": "pulmoes-v1.png",
+    "crop": [
+      7,
+      6,
+      1175,
+      627
+    ],
+    "file": "jogo/assets/cenarios/pulmoes.webp",
+    "width": 1168,
+    "height": 621,
+    "sha256": "7d74f8b4dc4bbf619f56618ffb996f92d6e83b1f9d7991c0fcf4da26be793933"
+  },
+  {
+    "source": "coracao-v2.png",
+    "crop": [
+      7,
+      6,
+      1175,
+      627
+    ],
+    "file": "jogo/assets/cenarios/coracao.webp",
+    "width": 1168,
+    "height": 621,
+    "sha256": "f55fcb01fd908197c94431252b10e5c22ec9179de975c03519d961e56929c6c3"
+  }
+]

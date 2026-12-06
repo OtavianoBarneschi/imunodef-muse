@@ -1,0 +1,21 @@
+/* V1.8 progression, using the V1.7 illustration system and responsive arena. */
+.yellow-star{color:#f6cf67}.red-star{color:#ff7a8b}.shop-wallet{display:flex;gap:1.2cqw;flex-wrap:wrap;align-items:center}
+.stage-rating{position:absolute;top:calc(100% + 1px);left:50%;transform:translateX(-50%);font:700 max(8px,.7cqw) 'Segoe UI';font-style:normal;letter-spacing:-1px;color:#f9d571;white-space:nowrap;text-shadow:0 1px 3px #000,1px 0 2px #000}
+.stage-node.hard-complete{border-color:#ff7b8d}.stage-best{font-size:1.3cqw;letter-spacing:.2em}.mode-switch,.batch-switch,.shop-tabs{display:flex;gap:6px}
+.mode-switch button,.batch-switch button,.shop-tabs button{padding:7px 12px;background:#122b39;border:1px solid #52849266;color:#c1dbe5;cursor:pointer}
+.mode-switch button.active,.batch-switch button.active,.shop-tabs button.active{background:#32677a;color:#fff;border-color:#85d7dd}.mode-switch button:disabled{opacity:.35;cursor:default}
+.campaign-detail .mode-switch button{font-size:max(10px,.8cqw);padding:.4cqw .8cqw}.hard-status{font-size:max(9px,.7cqw);margin:.4cqw 0}.campaign-detail .fine{font-size:max(9px,.72cqw)}
+.progression-shop{display:flex;flex-direction:column;gap:12px;min-height:0}.progression-shop .talent-header{flex-shrink:0}.shop-tabs{flex-wrap:wrap;flex-shrink:0}.shop-tabs button{font-size:13px}
+.shop-content{overflow:auto;min-height:0;flex:1;padding:0 2px 16px}.shop-summary{display:flex;align-items:center;gap:20px;flex-wrap:wrap;font-size:13px;margin:4px 0 12px}.shop-summary p{margin:0}
+.upgrade-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;align-items:stretch}.upgrade-card{background:linear-gradient(135deg,#183c4a88,#081c28cc);border:1px solid #6aa9b94a;padding:14px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.upgrade-title{display:flex;gap:10px;align-items:center;min-height:46px}.upgrade-title h3{font:600 15px 'Segoe UI';margin:0;color:#ecf6f9;overflow-wrap:anywhere}.upgrade-art{width:46px;height:46px;flex-shrink:0}.upgrade-symbol{width:46px;font-size:30px;text-align:center;color:#89d3dc}
+.upgrade-level{font-size:12px;color:#b2d4df}.upgrade-card p{font-size:12px;margin:0;line-height:1.4;overflow-wrap:anywhere}.upgrade-card .effect-next{color:#8ee4c7}.upgrade-price{color:#f2d49b;font-weight:600;word-break:break-word}.upgrade-card small{font-size:11px;color:#e9bb86}.upgrade-card button{margin-top:auto;padding:9px;background:#28576b;color:#e6fbff;border:1px solid #6da8ba;cursor:pointer}.upgrade-card button:disabled{opacity:.4;cursor:default}.upgrade-card.locked{background:#0b2231}
+.future-powers{text-align:center;margin:7vh auto;max-width:600px;line-height:1.7}.future-powers>span{font-size:64px}.result-rating{font-size:40px;letter-spacing:.2em}.result-modal p{line-height:1.5}.bars{width:100%}.vitals{max-width:26cqw}
+@media(max-width:900px){.upgrade-grid{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}.shop-tabs button{font-size:11px;padding:7px}.progression-shop .talent-header{gap:8px;flex-wrap:wrap}.progression-shop .talent-header h2{font-size:20px}.progression-shop .sanctum-nav{font-size:11px;padding:7px}.shop-wallet{font-size:12px}.campaign-detail dl{font-size:max(9px,.9cqw)}.campaign-detail .primary,.campaign-detail .secondary{padding:.7cqw;font-size:max(10px,1cqw)}.hard-status{font-size:9px}.stage-best{font-size:12px}}
+@media(max-height:500px){.progression-shop{gap:6px}.upgrade-title h3{font-size:13px}.upgrade-card{padding:10px}.shop-tabs button{padding:5px 8px}.shop-summary{margin:2px 0 8px}.campaign-screen{overflow:auto}.campaign-detail{padding:.7cqw}.campaign-detail h3{font-size:2.3cqw;margin:.3cqw 0}.campaign-detail dl{margin:.5cqw 0}.stage-rating{font-size:8px}.hard-status{margin:2px 0}}
+
+.progression-shop .upgrade-title > .upgrade-symbol{font:30px/1 "Segoe UI";color:#89d3dc;letter-spacing:0;flex-shrink:0}.progression-shop .upgrade-title{flex-wrap:nowrap;justify-content:flex-start}.progression-shop .upgrade-card{align-items:stretch;min-height:0}
+
+.progression-shop .upgrade-title h3{white-space:normal;overflow-wrap:anywhere;min-width:0}
+
+.star-art{width:1.2em;height:1.2em;vertical-align:middle}.hard-art{width:26px;height:26px}.stage-rating .star-art{width:9px;height:9px}

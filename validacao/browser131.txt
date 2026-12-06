@@ -1,0 +1,29 @@
+
+> imunodef@1.31.0 test:browser
+> node validacao/browser131.cjs
+
+chromium 568 320 PASS
+chromium 667 375 PASS
+chromium 800 360 PASS
+chromium 844 390 PASS
+chromium 932 430 PASS
+chromium 960 440 PASS
+chromium 1024 768 PASS
+chromium 1366 768 PASS
+firefox 568 320 PASS
+firefox 667 375 PASS
+firefox 800 360 PASS
+firefox 844 390 PASS
+firefox 932 430 PASS
+firefox 960 440 PASS
+firefox 1024 768 PASS
+firefox 1366 768 PASS
+webkit 568 320 PASS
+webkit 667 375 PASS
+webkit 800 360 PASS
+webkit 844 390 PASS
+webkit 932 430 PASS
+webkit 960 440 PASS
+webkit 1024 768 PASS
+webkit 1366 768 PASS
+Browser cases passed: 39

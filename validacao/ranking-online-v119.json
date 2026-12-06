@@ -1,0 +1,25 @@
+{
+  "url": "https://cc375814.imunodef.pages.dev",
+  "method": "Real Cloudflare Pages Functions and remote preview D1; synthetic API scores and isolated Chromium QA profiles. No test records in production.",
+  "checks": [
+    "real central identity/start/submit, duplicate, conflict, ties independent of survival time, invalid score/name/origin, rename",
+    "real UI ticket and actual engine kills submitted, server position confirmed, native share contract verified with QA stub and fallback card downloaded",
+    "second browser context reads same real ranking",
+    "offline error preserves local record"
+  ],
+  "captures": [
+    "ranking-1366x768",
+    "ranking-1920x1080",
+    "ranking-844x390",
+    "ranking-390x844",
+    "resultado-confirmado-1366x768",
+    "ranking-sem-conexao"
+  ],
+  "errors": [],
+  "archivePreserved": {
+    "balance": "endless18-1",
+    "records": 2,
+    "unchanged": true
+  },
+  "passed": true
+}

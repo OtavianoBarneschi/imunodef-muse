@@ -1,0 +1,2 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
+module.exports=options=>{const engine=require('./engine.cjs')(options);if(options?.source)return engine;engine.ctx.crypto=require('node:crypto').webcrypto;for(const f of ['progression118','endless-validator118','codec118'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../jogo/src/'+f+'.js'),'utf8'),engine.ctx);return engine;};

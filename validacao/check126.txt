@@ -1,0 +1,5 @@
+
+> imunodef@1.26.0 check
+> node scripts/check-static.cjs
+
+Site estático validado: 199 arquivos; HTML, scripts, estilos e logo locais.

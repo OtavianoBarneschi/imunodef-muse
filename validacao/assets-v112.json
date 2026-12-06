@@ -1,0 +1,102 @@
+[
+  {
+    "id": "febre_global",
+    "file": "v112/assets_principais/efeitos/febre_global.png",
+    "sha256": "e8054f3cfb00c555bc9ce32658fd9e72bcd898a4bcacd2938e8485dbfeaab878"
+  },
+  {
+    "id": "propagacao_rede",
+    "file": "v112/assets_principais/efeitos/propagacao_rede.png",
+    "sha256": "5ed6f8fc321875c8b568e861261541e7b634397502e67bd107b361c96801a8df"
+  },
+  {
+    "id": "emissor_termogenico",
+    "file": "v112/assets_principais/emissores/emissor_termogenico.png",
+    "sha256": "c4b4865efdfa77b9f9f0e8626988dd2070b3474b1d096be637e5689dcded586f"
+  },
+  {
+    "id": "febre_icone",
+    "file": "v112/assets_principais/habilidades/febre_icone.png",
+    "sha256": "d0575ef0b045c7325a3a5ea7558e23043fe4b2b2f39051be48c96cf61c800b1a"
+  },
+  {
+    "id": "febre_repulsao",
+    "file": "v112/assets_principais/habilidades/febre_repulsao.png",
+    "sha256": "5de4bcbc358382720050845210e53833c8c5f1a09ca9a375e0b4416e9b17c7cc"
+  },
+  {
+    "id": "propagacao_icone",
+    "file": "v112/assets_principais/habilidades/propagacao_icone.png",
+    "sha256": "6d55bf8aeccb586bfcf4f64662fb38f7b9b9757304d89be9937f10b0b21290c1"
+  },
+  {
+    "id": "nutrientes",
+    "file": "v112/assets_principais/interface/nutrientes.png",
+    "sha256": "c6b46da66fed0f04b6074f9b417b1a34c6e22d57f5f0302f98b6c8adc26c7992"
+  },
+  {
+    "id": "status_dano",
+    "file": "v112/assets_principais/interface/status_dano.png",
+    "sha256": "1c9d0c49d2d972bd6afc1243bb5f4016a8ee61a71c8ecb62326e5f9ebd98022a"
+  },
+  {
+    "id": "status_efeito_especial",
+    "file": "v112/assets_principais/interface/status_efeito_especial.png",
+    "sha256": "a057103ef8ea1b7e167bd3c543114e8e71781d99082ff46ac938c7475bbc8ed8"
+  },
+  {
+    "id": "status_velocidade",
+    "file": "v112/assets_principais/interface/status_velocidade.png",
+    "sha256": "dea6a206bc1382225c5f0ff49b6e427e95f68145b939a129d3bdf102de5ef672"
+  },
+  {
+    "id": "01_resfriamento_oxidativo",
+    "file": "v112/estrelas_vermelhas/01_resfriamento_oxidativo.png",
+    "sha256": "383b28e5599a9e39c1dbea4a23d92e25f973a5a8e665a7860633de4f9133dd6c"
+  },
+  {
+    "id": "02_resfriamento_neutrofilos",
+    "file": "v112/estrelas_vermelhas/02_resfriamento_neutrofilos.png",
+    "sha256": "5ed6f8fc321875c8b568e861261541e7b634397502e67bd107b361c96801a8df"
+  },
+  {
+    "id": "03_resfriamento_febril",
+    "file": "v112/estrelas_vermelhas/03_resfriamento_febril.png",
+    "sha256": "395d407137c2d420694b954566f674634abcd4c0dfbca70f60efbba08be311f6"
+  },
+  {
+    "id": "04_poca_acida",
+    "file": "v112/estrelas_vermelhas/04_poca_acida.png",
+    "sha256": "7d79021fba3d45bb6948f7903b93af1abd3f5f7be787bac551709d496e642bf2"
+  },
+  {
+    "id": "05_crioregeneracao",
+    "file": "v112/estrelas_vermelhas/05_crioregeneracao.png",
+    "sha256": "eeb3b4e3e1f65b0248438cfdcada09a7d5b22ab0c4c2a480d57a4c983b8cb07f"
+  },
+  {
+    "id": "06_termorregeneracao",
+    "file": "v112/estrelas_vermelhas/06_termorregeneracao.png",
+    "sha256": "6bcfd0b09df6ebad9a5cb681879b378fad3f4e6c066250e682754888f3e32ccb"
+  },
+  {
+    "id": "07_residuo_oxidante",
+    "file": "v112/estrelas_vermelhas/07_residuo_oxidante.png",
+    "sha256": "f6b1d2c8ca9126d5c073a7947faeba438329baa7557cc69a4243c3b28cfce052"
+  },
+  {
+    "id": "08_oxidacao_automatica",
+    "file": "v112/estrelas_vermelhas/08_oxidacao_automatica.png",
+    "sha256": "a47790bb931785f6ad12a9fc27ad56d7f1d9b1a611494d29de99f8f7c3cef085"
+  },
+  {
+    "id": "09_neutrofilos_automaticos",
+    "file": "v112/estrelas_vermelhas/09_neutrofilos_automaticos.png",
+    "sha256": "f979a96bfca7b547850dc7b39cfb722c58b997690eaeeaa16857300ac1099a0d"
+  },
+  {
+    "id": "10_febre_automatica",
+    "file": "v112/estrelas_vermelhas/10_febre_automatica.png",
+    "sha256": "d0575ef0b045c7325a3a5ea7558e23043fe4b2b2f39051be48c96cf61c800b1a"
+  }
+]

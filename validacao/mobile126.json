@@ -1,0 +1,776 @@
+{
+  "url": "http://127.0.0.1:4173",
+  "engines": [
+    {
+      "engine": "chromium",
+      "rotation": "passed",
+      "deniedFullscreen": "passed",
+      "reloadSave": "passed"
+    },
+    {
+      "engine": "webkit",
+      "rotation": "passed",
+      "deniedFullscreen": "passed",
+      "reloadSave": "passed"
+    },
+    {
+      "engine": "firefox",
+      "rotation": "passed",
+      "deniedFullscreen": "passed",
+      "reloadSave": "passed"
+    }
+  ],
+  "matrix": [
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 260,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 492,
+          "h": 212,
+          "right": 492,
+          "bottom": 260
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 503.5,
+          "y": 84,
+          "w": 54,
+          "h": 44,
+          "right": 557.5,
+          "bottom": 128
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 503.5,
+          "y": 132,
+          "w": 54,
+          "h": 44,
+          "right": 557.5,
+          "bottom": 176
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 503.5,
+          "y": 180,
+          "w": 54,
+          "h": 44,
+          "right": 557.5,
+          "bottom": 224
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 568,
+      "height": 320,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 492,
+          "h": 272,
+          "right": 492,
+          "bottom": 320
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 500.5,
+          "y": 81,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 143
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 500.5,
+          "y": 153,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 215
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 500.5,
+          "y": 225,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 287
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 667,
+      "height": 375,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 591,
+          "h": 327,
+          "right": 591,
+          "bottom": 375
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 599.5,
+          "y": 108.5,
+          "w": 60,
+          "h": 62,
+          "right": 659.5,
+          "bottom": 170.5
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 599.5,
+          "y": 180.5,
+          "w": 60,
+          "h": 62,
+          "right": 659.5,
+          "bottom": 242.5
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 599.5,
+          "y": 252.5,
+          "w": 60,
+          "h": 62,
+          "right": 659.5,
+          "bottom": 314.5
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 740,
+      "height": 360,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 664,
+          "h": 312,
+          "right": 664,
+          "bottom": 360
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 672.5,
+          "y": 101,
+          "w": 60,
+          "h": 62,
+          "right": 732.5,
+          "bottom": 163
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 672.5,
+          "y": 173,
+          "w": 60,
+          "h": 62,
+          "right": 732.5,
+          "bottom": 235
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 672.5,
+          "y": 245,
+          "w": 60,
+          "h": 62,
+          "right": 732.5,
+          "bottom": 307
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 768,
+          "h": 342,
+          "right": 768,
+          "bottom": 390
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 776.5,
+          "y": 116,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 178
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 776.5,
+          "y": 188,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 250
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 776.5,
+          "y": 260,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 322
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 932,
+      "height": 430,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 856,
+          "h": 382,
+          "right": 856,
+          "bottom": 430
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 864.5,
+          "y": 136,
+          "w": 60,
+          "h": 62,
+          "right": 924.5,
+          "bottom": 198
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 864.5,
+          "y": 208,
+          "w": 60,
+          "h": 62,
+          "right": 924.5,
+          "bottom": 270
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 864.5,
+          "y": 280,
+          "w": 60,
+          "h": 62,
+          "right": 924.5,
+          "bottom": 342
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 960,
+      "height": 440,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 884,
+          "h": 392,
+          "right": 884,
+          "bottom": 440
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 892.5,
+          "y": 141,
+          "w": 60,
+          "h": 62,
+          "right": 952.5,
+          "bottom": 203
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 892.5,
+          "y": 213,
+          "w": 60,
+          "h": 62,
+          "right": 952.5,
+          "bottom": 275
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 892.5,
+          "y": 285,
+          "w": 60,
+          "h": 62,
+          "right": 952.5,
+          "bottom": 347
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 1024,
+      "height": 768,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 948,
+          "h": 720,
+          "right": 948,
+          "bottom": 768
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 956.5,
+          "y": 305,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 367
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 956.5,
+          "y": 377,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 439
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 956.5,
+          "y": 449,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 511
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 1366,
+      "height": 768,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 1290,
+          "h": 720,
+          "right": 1290,
+          "bottom": 768
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 1298.5,
+          "y": 305,
+          "w": 60,
+          "h": 62,
+          "right": 1358.5,
+          "bottom": 367
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 1298.5,
+          "y": 377,
+          "w": 60,
+          "h": 62,
+          "right": 1358.5,
+          "bottom": 439
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 1298.5,
+          "y": 449,
+          "w": 60,
+          "h": 62,
+          "right": 1358.5,
+          "bottom": 511
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "width": 1920,
+      "height": 1080,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 1844,
+          "h": 1032,
+          "right": 1844,
+          "bottom": 1080
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 1852.5,
+          "y": 461,
+          "w": 60,
+          "h": 62,
+          "right": 1912.5,
+          "bottom": 523
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 1852.5,
+          "y": 533,
+          "w": 60,
+          "h": 62,
+          "right": 1912.5,
+          "bottom": 595
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 1852.5,
+          "y": 605,
+          "w": 60,
+          "h": 62,
+          "right": 1912.5,
+          "bottom": 667
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 568,
+      "height": 320,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 492,
+          "h": 272,
+          "right": 492,
+          "bottom": 320
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 500.5,
+          "y": 81,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 143
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 500.5,
+          "y": 153,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 215
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 500.5,
+          "y": 225,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 287
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 768,
+          "h": 342,
+          "right": 768,
+          "bottom": 390
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 776.5,
+          "y": 116,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 178
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 776.5,
+          "y": 188,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 250
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 776.5,
+          "y": 260,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 322
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 1024,
+      "height": 768,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 948,
+          "h": 720,
+          "right": 948,
+          "bottom": 768
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 956.5,
+          "y": 305,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 367
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 956.5,
+          "y": 377,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 439
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 956.5,
+          "y": 449,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 511
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "width": 568,
+      "height": 320,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 492,
+          "h": 272,
+          "right": 492,
+          "bottom": 320
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 500.5,
+          "y": 81,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 143
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 500.5,
+          "y": 153,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 215
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 500.5,
+          "y": 225,
+          "w": 60,
+          "h": 62,
+          "right": 560.5,
+          "bottom": 287
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "width": 844,
+      "height": 390,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 768,
+          "h": 342,
+          "right": 768,
+          "bottom": 390
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 776.5,
+          "y": 116,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 178
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 776.5,
+          "y": 188,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 250
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 776.5,
+          "y": 260,
+          "w": 60,
+          "h": 62,
+          "right": 836.5,
+          "bottom": 322
+        }
+      ]
+    },
+    {
+      "engine": "firefox",
+      "width": 1024,
+      "height": 768,
+      "dpr": 3,
+      "canvas": [
+        {
+          "text": "Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar.",
+          "x": 0,
+          "y": 48,
+          "w": 948,
+          "h": 720,
+          "right": 948,
+          "bottom": 768
+        }
+      ],
+      "skills": [
+        {
+          "text": "Oxidação, tecla 1",
+          "x": 956.5,
+          "y": 305,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 367
+        },
+        {
+          "text": "Redes de Neutrófilos, tecla 2",
+          "x": 956.5,
+          "y": 377,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 439
+        },
+        {
+          "text": "Febre, tecla 3",
+          "x": 956.5,
+          "y": 449,
+          "w": 60,
+          "h": 62,
+          "right": 1016.5,
+          "bottom": 511
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "real touch aiming and all three abilities",
+    "44px+ combat touch areas",
+    "Hard preparation",
+    "talents / equipment / adaptations / settings / Endless",
+    "victory and defeat navigation",
+    "portrait pauses and retains simulation",
+    "running resize retains positions",
+    "DPR cap",
+    "fullscreen/orientation rejection fallback",
+    "save reload"
+  ],
+  "physicalDevices": false,
+  "errors": [],
+  "missing": []
+}

@@ -1,0 +1,54 @@
+{
+  "jogo/index.html": {
+    "before": "e88d779e6da60e349847a6f41286827a84c8f9b972ea47bc11bba93004fad36d",
+    "after": "3f50a15b9fc4493c4c256977f04d61316dbd81eb1aeb76396b4eae30b49d3f7c"
+  },
+  "jogo/v130.css": {
+    "before": null,
+    "after": "afe1d121ff3d74db90cacc7f96f8c26f68eadc408422d30a1a8fa3cd096ed848"
+  },
+  "jogo/src/audio120.js": {
+    "before": "6b7c8cf208c43c1e51cd1509daaf5d36b8415b715aff96d223e7ba841b8716f9",
+    "after": "b19f3d8c98645dd6a4df904f60e2c07d2f6192fcd76dffdda9163214049d68ee"
+  },
+  "jogo/src/combat.js": {
+    "before": "9e25584d0690dfbe1a7dcff684b5b1fc0506e0504028235d1eb06f3002b77cec",
+    "after": "8746c611425deda1a9594a054927f5cbaaa678e1282119b8c1b4004fe57166ac"
+  },
+  "jogo/src/economy.js": {
+    "before": "aae3e1a69a92a47646147df17c40df3e03cbaa03fd7caad25a8de306f4b52a56",
+    "after": "59001f687207aeda3dba813a4df33b26ee7cc645b88cb38fc68d36bd9bada510"
+  },
+  "jogo/src/interface130.js": {
+    "before": null,
+    "after": "e35ea58cd64597b9b2d5b181b1fd4f970885178345ba1fc2e28c6d310b8f6e25"
+  },
+  "jogo/src/main.js": {
+    "before": "29aed25c18f2e6254684d29fcd4ce46d455d69a39fdf35cc6b517bd87947b87c",
+    "after": "2790b90cc25605dec073fbaff70e87e2047a6bc1650ae3ab9ba865e897aacac3"
+  },
+  "jogo/src/mobile127.js": {
+    "before": "bce943bb7c4c40fa98ae83f9ce26a57131967e134456053b96cf98f5a8c7c704",
+    "after": "38dd814643c972030e6864822e85935f68a7ccbd0570264aed8d0044fde11387"
+  },
+  "jogo/src/progression116.js": {
+    "before": "e1e331d78a8be1fbf325aeb832548413727b4a75277c1f5757e4ff8895fbef84",
+    "after": "26ecb8a4057d9d6dee04b4f8fb2c8042d3ff9cd384cbe35a717a889ad17b5b9c"
+  },
+  "jogo/src/progression118.js": {
+    "before": "75fd6813b82d3f711335db2e3f59857a070575f227972c24f5c7961155786870",
+    "after": "c0775492cdebc81e77eb965050692f6bda26ceb31a851bd8b07e7267c1252512"
+  },
+  "jogo/src/redesign.js": {
+    "before": "667eafacd185b5e416dd91261cfc84f0b2d38039b81659d4bae03bdf5c5dbb83",
+    "after": "966578b17298e52ff06173f665dfb0ee45d955fe2f0c1db640126e4b5b2a0f7d"
+  },
+  "jogo/src/save.js": {
+    "before": "f95f379e60b0488896dc5cc85a3c979cbf9f04ec6dc32fdf8b84d409087a9575",
+    "after": "25b53c856328f9b6c8fdd3e90e4f1aed4cb2c9cceb83aed4b2b9e0e1f0672d9c"
+  },
+  "jogo/src/waves.js": {
+    "before": "a569c3a9a6336822b67b71674309da1a24c432d097b51c5dbe13f2b201b51fa5",
+    "after": "4f5ab41d02c4d0f92ac02dba14a7d734909fc60ba4602541afafd514e0feb96c"
+  }
+}

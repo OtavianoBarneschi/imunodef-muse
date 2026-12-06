@@ -1,0 +1,154 @@
+{
+  "url": "https://imunodef.pages.dev",
+  "method": "Production Chromium with isolated synthetic local save; no production score submissions. Engine time fast-forwarded only inside QA context.",
+  "checks": [
+    "new portal, no header access, circular popup, old local PB and raw migration backup preserved",
+    {
+      "bow": "hurricane",
+      "rules": 19,
+      "events": [
+        {
+          "type": "autoSpell",
+          "key": "fire"
+        }
+      ],
+      "emitterTimer": 10,
+      "feverTimer": null,
+      "manualCooldowns": {
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0
+      }
+    },
+    {
+      "bow": "phantom",
+      "rules": 19,
+      "events": [
+        {
+          "type": "autoSpell",
+          "key": "ice"
+        }
+      ],
+      "emitterTimer": 10,
+      "feverTimer": null,
+      "manualCooldowns": {
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0
+      }
+    },
+    {
+      "bow": "thermal",
+      "rules": 19,
+      "events": [
+        {
+          "type": "autoFever",
+          "key": "lightning"
+        }
+      ],
+      "emitterTimer": null,
+      "feverTimer": 15,
+      "manualCooldowns": {
+        "fire": 0,
+        "ice": 0,
+        "lightning": 0
+      }
+    }
+  ],
+  "errors": [],
+  "files": [
+    {
+      "file": "index.html",
+      "normalizedSha256": "5d2174593cc57439a712a45e20544a264de67ef5de1bf25eadb88e7612248aa0"
+    },
+    {
+      "file": "src/progression119.js",
+      "normalizedSha256": "617779e624974fdb0343e0ed3d4f5070ade3056dfc68bb261f8d55a60924ce0f"
+    },
+    {
+      "file": "src/interface119.js",
+      "normalizedSha256": "0f2953e48cf4acf948e98a6e3c2f55ed0e4c6847c0e408d546ab2519bc1bd222"
+    },
+    {
+      "file": "src/combat.js",
+      "normalizedSha256": "f7017234dbfd318b6f19abc360a60327b8b65317ab98b1865915b0fc33256ddc"
+    },
+    {
+      "file": "src/save.js",
+      "normalizedSha256": "dcc3b906a09eedb1b0815ac29cdd22add8a8ed1cdcf620e2b158dc62447a99bf"
+    },
+    {
+      "file": "src/interface118.js",
+      "normalizedSha256": "03513c92c6fae1ef7c29e0477826bccacee633e466fa11c940c8551066622f59"
+    },
+    {
+      "file": "v119.css",
+      "normalizedSha256": "c09940e48d4a33aa8c7063838c8da0b863c2d848c0aca08c4bbe06eec58f913f"
+    },
+    {
+      "file": "assets/interface/portal_endless.svg",
+      "normalizedSha256": "0e1374f1fcb485c1a5fb2f642161ee8b872ad67e80e5ccda27c9efc78be6a80a"
+    }
+  ],
+  "migration": {
+    "shape": "disc",
+    "best": 12,
+    "fragments": "1875",
+    "backup": true
+  },
+  "attributes": [
+    {
+      "id": "basic",
+      "attack": 10,
+      "shotsPerSecond": 2,
+      "arrows": 1,
+      "maxHp": 100,
+      "critical": 0,
+      "price": 0
+    },
+    {
+      "id": "power",
+      "attack": 5,
+      "shotsPerSecond": 2,
+      "arrows": 1,
+      "maxHp": 100,
+      "critical": 0,
+      "price": 50
+    },
+    {
+      "id": "hurricane",
+      "attack": 5,
+      "shotsPerSecond": 4,
+      "arrows": 1,
+      "maxHp": 100,
+      "critical": 0,
+      "price": 75
+    },
+    {
+      "id": "phantom",
+      "attack": 10,
+      "shotsPerSecond": 1,
+      "arrows": 2,
+      "maxHp": 100,
+      "critical": 0,
+      "price": 100
+    },
+    {
+      "id": "thermal",
+      "attack": 10,
+      "shotsPerSecond": 2,
+      "arrows": 1,
+      "maxHp": 70,
+      "critical": 0.1,
+      "price": 125
+    }
+  ],
+  "ranking": {
+    "current": "endless19-1",
+    "currentTopCount": 0,
+    "archive": "endless18-1",
+    "archiveTopCount": 0,
+    "archiveDigest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  "passed": true
+}

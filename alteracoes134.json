@@ -1,0 +1,18 @@
+{
+  "jogo/index.html": {
+    "before": "cb1d5d97662a0b2e16a70b9a7988dd6c98d5d4cd5fa52e8418da543618fec79d",
+    "after": "753e14a29e15506be8d133a82d9b1fd033516336f42bc5111eb15e16ed85c6cf"
+  },
+  "jogo/src/interface133.js": {
+    "before": "9ee6bdfeb16885c4a4d3b882eec7bd77cb8fe1056bedefbffdf8754d6aa52274",
+    "after": "5dfa58080ab3f4ca8686df3c5d38c2eb19ac613b8e12acc87353cbd0a7fd047c"
+  },
+  "jogo/src/rules134.js": {
+    "before": null,
+    "after": "3dcbd30170e6528947c690c0d8ed189ef15a7a50f8ebec96a802b0670ee7eae0"
+  },
+  "jogo/src/validation131.js": {
+    "before": "0467c133e3cd2f885f210d8a64725ee8e55ce8de5cc8d86bf09d5ae4b4bc6578",
+    "after": "795e45a75de644ebc1b2389272a78c52e6e595f4eb5482692f8a297e274003b2"
+  }
+}

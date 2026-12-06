@@ -1,0 +1,30 @@
+.forge-art .emitter-aura160 {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: .6;
+  pointer-events: none;
+  animation: emitter-breathe160 2.1s ease-in-out infinite alternate;
+}
+.forge-art .forge-emitter-art { position: relative; }
+@keyframes emitter-breathe160 {
+  from { transform: scale(.94); opacity: .44; }
+  to { transform: scale(1.05); opacity: .72; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .forge-art .emitter-aura160 { animation: none; }
+}
+
+@media (orientation: landscape) and (max-height: 360px) {
+  .mobile126 #arena .lab-arsenal122 .forge-overview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .mobile126 #arena .lab-arsenal122 .forge-overview > * { flex: none; }
+  .mobile126 #arena .lab-arsenal122 .forge-overview .forge-art { order: -2; }
+  .mobile126 #arena .lab-arsenal122 .forge-overview .evolution-steps { order: -1; }
+}

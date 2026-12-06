@@ -1,0 +1,14 @@
+{
+  "method": "Actual Chromium, deterministic game comparisons and controlled rendering fixtures, isolated synthetic profiles. No production ranking submission.",
+  "baseline": [],
+  "checks": [
+    "Real engine Endless personal best rendered without online dependency",
+    "Mute and volume survive reload, no pre-gesture context",
+    "Seven failed atlases fall back safely; profile unchanged"
+  ],
+  "deterministicComparison": {
+    "emitters": 5,
+    "secondsEach": 60,
+    "fullSnapshotsEqual": true
+  }
+}

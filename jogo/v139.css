@@ -1,0 +1,28 @@
+/* The existing refund buttons retain their handlers and confirmation flows. */
+#screen.heroic-talents121.compact-refund139 { grid-template-rows: auto auto minmax(0,1fr); }
+.refund139 { position:relative; flex:none; z-index:30; }
+.refund139 summary { display:flex; align-items:center; justify-content:center; gap:5px; min-width:44px; min-height:44px; padding:0 10px; box-sizing:border-box; cursor:pointer; list-style:none; white-space:nowrap; color:#f4e9c7; border:1px solid #a6b49a; border-radius:12px; background:linear-gradient(#46675a,#172f35); box-shadow:inset 0 0 0 2px #d9e2bb20,0 3px 8px #0005; font-size:13px; }
+.refund139 summary::-webkit-details-marker { display:none; }
+.refund139 summary:focus-visible { outline:2px solid #ffe5a1; outline-offset:2px; }
+.refund139 summary>span:first-child { font-size:23px; }
+#screen .refund139 .refund-actions133 { position:absolute; right:0; top:calc(100% + 5px); display:flex; flex-direction:column; gap:4px; width:240px; max-width:calc(100vw - 24px); margin:0; padding:8px; border:2px solid #c5ba85; border-radius:16px; background:#102b32; box-shadow:0 8px 24px #0009; }
+#screen .refund139:not([open]) .refund-actions133 { display:none; }
+#screen .refund139 .refund-actions133 button { display:flex; justify-content:flex-start; width:100%; min-height:44px; margin:0; padding:6px 8px; font-size:13px; white-space:nowrap; }
+.compact-refund139 .inspector>* { flex-shrink:0; }
+.compact-refund139 .topbar .resources132 { flex-shrink:1; min-width:0; }
+.compact-refund139 .topbar .resource132 b { min-width:0; }
+@media(max-width:600px) {
+  .compact-refund139 .refund-label139 { display:none; }
+  .compact-refund139 .topbar .logo,.compact-refund139 .topbar h1 { display:none!important; }
+  .compact-refund139 .topbar .meta { flex:1; justify-content:flex-end; min-width:0; }
+  .compact-refund139 .refund139 summary { padding:0; }
+  #screen .refund139 .refund-actions133 { position:fixed; right:8px; top:49px; }
+}
+.mobile126.portrait126.entered126.talent-portrait139 #overlay~#rotate { display:none!important; }
+@media(orientation:portrait) and (max-width:600px) {
+  .mobile126 .compact-refund139 .workspace { grid-template-columns:minmax(0,1fr)!important; grid-template-rows:minmax(200px,1fr) auto; overflow:auto!important; }
+  .mobile126 .compact-refund139 .tree-viewport { grid-template-columns:100px minmax(0,1fr)!important; min-height:230px!important; }
+  .mobile126 .compact-refund139 .inspector { height:auto!important; max-height:240px; }
+  .mobile126 .compact-refund139 .topbar { gap:3px!important; padding:2px 4px!important; }
+  .mobile126 .compact-refund139 .resources132 { margin-right:0; gap:3px; padding:3px; }
+}

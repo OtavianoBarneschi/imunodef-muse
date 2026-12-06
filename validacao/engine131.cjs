@@ -1,0 +1,1 @@
+const fs=require('fs'),path=require('path'),vm=require('vm');module.exports=options=>{const e=require('./engine119.cjs')(options);if(!options?.source)for(const f of ['data131','rules131','validation131'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../jogo/src/'+f+'.js'),'utf8'),e.ctx);return e;};

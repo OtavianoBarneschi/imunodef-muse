@@ -1,0 +1,19 @@
+{
+  "talentScroll": 83,
+  "arsenalScroll": 125,
+  "autoFireWithoutPointer": true,
+  "dragAim": {
+    "x": 960.0000148866235,
+    "y": 489.999984292423
+  },
+  "secondFingerGuard": true,
+  "singleTouchFever": true,
+  "portraitEntryAndFallback": true,
+  "spriteTransforms": [
+    [
+      1.123714269316622,
+      1.1237142776932032
+    ]
+  ],
+  "blurPause": true
+}

@@ -1,0 +1,7 @@
+{
+  "method": "Real Chromium touch input and keyboard, isolated local QA profile",
+  "passed": true,
+  "touchRollAndKeyboardRefund": true,
+  "touchStripCast": true,
+  "touchPause": true
+}

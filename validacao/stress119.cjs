@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path'),a=require('node:assert/strict'),engine=require('./engine119.cjs');
+const report={method:'60 simulated seconds per emitter using actual engine, 50 ms steps, exact snapshot/reload checkpoints. Wall invulnerable only in QA. This is not an FPS measurement.',rows:[]};
+for(const bow of ['basic','power','hurricane','phantom','thermal']){
+ const {D}=engine(),p=D.newProfile();p.ratings.fill(1,0,5);p.completed=[1,2,3,4,5];p.highestUnlocked=6;p.yellow={earned:5,available:5,invested:0};p.rewardedBosses=[5];p.mode='endless';D.FragmentEconomy.credit(p,10000);D.Economy.credit(p,10000);D.buyBow(p,bow);D.buyUpgrade(p,'strength',10);for(const key of ['fireDamage','fireArea','iceDuration','icePropagation','feverPower'])D.buyUpgrade(p,key);
+ const events=[],g=new D.Battle(p,(type,key)=>{if(type==='autoSpell'||type==='autoFever')events.push({type,key,time:g.time});});g.hurtWall=()=>{};const start=performance.now();let nextFever=13;
+ for(let step=0;step<1200;step++){g.update(.05);if(bow==='power'&&g.time+1e-8>=nextFever){g.cast('lightning');nextFever+=13;}if((step+1)%200===0){g.save();D.Save.validate(p);const copy=D.Save.load();a.equal(D.Save.rejected,null);a.equal(copy.battle.emitterTimer,g.emitterTimer);a.equal(copy.battle.autoFeverTimer,g.autoFeverTimer);a.equal(copy.battle.spawned,g.spawned);}}
+ a.equal(g.spawned,D.Endless18.totalAt(g.time));a.equal(g.enemies.filter(e=>!e.dead).length,g.spawned-g.kills);if(['hurricane','phantom'].includes(bow)){a.equal(events.filter(e=>e.type==='autoSpell').length,6);events.forEach((e,i)=>a.ok(Math.abs(e.time-(i+1)*10)<1e-7));}if(bow==='thermal')a.equal(events.filter(e=>e.type==='autoFever').length,4);
+ report.rows.push({bow,simulatedSeconds:g.time,spawned:g.spawned,living:g.enemies.filter(e=>!e.dead).length,kills:g.kills,autoEvents:events,wallMs:performance.now()-start,saveBytes:Buffer.byteLength(JSON.stringify(D.SaveCodec.pack(p))),heapMB:process.memoryUsage().heapUsed/1048576});
+}
+report.passed=true;fs.writeFileSync(path.join(__dirname,'stress-v119.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report,null,2));

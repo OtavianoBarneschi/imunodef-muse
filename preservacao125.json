@@ -1,0 +1,35 @@
+{
+  "base": "V1.24",
+  "unchangedRuntimeFiles": 187,
+  "changed": {
+    "jogo/src/combat.js": {
+      "before": "0722a7fad673b77b74639ffa4ffd0e43b33744bb8b6e5eca5e70ed3110e2b6ce",
+      "after": "dfb4dca5ffbd69a15b187dc390f7262f9cd712fe4342ede18a9d5a6a1c0ffbd6"
+    },
+    "jogo/src/interface118.js": {
+      "before": "8ea8f684ffcd126fbf174d0275bf0f54ef2542c06abd9396427b16602090c7b7",
+      "after": "3ce1b963a733b6febebdc4f77c5a24bf2506c2f74739db34fcb44dd5fb72cbc6"
+    },
+    "jogo/src/interface123.js": {
+      "before": "1fc9a3b323d86aa26eb76304ef07a135fd147cb41a5b514a28ee2809e5aada07",
+      "after": "5e2b1713e3777d1cbf7c79434f646fabae033f8f5c66ad6a5b01c97a980ef8f7"
+    },
+    "jogo/src/main.js": {
+      "before": "108276d04ca1690ea54413acf8429caef24961f0f58cab60d5fa016e94998b78",
+      "after": "68d9ab13a0deca528a8922a66b0e528e6607c0c0e4738b3ed35f029d03b7ef22"
+    },
+    "jogo/src/progression119.js": {
+      "before": "617779e624974fdb0343e0ed3d4f5070ade3056dfc68bb261f8d55a60924ce0f",
+      "after": "02fa587490e9d3777cff5762b13711b29ad7c0a43bbc58901545c1ffeb1e747c"
+    },
+    "jogo/src/redesign.js": {
+      "before": "b06f140e0b9536157e1ae70b6e0456441c1dce25e8b39c41f216f96ffb7ba2d4",
+      "after": "d778dae976f0afee0530c600d67630d398b13fc5d73c02d03093c060eeed2575"
+    },
+    "jogo/src/ui.js": {
+      "before": "9c20fc64e38042df8fa5f444992b70cc7b609b0817a425919f053373878c5f4d",
+      "after": "cfda26e1eecfc5c16b689d326687e0aaea5f7383514eed4239796b4cef53f5ee"
+    }
+  },
+  "saveMigration": false
+}

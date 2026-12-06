@@ -1,0 +1,914 @@
+{
+  "method": "Analytical arrival/HP/DPS model, not human playtesting; stationary unopposed damage potential. Variants +5/+10/+15 percent estimated; no count increase adopted.",
+  "rows": [
+    {
+      "stage": 1,
+      "before": {
+        "counts": {
+          "imp": 26
+        },
+        "total": 26,
+        "hp": 1014,
+        "potentialBarrierDps": 158.26086956521735,
+        "firstArrival": 26.475,
+        "lastArrival": 39.173,
+        "spawnEnd": 14.498000000000001,
+        "requiredDps": 79.85509529059694,
+        "roughStrengthLevels": 29
+      },
+      "after": {
+        "counts": {
+          "imp": 26
+        },
+        "total": 26,
+        "hp": 1014,
+        "potentialBarrierDps": 158.26086956521735,
+        "firstArrival": 26.475,
+        "lastArrival": 39.173,
+        "spawnEnd": 14.498000000000001,
+        "requiredDps": 79.85509529059694,
+        "roughStrengthLevels": 29
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 2,
+      "before": {
+        "counts": {
+          "imp": 30,
+          "hound": 12
+        },
+        "total": 42,
+        "hp": 2046,
+        "potentialBarrierDps": 290.6086956521738,
+        "firstArrival": 22.7505,
+        "lastArrival": 46.271,
+        "spawnEnd": 21.596000000000004,
+        "requiredDps": 86.98794668480686,
+        "roughStrengthLevels": 31
+      },
+      "after": {
+        "counts": {
+          "imp": 25,
+          "hound": 17
+        },
+        "total": 42,
+        "hp": 2216,
+        "potentialBarrierDps": 305.17391304347814,
+        "firstArrival": 21.2305,
+        "lastArrival": 46.271,
+        "spawnEnd": 21.596000000000004,
+        "requiredDps": 88.49663545057007,
+        "roughStrengthLevels": 31
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 3,
+      "before": {
+        "counts": {
+          "imp": 49,
+          "hound": 9,
+          "brute": 7
+        },
+        "total": 65,
+        "hp": 3667,
+        "potentialBarrierDps": 444.88586956521715,
+        "firstArrival": 21.2305,
+        "lastArrival": 59.669,
+        "spawnEnd": 25.08,
+        "requiredDps": 95.3991440873083,
+        "roughStrengthLevels": 33
+      },
+      "after": {
+        "counts": {
+          "imp": 29,
+          "hound": 23,
+          "brute": 13
+        },
+        "total": 65,
+        "hp": 4851,
+        "potentialBarrierDps": 505.39673913043464,
+        "firstArrival": 21.2305,
+        "lastArrival": 62.561,
+        "spawnEnd": 25.08,
+        "requiredDps": 117.37094881503974,
+        "roughStrengthLevels": 37
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 4,
+      "before": {
+        "counts": {
+          "imp": 61,
+          "brute": 15,
+          "hound": 17
+        },
+        "total": 95,
+        "hp": 6053,
+        "potentialBarrierDps": 670.1467391304345,
+        "firstArrival": 19.851750000000003,
+        "lastArrival": 65.738,
+        "spawnEnd": 26.892,
+        "requiredDps": 131.9131548121714,
+        "roughStrengthLevels": 39
+      },
+      "after": {
+        "counts": {
+          "hound": 56,
+          "brute": 28,
+          "caster": 9
+        },
+        "total": 95,
+        "hp": 9453,
+        "potentialBarrierDps": 795.6139430284858,
+        "firstArrival": 19.851750000000003,
+        "lastArrival": 65.774,
+        "spawnEnd": 26.892,
+        "requiredDps": 205.8479277474427,
+        "roughStrengthLevels": 48
+      },
+      "swarmCandidate": [
+        {
+          "factor": 1.05,
+          "common": 98,
+          "hpEstimate": 9925.65,
+          "barrierDpsEstimate": 835.3946401799101
+        },
+        {
+          "factor": 1.1,
+          "common": 102,
+          "hpEstimate": 10398.300000000001,
+          "barrierDpsEstimate": 875.1753373313344
+        },
+        {
+          "factor": 1.15,
+          "common": 107,
+          "hpEstimate": 10870.949999999999,
+          "barrierDpsEstimate": 914.9560344827586
+        }
+      ],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 5,
+      "before": {
+        "counts": {
+          "hound": 26,
+          "imp": 84,
+          "brute": 28
+        },
+        "total": 141,
+        "hp": 11862,
+        "potentialBarrierDps": 1034.4503105590059,
+        "firstArrival": 20.84075,
+        "lastArrival": 69.904,
+        "spawnEnd": 32.293,
+        "requiredDps": 241.7695525673493,
+        "roughStrengthLevels": 52
+      },
+      "after": {
+        "counts": {
+          "imp": 55,
+          "hound": 41,
+          "brute": 28,
+          "caster": 14
+        },
+        "total": 141,
+        "hp": 13212,
+        "potentialBarrierDps": 1030.100985221675,
+        "firstArrival": 19.557714285714287,
+        "lastArrival": 69.94,
+        "spawnEnd": 32.293,
+        "requiredDps": 262.23502591613834,
+        "roughStrengthLevels": 53
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 6,
+      "before": {
+        "counts": {
+          "imp": 126,
+          "hound": 44,
+          "caster": 3,
+          "brute": 15
+        },
+        "total": 190,
+        "hp": 10856,
+        "potentialBarrierDps": 1320.178223388308,
+        "firstArrival": 19.557714285714287,
+        "lastArrival": 69.752,
+        "spawnEnd": 30.869999999999997,
+        "requiredDps": 216.27959927140256,
+        "roughStrengthLevels": 49
+      },
+      "after": {
+        "counts": {
+          "hound": 188
+        },
+        "total": 190,
+        "hp": 13802,
+        "potentialBarrierDps": 1697.217391304348,
+        "firstArrival": 20.439749999999997,
+        "lastArrival": 50.2825,
+        "spawnEnd": 30.869999999999997,
+        "requiredDps": 462.490889747091,
+        "roughStrengthLevels": 65
+      },
+      "swarmCandidate": [
+        {
+          "factor": 1.05,
+          "common": 197,
+          "hpEstimate": 14492.1,
+          "barrierDpsEstimate": 1782.0782608695654
+        },
+        {
+          "factor": 1.1,
+          "common": 207,
+          "hpEstimate": 15182.2,
+          "barrierDpsEstimate": 1866.939130434783
+        },
+        {
+          "factor": 1.15,
+          "common": 216,
+          "hpEstimate": 15872.3,
+          "barrierDpsEstimate": 1951.8
+        }
+      ],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 7,
+      "before": {
+        "counts": {
+          "imp": 141,
+          "brute": 27,
+          "hound": 63,
+          "caster": 17
+        },
+        "total": 250,
+        "hp": 16098,
+        "potentialBarrierDps": 1748.0860194902616,
+        "firstArrival": 20.78871428571429,
+        "lastArrival": 69.542,
+        "spawnEnd": 30.641999999999996,
+        "requiredDps": 330.19312984033314,
+        "roughStrengthLevels": 58
+      },
+      "after": {
+        "counts": {
+          "hound": 87,
+          "imp": 74,
+          "brute": 50,
+          "caster": 25,
+          "refractory": 12
+        },
+        "total": 250,
+        "hp": 21020,
+        "potentialBarrierDps": 1853.7814842578741,
+        "firstArrival": 19.557714285714287,
+        "lastArrival": 69.506,
+        "spawnEnd": 30.641999999999996,
+        "requiredDps": 420.835263901521,
+        "roughStrengthLevels": 63
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 8,
+      "before": {
+        "counts": {
+          "imp": 181,
+          "hound": 79,
+          "caster": 23,
+          "brute": 40
+        },
+        "total": 325,
+        "hp": 21461,
+        "potentialBarrierDps": 2280.1979010494815,
+        "firstArrival": 19.575714285714287,
+        "lastArrival": 70.25999999999999,
+        "spawnEnd": 32.309999999999995,
+        "requiredDps": 423.4251247216664,
+        "roughStrengthLevels": 63
+      },
+      "after": {
+        "counts": {
+          "hound": 97,
+          "imp": 81,
+          "brute": 65,
+          "refractory": 48,
+          "caster": 32
+        },
+        "total": 325,
+        "hp": 29211,
+        "potentialBarrierDps": 2385.601386806598,
+        "firstArrival": 19.575714285714287,
+        "lastArrival": 70.25999999999999,
+        "spawnEnd": 32.309999999999995,
+        "requiredDps": 576.3324783674851,
+        "roughStrengthLevels": 69
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 9,
+      "before": {
+        "counts": {
+          "hound": 106,
+          "caster": 33,
+          "imp": 239,
+          "brute": 39
+        },
+        "total": 420,
+        "hp": 26566,
+        "potentialBarrierDps": 2907.4061094452786,
+        "firstArrival": 19.07475,
+        "lastArrival": 71.585,
+        "spawnEnd": 32.919,
+        "requiredDps": 505.92027270866174,
+        "roughStrengthLevels": 67
+      },
+      "after": {
+        "counts": {
+          "hound": 229,
+          "brute": 104,
+          "caster": 42,
+          "refractory": 42
+        },
+        "total": 420,
+        "hp": 42150,
+        "potentialBarrierDps": 3435.343328335828,
+        "firstArrival": 19.07475,
+        "lastArrival": 71.80099999999999,
+        "spawnEnd": 32.919,
+        "requiredDps": 799.4120575614616,
+        "roughStrengthLevels": 76
+      },
+      "swarmCandidate": [
+        {
+          "factor": 1.05,
+          "common": 438,
+          "hpEstimate": 44257.5,
+          "barrierDpsEstimate": 3607.1104947526196
+        },
+        {
+          "factor": 1.1,
+          "common": 459,
+          "hpEstimate": 46365.00000000001,
+          "barrierDpsEstimate": 3778.877661169411
+        },
+        {
+          "factor": 1.15,
+          "common": 480,
+          "hpEstimate": 48472.49999999999,
+          "barrierDpsEstimate": 3950.644827586202
+        }
+      ],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 10,
+      "before": {
+        "counts": {
+          "imp": 296,
+          "hound": 137,
+          "brute": 67,
+          "caster": 37
+        },
+        "total": 541,
+        "hp": 38058,
+        "potentialBarrierDps": 3832.4636164060735,
+        "firstArrival": 18.78175,
+        "lastArrival": 71.916,
+        "spawnEnd": 33.016,
+        "requiredDps": 716.2611686435774,
+        "roughStrengthLevels": 74
+      },
+      "after": {
+        "counts": {
+          "hound": 188,
+          "imp": 161,
+          "brute": 107,
+          "caster": 54,
+          "refractory": 27
+        },
+        "total": 541,
+        "hp": 47584,
+        "potentialBarrierDps": 4027.7589687299114,
+        "firstArrival": 18.78175,
+        "lastArrival": 71.88,
+        "spawnEnd": 33.016,
+        "requiredDps": 896.1500614427031,
+        "roughStrengthLevels": 78
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 11,
+      "before": {
+        "counts": {
+          "hound": 163,
+          "imp": 389,
+          "brute": 78,
+          "caster": 45
+        },
+        "total": 680,
+        "hp": 44106,
+        "potentialBarrierDps": 4758.34182908544,
+        "firstArrival": 19.15375,
+        "lastArrival": 71.87899999999999,
+        "spawnEnd": 32.99699999999999,
+        "requiredDps": 836.5251942854707,
+        "roughStrengthLevels": 77
+      },
+      "after": {
+        "counts": {
+          "hound": 236,
+          "brute": 203,
+          "caster": 135,
+          "refractory": 101
+        },
+        "total": 680,
+        "hp": 74414,
+        "potentialBarrierDps": 5080.482696151928,
+        "firstArrival": 19.15375,
+        "lastArrival": 71.87899999999999,
+        "spawnEnd": 32.99699999999999,
+        "requiredDps": 1411.3541424649484,
+        "roughStrengthLevels": 88
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 12,
+      "before": {
+        "counts": {
+          "hound": 205,
+          "brute": 109,
+          "imp": 445,
+          "caster": 84,
+          "refractory": 2
+        },
+        "total": 850,
+        "hp": 58314,
+        "potentialBarrierDps": 5929.10076211892,
+        "firstArrival": 19.41375,
+        "lastArrival": 72.25399999999999,
+        "spawnEnd": 33.498,
+        "requiredDps": 1103.5905394088788,
+        "roughStrengthLevels": 83
+      },
+      "after": {
+        "counts": {
+          "hound": 338,
+          "brute": 211,
+          "caster": 127,
+          "refractory": 127,
+          "imp": 42
+        },
+        "total": 850,
+        "hp": 86952,
+        "potentialBarrierDps": 6481.226824087977,
+        "firstArrival": 19.41375,
+        "lastArrival": 72.38,
+        "spawnEnd": 33.498,
+        "requiredDps": 1641.6491633823427,
+        "roughStrengthLevels": 91
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 13,
+      "before": {
+        "counts": {
+          "imp": 524,
+          "brute": 131,
+          "hound": 278,
+          "caster": 110,
+          "refractory": 2
+        },
+        "total": 1050,
+        "hp": 72752,
+        "potentialBarrierDps": 7371.84101699148,
+        "firstArrival": 19.080750000000002,
+        "lastArrival": 71.68599999999999,
+        "spawnEnd": 32.803999999999995,
+        "requiredDps": 1382.9798356627905,
+        "roughStrengthLevels": 87
+      },
+      "after": {
+        "counts": {
+          "hound": 418,
+          "caster": 261,
+          "brute": 209,
+          "refractory": 157
+        },
+        "total": 1050,
+        "hp": 107556,
+        "potentialBarrierDps": 7482.617753623242,
+        "firstArrival": 19.080750000000002,
+        "lastArrival": 71.66799999999999,
+        "spawnEnd": 32.803999999999995,
+        "requiredDps": 2045.2866426747933,
+        "roughStrengthLevels": 95
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 14,
+      "before": {
+        "counts": {
+          "hound": 358,
+          "imp": 642,
+          "brute": 148,
+          "caster": 144,
+          "refractory": 2
+        },
+        "total": 1300,
+        "hp": 89268,
+        "potentialBarrierDps": 9101.051099450295,
+        "firstArrival": 17.61175,
+        "lastArrival": 71.41799999999999,
+        "spawnEnd": 32.64399999999999,
+        "requiredDps": 1659.0637704727612,
+        "roughStrengthLevels": 91
+      },
+      "after": {
+        "counts": {
+          "brute": 906,
+          "caster": 388
+        },
+        "total": 1300,
+        "hp": 181028,
+        "potentialBarrierDps": 9548.141679160493,
+        "firstArrival": 17.61175,
+        "lastArrival": 71.54399999999998,
+        "spawnEnd": 32.64399999999999,
+        "requiredDps": 3356.581637146606,
+        "roughStrengthLevels": 105
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 15,
+      "before": {
+        "counts": {
+          "imp": 791,
+          "caster": 204,
+          "hound": 413,
+          "brute": 184,
+          "refractory": 2
+        },
+        "total": 1600,
+        "hp": 110686,
+        "potentialBarrierDps": 11068.093828086056,
+        "firstArrival": 17.640749999999997,
+        "lastArrival": 71.47099999999999,
+        "spawnEnd": 32.60699999999999,
+        "requiredDps": 2056.2044575308496,
+        "roughStrengthLevels": 95
+      },
+      "after": {
+        "counts": {
+          "hound": 478,
+          "imp": 319,
+          "brute": 319,
+          "caster": 239,
+          "refractory": 239
+        },
+        "total": 1600,
+        "hp": 148938,
+        "potentialBarrierDps": 11486.46845327345,
+        "firstArrival": 17.640749999999997,
+        "lastArrival": 71.48899999999999,
+        "spawnEnd": 32.60699999999999,
+        "requiredDps": 2765.8837566680445,
+        "roughStrengthLevels": 102
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 16,
+      "before": {
+        "counts": {
+          "imp": 901,
+          "hound": 537,
+          "caster": 256,
+          "brute": 248,
+          "refractory": 2
+        },
+        "total": 1951,
+        "hp": 145128,
+        "potentialBarrierDps": 13668.592732480127,
+        "firstArrival": 17.629749999999998,
+        "lastArrival": 71.166,
+        "spawnEnd": 32.373999999999995,
+        "requiredDps": 2710.836115715987,
+        "roughStrengthLevels": 101
+      },
+      "after": {
+        "counts": {
+          "imp": 583,
+          "hound": 583,
+          "brute": 389,
+          "caster": 292,
+          "refractory": 97
+        },
+        "total": 1951,
+        "hp": 172710,
+        "potentialBarrierDps": 13906.424753969388,
+        "firstArrival": 17.629749999999998,
+        "lastArrival": 71.238,
+        "spawnEnd": 32.373999999999995,
+        "requiredDps": 3221.7056143410764,
+        "roughStrengthLevels": 105
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 17,
+      "before": {
+        "counts": {
+          "caster": 314,
+          "imp": 1055,
+          "hound": 693,
+          "brute": 273,
+          "refractory": 4
+        },
+        "total": 2350,
+        "hp": 167304,
+        "potentialBarrierDps": 16501.87506246911,
+        "firstArrival": 17.44775,
+        "lastArrival": 69.79599999999999,
+        "spawnEnd": 30.991,
+        "requiredDps": 3195.980763444815,
+        "roughStrengthLevels": 104
+      },
+      "after": {
+        "counts": {
+          "hound": 1169,
+          "brute": 468,
+          "caster": 351,
+          "refractory": 351
+        },
+        "total": 2350,
+        "hp": 235090,
+        "potentialBarrierDps": 18246.52529985014,
+        "firstArrival": 17.44775,
+        "lastArrival": 69.87299999999999,
+        "spawnEnd": 30.991,
+        "requiredDps": 4484.289536053715,
+        "roughStrengthLevels": 111
+      },
+      "swarmCandidate": [
+        {
+          "factor": 1.05,
+          "common": 2456,
+          "hpEstimate": 246844.5,
+          "barrierDpsEstimate": 19158.851564842647
+        },
+        {
+          "factor": 1.1,
+          "common": 2573,
+          "hpEstimate": 258599.00000000003,
+          "barrierDpsEstimate": 20071.177829835153
+        },
+        {
+          "factor": 1.15,
+          "common": 2690,
+          "hpEstimate": 270353.5,
+          "barrierDpsEstimate": 20983.50409482766
+        }
+      ],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 18,
+      "before": {
+        "counts": {
+          "brute": 378,
+          "hound": 801,
+          "imp": 1208,
+          "caster": 398,
+          "refractory": 4
+        },
+        "total": 2800,
+        "hp": 205956,
+        "potentialBarrierDps": 19708.175099950433,
+        "firstArrival": 17.13975,
+        "lastArrival": 68.426,
+        "spawnEnd": 29.544,
+        "requiredDps": 4015.8132052938163,
+        "roughStrengthLevels": 109
+      },
+      "after": {
+        "counts": {
+          "hound": 1673,
+          "brute": 418,
+          "imp": 279,
+          "refractory": 279,
+          "caster": 140
+        },
+        "total": 2800,
+        "hp": 245744,
+        "potentialBarrierDps": 22971.79479010517,
+        "firstArrival": 17.13975,
+        "lastArrival": 68.426,
+        "spawnEnd": 29.544,
+        "requiredDps": 4791.6156864656705,
+        "roughStrengthLevels": 113
+      },
+      "swarmCandidate": [
+        {
+          "factor": 1.05,
+          "common": 2928,
+          "hpEstimate": 258031.2,
+          "barrierDpsEstimate": 24120.38452961043
+        },
+        {
+          "factor": 1.1,
+          "common": 3068,
+          "hpEstimate": 270318.4,
+          "barrierDpsEstimate": 25268.97426911569
+        },
+        {
+          "factor": 1.15,
+          "common": 3207,
+          "hpEstimate": 282605.6,
+          "barrierDpsEstimate": 26417.564008620942
+        }
+      ],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 19,
+      "before": {
+        "counts": {
+          "hound": 999,
+          "caster": 540,
+          "brute": 410,
+          "imp": 1335,
+          "refractory": 4
+        },
+        "total": 3300,
+        "hp": 244484,
+        "potentialBarrierDps": 23104.447963518753,
+        "firstArrival": 15.985749999999998,
+        "lastArrival": 66.44599999999998,
+        "spawnEnd": 27.65399999999999,
+        "requiredDps": 4845.081029126888,
+        "roughStrengthLevels": 113
+      },
+      "after": {
+        "counts": {
+          "hound": 987,
+          "caster": 986,
+          "brute": 822,
+          "refractory": 493
+        },
+        "total": 3300,
+        "hp": 356616,
+        "potentialBarrierDps": 22562.585144927907,
+        "firstArrival": 15.985749999999998,
+        "lastArrival": 66.51799999999999,
+        "spawnEnd": 27.65399999999999,
+        "requiredDps": 7057.196147015026,
+        "roughStrengthLevels": 121
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 20,
+      "before": {
+        "counts": {
+          "imp": 1558,
+          "hound": 1185,
+          "brute": 538,
+          "caster": 603,
+          "refractory": 4
+        },
+        "total": 3900,
+        "hp": 293092,
+        "potentialBarrierDps": 27574.80478510808,
+        "firstArrival": 15.63375,
+        "lastArrival": 64.14399999999999,
+        "spawnEnd": 25.261999999999993,
+        "requiredDps": 6041.857133286265,
+        "roughStrengthLevels": 118
+      },
+      "after": {
+        "counts": {
+          "caster": 972,
+          "imp": 778,
+          "hound": 778,
+          "brute": 777,
+          "refractory": 583
+        },
+        "total": 3900,
+        "hp": 373600,
+        "potentialBarrierDps": 25558.18990504833,
+        "firstArrival": 15.63375,
+        "lastArrival": 64.10799999999999,
+        "spawnEnd": 25.261999999999993,
+        "requiredDps": 7707.184742414789,
+        "roughStrengthLevels": 123
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 21,
+      "before": {
+        "counts": {
+          "imp": 1798,
+          "caster": 725,
+          "hound": 1454,
+          "brute": 607,
+          "refractory": 4
+        },
+        "total": 4600,
+        "hp": 345000,
+        "potentialBarrierDps": 32566.307971015303,
+        "firstArrival": 15.237749999999998,
+        "lastArrival": 61.175,
+        "spawnEnd": 22.349999999999994,
+        "requiredDps": 7510.244953714034,
+        "roughStrengthLevels": 122
+      },
+      "after": {
+        "counts": {
+          "hound": 2064,
+          "brute": 918,
+          "caster": 918,
+          "refractory": 688
+        },
+        "total": 4600,
+        "hp": 466002,
+        "potentialBarrierDps": 34275.033420789994,
+        "firstArrival": 15.237749999999998,
+        "lastArrival": 61.214,
+        "spawnEnd": 22.349999999999994,
+        "requiredDps": 10135.71137271961,
+        "roughStrengthLevels": 128
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    },
+    {
+      "stage": 22,
+      "before": {
+        "counts": {
+          "imp": 1965,
+          "brute": 808,
+          "hound": 1724,
+          "caster": 887,
+          "refractory": 4
+        },
+        "total": 5401,
+        "hp": 424722,
+        "potentialBarrierDps": 38529.3797764577,
+        "firstArrival": 14.829749999999999,
+        "lastArrival": 58.391999999999996,
+        "spawnEnd": 19.762,
+        "requiredDps": 9749.771878174337,
+        "roughStrengthLevels": 127
+      },
+      "after": {
+        "counts": {
+          "hound": 1616,
+          "imp": 1347,
+          "brute": 1078,
+          "caster": 808,
+          "refractory": 539
+        },
+        "total": 5401,
+        "hp": 488830,
+        "potentialBarrierDps": 38674.453864413845,
+        "firstArrival": 14.829749999999999,
+        "lastArrival": 58.626,
+        "spawnEnd": 19.762,
+        "requiredDps": 11161.457887376202,
+        "roughStrengthLevels": 130
+      },
+      "swarmCandidate": [],
+      "adoptedCountIncrease": 0
+    }
+  ]
+}

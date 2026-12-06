@@ -1,0 +1,1 @@
+PASS: campaign, five weapons, codec/reload, twenty assets and ten real VFX triggers, Chromium/WebKit.

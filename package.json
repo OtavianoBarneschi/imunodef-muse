@@ -1,0 +1,27 @@
+{
+  "name": "imunodef",
+  "version": "1.61.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node scripts/test140.cjs",
+    "test:browser": "node validacao/browser141.cjs",
+    "test:stress": "node validacao/stress131.cjs",
+    "check": "node scripts/check-static.cjs",
+    "test:audiovisual": "node validacao/browser121.cjs",
+    "test:soak": "node validacao/soak120.cjs",
+    "test:mobile": "node validacao/mobile128.cjs",
+    "test:touch": "node validacao/touch126.cjs",
+    "test:performance": "node validacao/performance126.cjs",
+    "test:regression": "node validacao/regressao128.cjs",
+    "test:performance:combat": "node validacao/performance131.cjs",
+    "test:audio": "node validacao/browser142-audio.cjs",
+    "test:severe": "node validacao/browser143.cjs",
+    "test:weapons": "node validacao/browser144-weapons.cjs",
+    "test:intro": "node validacao/browser146-intro.cjs",
+    "test:interface": "node validacao/browser147.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "imunodef",
+  "pages_build_output_dir": "jogo",
+  "compatibility_date": "2026-11-02",
+  "d1_databases": [{"binding":"DB","database_name":"imunodef-ranking","database_id":"6701092c-e5d2-49c0-8434-baa0286d9063","migrations_dir":"migrations"}],
+  "env": {"preview": {"d1_databases": [{"binding":"DB","database_name":"imunodef-ranking-preview","database_id":"3cc8a7bd-a80e-47b0-9006-57f9cde69450","migrations_dir":"migrations"}]}}
+}

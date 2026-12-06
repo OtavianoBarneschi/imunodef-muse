@@ -1,0 +1,72 @@
+{
+  "errors": [],
+  "viewports": 2,
+  "resultModes": 5,
+  "checks": [
+    "talent navigation",
+    "Hard kill/no boss banner",
+    "announcement expiry",
+    "start/submit/retry with real SQLite handler",
+    "stale identity renewal",
+    "late ticket",
+    "offline error",
+    "file origin ranking"
+  ],
+  "calls": [
+    {
+      "path": "identity",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "start",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "submit",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "start",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "submit",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "start",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "identity",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "start",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "start",
+      "method": "POST",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "ranking",
+      "method": "GET",
+      "origin": "http://127.0.0.1:4177"
+    },
+    {
+      "path": "ranking",
+      "method": "GET",
+      "origin": "null"
+    }
+  ]
+}

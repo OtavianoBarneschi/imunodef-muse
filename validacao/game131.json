@@ -1,0 +1,1037 @@
+{
+  "method": "Constructed functional scenarios in the real browser engine; invulnerable wall only in QA, every spawn simulated. Not a human playthrough.",
+  "physicalDevices": false,
+  "rows": [
+    {
+      "engine": "chromium",
+      "transparentMarginPixelCheck": {
+        "same": true,
+        "smaller": true
+      }
+    },
+    {
+      "engine": "chromium",
+      "combinedMobileScalePixelCheck": {
+        "maximumDelta": 0
+      }
+    },
+    {
+      "engine": "chromium",
+      "decodedAssets": [
+        {
+          "id": "red_reacao_em_cadeia",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_anticorpos_ricocheteantes",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_choque_molecular",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_imunidade_emergencia",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_febre_persistente",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_congelamento_profundo",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_oxidacao_contagiosa",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_defesa_reativa",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "igm_auxiliar_a",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "igm_auxiliar_b",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "fx_explosao_secrecao_acelerada",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_explosao_reacao_cadeia",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_ricochete_anticorpos",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_impacto_choque_molecular",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_barreira_imunidade_emergencia",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_febre_persistente",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_congelamento_profundo",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_oxidacao_contagiosa",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_onda_defesa_reativa",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_imunidade_congelamento",
+          "width": 640,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "engine": "chromium",
+      "stage": 1,
+      "spawned": 26,
+      "expected": 26,
+      "counts": {
+        "imp": 25,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 1,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 26
+    },
+    {
+      "engine": "chromium",
+      "stage": 5,
+      "spawned": 141,
+      "expected": 141,
+      "counts": {
+        "imp": 28,
+        "hound": 42,
+        "brute": 28,
+        "caster": 14,
+        "bacillus": 28,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [
+        {
+          "stage": 5,
+          "name": "Biofilme-Mãe",
+          "hp": 2500
+        }
+      ],
+      "reloaded": 141
+    },
+    {
+      "engine": "chromium",
+      "stage": 8,
+      "spawned": 325,
+      "expected": 325,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 325,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 325
+    },
+    {
+      "engine": "chromium",
+      "stage": 10,
+      "spawned": 541,
+      "expected": 541,
+      "counts": {
+        "imp": 0,
+        "hound": 135,
+        "brute": 54,
+        "caster": 54,
+        "bacillus": 162,
+        "refractory": 135,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [
+        {
+          "stage": 10,
+          "name": "Colosso Fúngico",
+          "hp": 5000
+        }
+      ],
+      "reloaded": 541
+    },
+    {
+      "engine": "chromium",
+      "stage": 16,
+      "spawned": 1951,
+      "expected": 1951,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 488,
+        "refractory": 488,
+        "cyst": 487,
+        "anchor": 487
+      },
+      "bosses": [
+        {
+          "stage": 16,
+          "name": "Célula-Fábrica",
+          "hp": 8000
+        }
+      ],
+      "reloaded": 1951
+    },
+    {
+      "engine": "chromium",
+      "stage": 20,
+      "spawned": 3900,
+      "expected": 3900,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 0,
+        "refractory": 1287,
+        "cyst": 1287,
+        "anchor": 1326
+      },
+      "bosses": [],
+      "reloaded": 3900
+    },
+    {
+      "engine": "chromium",
+      "stage": 21,
+      "spawned": 4600,
+      "expected": 4600,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 1840,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 2760,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 4600
+    },
+    {
+      "engine": "chromium",
+      "stage": 22,
+      "spawned": 5401,
+      "expected": 5401,
+      "counts": {
+        "imp": 540,
+        "hound": 810,
+        "brute": 810,
+        "caster": 810,
+        "bacillus": 0,
+        "refractory": 810,
+        "cyst": 810,
+        "anchor": 810
+      },
+      "bosses": [
+        {
+          "stage": 22,
+          "name": "Colônia Alfa",
+          "hp": 15000
+        }
+      ],
+      "reloaded": 5401
+    },
+    {
+      "engine": "chromium",
+      "bow": "basic",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 131,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91476
+    },
+    {
+      "engine": "chromium",
+      "bow": "power",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 125,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91968
+    },
+    {
+      "engine": "chromium",
+      "bow": "hurricane",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 134,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "fx_explosao_secrecao_acelerada",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91345
+    },
+    {
+      "engine": "chromium",
+      "bow": "phantom",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 124,
+      "aux": 2,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "fx_ricochete_anticorpos",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 92187
+    },
+    {
+      "engine": "chromium",
+      "bow": "thermal",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 153,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "fx_impacto_choque_molecular",
+        "hit",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_ricochete_anticorpos",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente",
+        "fx_oxidacao_contagiosa"
+      ],
+      "saveBytes": 89671
+    },
+    {
+      "engine": "chromium",
+      "allTenActualVfxTriggers": [
+        "fx_congelamento_profundo",
+        "fx_imunidade_congelamento",
+        "fx_impacto_choque_molecular",
+        "fx_ricochete_anticorpos",
+        "fx_febre_persistente",
+        "fx_explosao_reacao_cadeia",
+        "fx_oxidacao_contagiosa",
+        "fx_explosao_secrecao_acelerada",
+        "fx_barreira_imunidade_emergencia",
+        "fx_onda_defesa_reativa"
+      ]
+    },
+    {
+      "engine": "webkit",
+      "transparentMarginPixelCheck": {
+        "same": true,
+        "smaller": true
+      }
+    },
+    {
+      "engine": "webkit",
+      "combinedMobileScalePixelCheck": {
+        "maximumDelta": 0
+      }
+    },
+    {
+      "engine": "webkit",
+      "decodedAssets": [
+        {
+          "id": "red_reacao_em_cadeia",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_anticorpos_ricocheteantes",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_choque_molecular",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_imunidade_emergencia",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_febre_persistente",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_congelamento_profundo",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_oxidacao_contagiosa",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "red_defesa_reativa",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "igm_auxiliar_a",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "igm_auxiliar_b",
+          "width": 512,
+          "height": 512
+        },
+        {
+          "id": "fx_explosao_secrecao_acelerada",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_explosao_reacao_cadeia",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_ricochete_anticorpos",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_impacto_choque_molecular",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_barreira_imunidade_emergencia",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_febre_persistente",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_congelamento_profundo",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_oxidacao_contagiosa",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_onda_defesa_reativa",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "id": "fx_imunidade_congelamento",
+          "width": 640,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "engine": "webkit",
+      "stage": 1,
+      "spawned": 26,
+      "expected": 26,
+      "counts": {
+        "imp": 25,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 1,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 26
+    },
+    {
+      "engine": "webkit",
+      "stage": 5,
+      "spawned": 141,
+      "expected": 141,
+      "counts": {
+        "imp": 28,
+        "hound": 42,
+        "brute": 28,
+        "caster": 14,
+        "bacillus": 28,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [
+        {
+          "stage": 5,
+          "name": "Biofilme-Mãe",
+          "hp": 2500
+        }
+      ],
+      "reloaded": 141
+    },
+    {
+      "engine": "webkit",
+      "stage": 8,
+      "spawned": 325,
+      "expected": 325,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 325,
+        "refractory": 0,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 325
+    },
+    {
+      "engine": "webkit",
+      "stage": 10,
+      "spawned": 541,
+      "expected": 541,
+      "counts": {
+        "imp": 0,
+        "hound": 135,
+        "brute": 54,
+        "caster": 54,
+        "bacillus": 162,
+        "refractory": 135,
+        "cyst": 0,
+        "anchor": 0
+      },
+      "bosses": [
+        {
+          "stage": 10,
+          "name": "Colosso Fúngico",
+          "hp": 5000
+        }
+      ],
+      "reloaded": 541
+    },
+    {
+      "engine": "webkit",
+      "stage": 16,
+      "spawned": 1951,
+      "expected": 1951,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 488,
+        "refractory": 488,
+        "cyst": 487,
+        "anchor": 487
+      },
+      "bosses": [
+        {
+          "stage": 16,
+          "name": "Célula-Fábrica",
+          "hp": 8000
+        }
+      ],
+      "reloaded": 1951
+    },
+    {
+      "engine": "webkit",
+      "stage": 20,
+      "spawned": 3900,
+      "expected": 3900,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 0,
+        "bacillus": 0,
+        "refractory": 1287,
+        "cyst": 1287,
+        "anchor": 1326
+      },
+      "bosses": [],
+      "reloaded": 3900
+    },
+    {
+      "engine": "webkit",
+      "stage": 21,
+      "spawned": 4600,
+      "expected": 4600,
+      "counts": {
+        "imp": 0,
+        "hound": 0,
+        "brute": 0,
+        "caster": 1840,
+        "bacillus": 0,
+        "refractory": 0,
+        "cyst": 2760,
+        "anchor": 0
+      },
+      "bosses": [],
+      "reloaded": 4600
+    },
+    {
+      "engine": "webkit",
+      "stage": 22,
+      "spawned": 5401,
+      "expected": 5401,
+      "counts": {
+        "imp": 540,
+        "hound": 810,
+        "brute": 810,
+        "caster": 810,
+        "bacillus": 0,
+        "refractory": 810,
+        "cyst": 810,
+        "anchor": 810
+      },
+      "bosses": [
+        {
+          "stage": 22,
+          "name": "Colônia Alfa",
+          "hp": 15000
+        }
+      ],
+      "reloaded": 5401
+    },
+    {
+      "engine": "webkit",
+      "bow": "basic",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 131,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91476
+    },
+    {
+      "engine": "webkit",
+      "bow": "power",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 125,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91968
+    },
+    {
+      "engine": "webkit",
+      "bow": "hurricane",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 134,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "fx_ricochete_anticorpos",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "fx_explosao_secrecao_acelerada",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 91345
+    },
+    {
+      "engine": "webkit",
+      "bow": "phantom",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 124,
+      "aux": 2,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "hit",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "fx_ricochete_anticorpos",
+        "claw",
+        "defensePulse",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente"
+      ],
+      "saveBytes": 92187
+    },
+    {
+      "engine": "webkit",
+      "bow": "thermal",
+      "time": 21.000000000000163,
+      "spawned": 1211,
+      "kills": 153,
+      "aux": 0,
+      "effects": [
+        "fire",
+        "ice",
+        "fever",
+        "fx_impacto_choque_molecular",
+        "hit",
+        "death",
+        "fx_explosao_reacao_cadeia",
+        "claw",
+        "defensePulse",
+        "fx_ricochete_anticorpos",
+        "fx_congelamento_profundo",
+        "fx_febre_persistente",
+        "fx_oxidacao_contagiosa"
+      ],
+      "saveBytes": 89671
+    },
+    {
+      "engine": "webkit",
+      "allTenActualVfxTriggers": [
+        "fx_congelamento_profundo",
+        "fx_imunidade_congelamento",
+        "fx_impacto_choque_molecular",
+        "fx_ricochete_anticorpos",
+        "fx_febre_persistente",
+        "fx_explosao_reacao_cadeia",
+        "fx_oxidacao_contagiosa",
+        "fx_explosao_secrecao_acelerada",
+        "fx_barreira_imunidade_emergencia",
+        "fx_onda_defesa_reativa"
+      ]
+    }
+  ],
+  "errors": [],
+  "assets": [
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_anticorpos_ricocheteantes.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_reacao_em_cadeia.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_imunidade_emergencia.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_febre_persistente.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_choque_molecular.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_congelamento_profundo.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_oxidacao_contagiosa.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/emissores/igm_auxiliar_a.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/emissores/igm_auxiliar_b.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/adaptacoes/red_defesa_reativa.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_explosao_secrecao_acelerada.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_explosao_reacao_cadeia.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_ricochete_anticorpos.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_impacto_choque_molecular.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_barreira_imunidade_emergencia.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_febre_persistente.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_congelamento_profundo.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_oxidacao_contagiosa.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_onda_defesa_reativa.webp"
+    },
+    {
+      "engine": "chromium",
+      "status": 200,
+      "url": "v131/efeitos/fx_imunidade_congelamento.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_choque_molecular.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_reacao_em_cadeia.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_anticorpos_ricocheteantes.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_imunidade_emergencia.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_febre_persistente.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_congelamento_profundo.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_oxidacao_contagiosa.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/adaptacoes/red_defesa_reativa.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/emissores/igm_auxiliar_b.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_explosao_reacao_cadeia.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/emissores/igm_auxiliar_a.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_explosao_secrecao_acelerada.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_impacto_choque_molecular.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_ricochete_anticorpos.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_barreira_imunidade_emergencia.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_febre_persistente.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_congelamento_profundo.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_oxidacao_contagiosa.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_onda_defesa_reativa.webp"
+    },
+    {
+      "engine": "webkit",
+      "status": 200,
+      "url": "v131/efeitos/fx_imunidade_congelamento.webp"
+    }
+  ]
+}

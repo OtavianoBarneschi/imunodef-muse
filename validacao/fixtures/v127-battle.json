@@ -1,0 +1,538 @@
+{
+  "version": 6,
+  "release": "1.16",
+  "fragments": {
+    "available": "0",
+    "earned": "0",
+    "spent": "0"
+  },
+  "fragmentPaid": {
+    "basic": "0"
+  },
+  "specializations": {
+    "basic": []
+  },
+  "redPaid": {},
+  "equipmentPaid": {
+    "basic": "0"
+  },
+  "redUpgrades": [],
+  "gold": "0",
+  "economy": {
+    "earned": "0"
+  },
+  "yellow": {
+    "earned": 66,
+    "available": 11,
+    "invested": 55
+  },
+  "red": {
+    "earned": 0,
+    "available": 0,
+    "invested": 0
+  },
+  "stage": 1,
+  "mode": "normal",
+  "highestUnlocked": 22,
+  "ratings": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "hardWins": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "completed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "campaignCompleted": true,
+  "rewardedBosses": [],
+  "levels": {
+    "strength": 0,
+    "agility": 0,
+    "critChance": 0,
+    "critDamage": 0,
+    "multishot": 0,
+    "piercing": 0,
+    "power": 0,
+    "wall": 0,
+    "wallDamage": 0,
+    "wallPulse": 0,
+    "fireDamage": 15,
+    "fireArea": 10,
+    "fireExtra": 0,
+    "iceArea": 0,
+    "iceDuration": 10,
+    "icePropagation": 10,
+    "feverRepulsion": 10,
+    "feverPower": 0
+  },
+  "investments": {
+    "strength": [],
+    "agility": [],
+    "critChance": [],
+    "critDamage": [],
+    "multishot": [],
+    "piercing": [],
+    "power": [],
+    "wall": [],
+    "wallDamage": [],
+    "wallPulse": [],
+    "fireDamage": [
+      {
+        "from": 0,
+        "to": 1,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 10,
+        "to": 11,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 11,
+        "to": 12,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 12,
+        "to": 13,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 13,
+        "to": 14,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 14,
+        "to": 15,
+        "cost": "1",
+        "currency": "yellow"
+      }
+    ],
+    "fireArea": [
+      {
+        "from": 0,
+        "to": 1,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "cost": "1",
+        "currency": "yellow"
+      }
+    ],
+    "fireExtra": [],
+    "iceArea": [],
+    "iceDuration": [
+      {
+        "from": 0,
+        "to": 1,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "cost": "1",
+        "currency": "yellow"
+      }
+    ],
+    "icePropagation": [
+      {
+        "from": 0,
+        "to": 1,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "cost": "1",
+        "currency": "yellow"
+      }
+    ],
+    "feverRepulsion": [
+      {
+        "from": 0,
+        "to": 1,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 6,
+        "to": 7,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 7,
+        "to": 8,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 8,
+        "to": 9,
+        "cost": "1",
+        "currency": "yellow"
+      },
+      {
+        "from": 9,
+        "to": 10,
+        "cost": "1",
+        "currency": "yellow"
+      }
+    ],
+    "feverPower": []
+  },
+  "owned": [
+    "basic"
+  ],
+  "bow": "basic",
+  "kills": 0,
+  "victories": 0,
+  "sound": false,
+  "history": {
+    "refunds": 0
+  },
+  "battle": {
+    "stage": 1,
+    "waveVersion": 3,
+    "rulesVersion": 19,
+    "oxidationShape": "disc",
+    "sentinelTimer": 0,
+    "sentinelShots": [],
+    "emitterTimer": null,
+    "hp": 100,
+    "mode": "normal",
+    "initialMaxHp": 100,
+    "damageTaken": 0,
+    "summonedTotal": 0,
+    "summonKills": 0,
+    "killedIndices": [],
+    "killedSummons": [],
+    "time": 0.05,
+    "spawned": 0,
+    "nextId": 1,
+    "enemies": [],
+    "arrows": [],
+    "enemyShots": [],
+    "cooldowns": {
+      "fire": 0,
+      "ice": 0,
+      "lightning": 0
+    },
+    "earned": "0",
+    "kills": 0,
+    "shotTimer": 0,
+    "rngState": 756,
+    "autoFeverTimer": null,
+    "pools": [],
+    "redTimers": {
+      "fire": 20,
+      "ice": 20,
+      "lightning": 30
+    },
+    "wallPulseTimer": 0.05,
+    "bossReward": "0",
+    "fragmentEarned": "0"
+  }
+}

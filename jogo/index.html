@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0a1421" />
+    <meta name="robots" content="noindex, nofollow">
+    <title>IMUnoDEF — V1.61</title>
+    <link rel="icon" href="assets/update129/logo.png">
+    <link rel="stylesheet" href="intro.css">
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="campaign.css" />
+    <link rel="stylesheet" href="talents.css" />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="progression.css" />
+    <link rel="stylesheet" href="v110.css" />
+  <link rel="stylesheet" href="redesign.css"><link rel="stylesheet" href="integration.css"><link rel="stylesheet" href="v112.css"><link rel="stylesheet" href="v113.css"><link rel="stylesheet" href="v115.css">
+  <link rel="stylesheet" href="v116.css">
+  <link rel="stylesheet" href="v117.css"><link rel="stylesheet" href="v118.css"><link rel="stylesheet" href="v119.css"><link rel="stylesheet" href="v120.css"><link rel="stylesheet" href="v121.css"><link rel="stylesheet" href="v122.css"><link rel="stylesheet" href="v123.css"><link rel="stylesheet" href="mobile126.css"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/identidade/icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="stylesheet" href="mobile127.css"><link rel="stylesheet" href="v128.css"><link rel="stylesheet" href="v129.css"><link rel="stylesheet" href="v130.css"><link rel="stylesheet" href="v132.css"><link rel="stylesheet" href="v133.css"><link rel="stylesheet" href="v139.css"><link rel="stylesheet" href="v140.css"><link rel="stylesheet" href="preview141.css"><link rel="stylesheet" href="soundtrack142.css"><link rel="stylesheet" href="ambient143.css">
+  <link rel="stylesheet" href="interface147.css">
+  <link rel="stylesheet" href="trophies.css">
+  <link rel="stylesheet" href="emitter-forms160.css">
+  <link rel="stylesheet" href="muse162.css">
+  </head>
+  <body>
+    <main id="app">
+      <header class="masthead">
+        <a class="wordmark" href="index.html"
+          ><span class="cell-symbol" aria-hidden="true"></span><span
+            >IMUnoDEF — V1.61<small>DEFESA IMUNOLÓGICA</small></span
+          ></a
+        >
+        <div class="edition">
+          <i></i> DEFESA IMUNOLÓGICA <span>•</span> V1.61
+        </div>
+        <button id="help" class="text-button">Como jogar <span>?</span></button>
+      </header>
+      <section id="arena" aria-label="Campo de batalha">
+        <canvas
+          id="game"
+          width="1200"
+          height="700"
+          aria-label="Defenda a barreira à esquerda. Disparos automáticos. Mova o mouse ou toque e arraste para mirar."
+        ></canvas>
+        <div id="hud" class="hud">
+          <div class="hud-top">
+            <button id="pause" class="round-button" aria-label="Pausar">
+              Ⅱ
+            </button>
+            <div class="currency">
+              <b class="coin" title="Nutrientes"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 21 7v10l-9 5-9-5V7z" fill="currentColor"/><path d="M8 8h8v8H8z" fill="none" stroke="#173b34" stroke-width="2"/></svg></b><strong id="gold">0</strong>
+              <b class="yellow-star" title="Imunidades">★</b><strong id="yellow">0</strong>
+              <b class="red-star" title="Adaptações">★</b><strong id="red">0</strong>
+            </div>
+            <div class="stage">
+              <small>IMUnoDEF — V1.61</small
+              ><strong>FASE <span id="stage">01</span></strong>
+            </div>
+            <div class="wave-meter">
+              <span id="wave-label">Os invasores se aproximam</span>
+              <div><i id="wave-fill"></i></div>
+            </div>
+            <button
+              id="sound"
+              class="round-button sound-button"
+              aria-label="Ativar som"
+            >
+              ♪
+            </button>
+            <label class="hud-volume">Volume <input id="audio-volume" type="range" min="0" max="100" aria-label="Volume do áudio"></label>
+          </div>
+          <section class="boss-hud141" id="boss-hud141" aria-label="Chefe em combate" hidden>
+            <img alt="">
+            <div class="boss-hud-copy141"><strong></strong><div class="boss-track141" role="progressbar" aria-label="Vida do chefe" aria-valuemin="0" aria-valuemax="100"><i></i></div></div>
+            <span class="boss-count141" hidden></span>
+          </section>
+          <aside id="phase-intro142" role="status" hidden><strong></strong><small></small></aside>
+          <div id="severe-hud143" hidden><span aria-hidden="true">⚠</span> Infecção Severa</div>
+          <div id="announcement" class="announcement" role="status"></div><div id="wall-ward" class="wall-ward" aria-label="Pulso da barreira" title="Pulso da barreira · empurra invasores"></div>
+          <div class="hud-bottom">
+            <div class="vitals">
+              <div class="bars">
+                <label><span>INTEGRIDADE</span><b id="hp-text">100 / 100</b></label>
+                <div class="bar hp"><i id="hp-fill"></i></div>
+              </div>
+            </div>
+            <div id="spell-hint" class="spell-hint">
+              DISPARO AUTOMÁTICO · MOUSE OU TOQUE PARA MIRAR
+            </div>
+            <div class="spells">
+              <button
+                class="spell fire"
+                data-spell="fire"
+                aria-label="Oxidação, tecla 1"
+              >
+                <kbd>1</kbd><span class="spell-icon">✴</span><b>OXIDAÇÃO</b
+                ><small>Pronta · 10 s</small><i></i></button
+              ><button
+                class="spell ice"
+                data-spell="ice"
+                aria-label="Neutrófilos, tecla 2"
+              >
+                <kbd>2</kbd><span class="spell-icon">◌</span><b>NEUTRÓFILOS</b
+                ><small>Pronta · 7 s</small><i></i></button
+              ><button
+                class="spell lightning"
+                data-spell="lightning"
+                aria-label="Febre, tecla 3"
+              >
+                <kbd>3</kbd><span class="spell-icon " >FEB</span><b>FEBRE</b
+                ><small>Pronta · 13 s</small><i></i>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div id="save-warning" role="alert" hidden>
+          <span></span><button id="save-backup">Exportar backup</button
+          ><button id="save-continue">Continuar com novo save</button>
+        </div>
+        <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+        <div id="overlay" class="overlay"></div>
+        <div id="rotate">
+          ↻ <b>Mais espaço para defender</b
+          ><span>Vire o aparelho na horizontal.</span>
+        </div>
+      </section>
+      <footer>
+        <span
+          ><i></i>
+          <span id="save-status">PROGRESSO SALVO NESTE NAVEGADOR</span></span
+        ><span
+          >Mouse ou toque <em>·</em> <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> Habilidades
+          <em>·</em> <kbd>Esc</kbd> Pausa <em>·</em>
+          <button id="fullscreen">⛶ Tela cheia</button></span
+        >
+      </footer>
+    </main>
+    <script src="src/intro-cinema.js"></script>
+    <script src="src/intro.js"></script>
+    <script src="src/i18n.js"></script>
+    <script src="src/config.js"></script>
+    <script src="src/campaign.js"></script>
+    <script src="src/red-stars.js"></script>
+    <script src="src/economy.js"></script>
+    <script src="src/trophies.js"></script>
+    <script src="src/save.js"></script>
+    <script src="src/upgrades.js"></script>
+    <script src="src/waves.js"></script>
+    <script src="src/enemies.js"></script>
+    <script src="src/combat.js"></script>
+    <script src="src/red-combat.js"></script>
+    <script src="src/progression116.js"></script>
+    <script src="src/progression118.js"></script>
+    <script src="src/endless-validator118.js"></script><script src="src/codec118.js"></script><script src="src/progression119.js"></script><script src="src/data131.js"></script><script src="src/rules131.js"></script><script src="src/validation131.js"></script><script src="src/data133.js"></script><script src="src/rules133.js"></script><script src="src/rules134.js"></script><script src="src/rules135.js"></script><script src="src/balance137-data.js"></script><script src="src/rules137.js"></script><script src="src/rules138.js"></script><script src="src/rules139.js"></script><script src="src/audio120.js"></script>
+    <script src="src/assets.js"></script><script src="src/emitter-forms160.js"></script><script src="src/av120-assets.js"></script>
+    <script src="src/renderer.js"></script>
+    <script src="src/sprites.js"></script>
+    <script src="src/ui.js"></script>
+    <script src="src/talents-ui.js"></script>
+    <script src="src/redesign.js"></script><script src="src/interface116.js"></script><script src="src/interface117.js"></script><script src="src/interface118.js"></script><script src="src/interface119.js"></script><script src="src/av120.js"></script><script src="src/interface120.js"></script><script src="src/interface121.js"></script><script src="src/interface122.js"></script><script src="src/interface123.js"></script><script src="src/mobile126.js"></script><script src="src/mobile127.js"></script><script src="src/interface129.js"></script><script src="src/interface130.js"></script><script src="src/interface131.js"></script><script src="src/interface132.js"></script><script src="src/interface133.js"></script><script src="src/interface137.js"></script><script src="src/interface138.js"></script><script src="src/interface139.js"></script><script src="src/battle-visual141.js"></script><script src="src/interface141.js"></script><script src="src/soundtrack142.js"></script><script src="src/trophy-ui.js"></script><script src="src/boss-death151.js"></script><script src="src/living-barrier.js"></script><script src="src/main.js"></script>
+  </body>
+</html>

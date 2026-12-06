@@ -1,0 +1,54 @@
+#overlay.endless-scene118,
+#overlay.endless-ranking140 {
+  background: #0d2530 url('assets/cenarios/fundo_menu.webp') center / cover no-repeat !important;
+}
+
+#arena:has(#overlay:is(.endless-scene118, .endless-ranking140)) > :is(#game, #hud) {
+  visibility: hidden;
+}
+
+.endless-result118 .rank-confirm118 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 5px 10px;
+  color: #f7e9c7;
+  border: 1px solid #c0a77280;
+  border-radius: 12px;
+  background: #0a202a;
+}
+
+.endless-result118 [data-rank-status] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 3px 9px;
+}
+
+.endless-result118 [data-rank-status] strong {
+  color: #ffe3a0;
+  font: 700 clamp(25px, 4vw, 42px)/1 Georgia, serif;
+}
+
+.endless-result118 [data-rank-status] small {
+  font-size: 12px;
+}
+
+.endless-result118 [data-rank-retry] { min-height: 36px; padding: 4px 10px; }
+.endless-result118 [data-rank-retry][hidden] { display: none !important; }
+.share-name140 { display: flex; align-items: center; justify-content: center; gap: 5px; flex: none; grid-column: 1 / -1; font-size: 11px; }
+
+.mobile126 #overlay .mobile-result127.endless-result118 .result-body127 {
+  justify-content: safe center !important;
+  overflow-y: auto !important;
+}
+.mobile126 #overlay .mobile-result127.endless-result118 .rank-confirm118 { flex: none; }
+
+.mobile126 .endless-result118 [data-ranking] .ranking-art123 {
+  width: 22px !important;
+  height: 22px !important;
+  margin-right: 4px;
+}

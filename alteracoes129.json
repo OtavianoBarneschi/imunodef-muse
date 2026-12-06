@@ -1,0 +1,106 @@
+{
+  "jogo/index.html": {
+    "before": "a80aab0c98d98df5cf2b9077529042ad210a17ec8c39e1f09e9360e7090be341",
+    "after": "e88d779e6da60e349847a6f41286827a84c8f9b972ea47bc11bba93004fad36d"
+  },
+  "jogo/src/assets.js": {
+    "before": "0839d7c7d3a5a4c11ce2680a16f69bb6f8bade9d95072f3ffdad10664c9cd59e",
+    "after": "360ea8211b314ea40f69d902b960c863aba6f977cf44fc6c304fedc81623ab31"
+  },
+  "jogo/src/combat.js": {
+    "before": "b5be42b2b98af004d65bfa386ea424672468e1642d172721efd3ff18b62a2328",
+    "after": "9e25584d0690dfbe1a7dcff684b5b1fc0506e0504028235d1eb06f3002b77cec"
+  },
+  "jogo/src/config.js": {
+    "before": "0fc662063e29a2f2a9f1385b4456b338b64e420167a708acc1fba3efc1dfe802",
+    "after": "e3371c264cdf3619b7bd5bac9f0c89232a291debac678a41d4827bae142d2a51"
+  },
+  "jogo/src/interface116.js": {
+    "before": "78fd3f57f1d77166f7989a03d5a0929009d20fb06d347a02bb88ab2124637be0",
+    "after": "30ade0cc9eccb283c0d9c1ba58c5d8ac331aa5d31aefa818129a5d1ebcb40537"
+  },
+  "jogo/src/interface117.js": {
+    "before": "810e35c06ec396245638eb7a8ec11e624581112dc42027aada1cb0be9376fce9",
+    "after": "7a597ce5d09cd3fad3907b8c7b5fbfa3cb0f0d0f6389089697a80d9bb70d4242"
+  },
+  "jogo/src/interface118.js": {
+    "before": "9532748a53ee55c34385e9a53ac6e43834d4b32f78b4c9dd172cad8f99d0104e",
+    "after": "7e04264d69d2af22ebb3b3505d3647a22819d06500e7e1dfbfeba56d361a77ab"
+  },
+  "jogo/src/interface121.js": {
+    "before": "350af0e82283d5bf5251fc0e19b46ddf9af6d91787bb3735f583ee1704e55858",
+    "after": "8ace93f07de489cb2f3600e4b5f41b1e1f19bec25acbb0ec974194dadb955611"
+  },
+  "jogo/src/main.js": {
+    "before": "0d4c7a4579a222b8a2217925833661f60ace9734b73df4966e84da70f230dee3",
+    "after": "29aed25c18f2e6254684d29fcd4ce46d455d69a39fdf35cc6b517bd87947b87c"
+  },
+  "jogo/src/mobile126.js": {
+    "before": "d67eadcdb9ca2a18082e29a63225353e14a42b15187b8540ab69701263957ed0",
+    "after": "bb620502d2d06a0a806ca622eb354c659e0b42f4c84ba8e1fa518a283290ea19"
+  },
+  "jogo/src/mobile127.js": {
+    "before": "8e5f42136746017f77bd46eee3e84e4668d9b94b5c0e9312f7a00374cabc7369",
+    "after": "bce943bb7c4c40fa98ae83f9ce26a57131967e134456053b96cf98f5a8c7c704"
+  },
+  "jogo/src/progression116.js": {
+    "before": "12d6f84b795193b336e7c2672c608eab532b0c6e35d6734b2b5561f9da3b56f1",
+    "after": "e1e331d78a8be1fbf325aeb832548413727b4a75277c1f5757e4ff8895fbef84"
+  },
+  "jogo/src/red-stars.js": {
+    "before": "bca6fb869e5e681ee0a501497b02589890f94e40fca26274d3b4796aa436ee07",
+    "after": "a7bdb3fb393812a4a5a87c18f16ec4a12b98d9753365519f7f5ee1f05e832e70"
+  },
+  "jogo/src/redesign.js": {
+    "before": "1729adef8a14725d85aa5c0a119ba1f9c18a11cd09166f9c7552f6aacad94afe",
+    "after": "667eafacd185b5e416dd91261cfc84f0b2d38039b81659d4bae03bdf5c5dbb83"
+  },
+  "jogo/src/renderer.js": {
+    "before": "1202ed0285efb7c39ddac2761c1159048adf3c9c07b51fa11d8b3e0bec398816",
+    "after": "da593d2ae2cb02477336502256169fb149f07a89e98f50e2a4a45d8d28b6fad1"
+  },
+  "jogo/src/save.js": {
+    "before": "73f60e0d188e56818600a18ae7f786ce00524f66eacf6999e2c41c4ddf55e6a9",
+    "after": "f95f379e60b0488896dc5cc85a3c979cbf9f04ec6dc32fdf8b84d409087a9575"
+  },
+  "jogo/src/talents-ui.js": {
+    "before": "43b7d583a9b7dce2e8d24ac31891e1da2ad070ed4a546a07244b7c3ea64c7884",
+    "after": "a97a529510a75a59d32040716c52ce923ff284a8cd3113bf964123198920f14d"
+  },
+  "jogo/src/ui.js": {
+    "before": "796fadad689ee2469567da524ef058fedae0ee360304938b8c8c3891d224fc77",
+    "after": "fbaa6e1d1161d1d1ead30a9c9267a93fa7b443717dd5dc0f0757e94c498593ab"
+  },
+  "jogo/src/upgrades.js": {
+    "before": "d3f5e0549cd14aeeac8445fdfd3158bd6af822696f5ec4380ccf12182f8295e2",
+    "after": "a87b344ae9212e0d791dba100ea9d3e66ab050d4e3eae65c2cae54922f5dc24b"
+  },
+  "jogo/src/waves.js": {
+    "before": "3dd0f9367a0702325c7901be79254bb68662832f907e28f912aba30ead035a09",
+    "after": "a569c3a9a6336822b67b71674309da1a24c432d097b51c5dbe13f2b201b51fa5"
+  },
+  "jogo/v129.css": {
+    "before": null,
+    "after": "2cd1ca782c2227741b08b0505b631efc9912d565fab48c214c305d1e79e910a0"
+  },
+  "jogo/src/interface129.js": {
+    "before": null,
+    "after": "66b72d2e991304d06dd6032fd97afd7847cddc94343450c4a000d968bfb30d8b"
+  },
+  "jogo/assets/update129/bacilo.png": {
+    "before": null,
+    "after": "f93c9650c1122551b931db8ad20f20eaf8d9b2f76a35605be85219df726cb4a5"
+  },
+  "jogo/assets/update129/cisto.png": {
+    "before": null,
+    "after": "d1fac5c129a63f2ae58362176b0a88964042d9089dc5c1beb7bc1d5082121a3a"
+  },
+  "jogo/assets/update129/logo.png": {
+    "before": null,
+    "after": "554f57c1a2959cf420d7efaddc55341ac42d7ddc826b0381d00d149c2c2cda1e"
+  },
+  "jogo/assets/update129/sentinela.png": {
+    "before": null,
+    "after": "61757a3b87dae47d1ab2dfaeedf626619aed46c740644cd9038c823854472089"
+  }
+}

@@ -1,0 +1,18 @@
+webkit {"time":9.197000000000001,"state":"running","spawned":160,"living":157}
+webkit {"time":18.2060000000001,"state":"running","spawned":962,"living":894}
+webkit {"time":27.246000000000265,"state":"running","spawned":1767,"living":1488}
+webkit {"time":36.20800000000015,"state":"running","spawned":2566,"living":1899}
+webkit {"time":45.22199999999983,"state":"running","spawned":3368,"living":2186}
+webkit {"time":54.25899999999948,"state":"running","spawned":4173,"living":2689}
+webkit {"time":63.60499999999904,"state":"running","spawned":5005,"living":2846}
+webkit {"time":72.9469999999988,"state":"running","spawned":5837,"living":3211}
+webkit {"time":82.2739999999986,"state":"running","spawned":6667,"living":3814}
+webkit {"time":83.02299999999856,"state":"paused","spawned":6734,"living":3865,"done":true}
+AssertionError [ERR_ASSERTION]: frame p95 exceeds 100ms
+    at C:\Users\Pichau\Documents\ChatGPT\Defender\DEFENDER V1.31\validacao\performance131.cjs:9:2403 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '=='
+}
